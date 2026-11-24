@@ -204,13 +204,42 @@ $content = <<<'HTML'
     Unlike electroconvulsive therapy (ECT), TMS does not require anesthesia and <a href="/blog/does-tms-cause-memory-loss">does not cause memory loss</a>. For full details, see our article <a href="/blog/is-tms-therapy-safe">Is TMS Therapy Safe?</a> and our explanation of <a href="/blog/is-tms-legitimate">whether TMS is legitimate</a>.
 </p>
 
-<!-- ── Compact CTA Box ── -->
-<div class="tms-cta-box">
-    <div class="tms-cta-box-text">
-        <p class="tms-cta-box-title">Worried About Cost?</p>
-        <p class="tms-cta-box-sub">TMS is covered by most major insurance plans, including Medicare, Horizon BCBS, Aetna, and Cigna, for patients who meet criteria. Our team handles prior authorization for you.</p>
+<!-- ── Strategic Mid-Article CTA Card ── -->
+<div class="rounded-2xl p-6 sm:p-10 my-10 text-center relative overflow-hidden shadow-2xl"
+     style="background: linear-gradient(135deg, #0b192c 0%, #162b47 100%); border: 1px solid rgba(255,255,255,.18); box-shadow: 0 16px 40px rgba(11,25,44,0.25); max-width: 100%; box-sizing: border-box;">
+    <div class="mb-4 flex justify-center">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase"
+              style="background: rgba(93,173,238,.15); color: #7ec7f8; border: 1px solid rgba(93,173,238,.35); font-family: var(--font-sans);">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:2px;"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            Complimentary Insurance Verification
+        </span>
     </div>
-    <a href="/insurance" class="tms-cta-box-btn">Check Your Coverage →</a>
+    <p class="font-sans text-xl sm:text-2xl font-bold mb-3 tracking-tight"
+        style="font-family: var(--font-sans); color: #ffffff !important; margin-top: 0; line-height: 1.25; word-break: break-word;">
+        Wondering If Your Insurance Covers Proven TMS Therapy?
+    </p>
+    <p class="text-sm sm:text-base mb-6 max-w-xl mx-auto leading-relaxed"
+       style="color: rgba(255,255,255,0.85); font-family: var(--font-sans);">
+        Avoid the hassle of long hold times. Our billing team will verify your mental health benefits, explain your copay, and submit your prior authorization paperwork directly.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="/insurance"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all hover:opacity-95 shadow-lg cursor-pointer"
+           style="background: var(--color-gold); font-family: var(--font-sans); text-decoration: none;">
+            Verify Your Coverage Online
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+17323791797"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all border border-white/25 hover:bg-white/10"
+           style="font-family: var(--font-sans); text-decoration: none;">
+            Call (732) 379-1797
+        </a>
+    </div>
+    <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs" style="color: rgba(255,255,255,0.6);">
+        <span>✓ In-Network with Major Insurers</span>
+        <span>✓ Free Benefits Check</span>
+        <span>✓ Prior Authorization Handled</span>
+    </div>
 </div>
 
 <h2 id="tms-therapy-edison-nj">Getting TMS Therapy in Edison, NJ</h2>
@@ -366,7 +395,7 @@ $article_schema = [
     'inLanguage'       => 'en-US',
     'articleSection'   => $category,
     'keywords'         => 'is TMS therapy effective, TMS therapy research, TMS success rate, does TMS therapy work, TMS for treatment-resistant depression, TMS vs antidepressants, TMS therapy Edison NJ',
-    'wordCount'        => 1768,
+    'wordCount'        => 1765,
     'about'            => [
         '@type' => 'MedicalTherapy',
         'name'  => 'Transcranial Magnetic Stimulation',
