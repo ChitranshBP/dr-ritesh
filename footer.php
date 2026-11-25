@@ -142,6 +142,18 @@
         </div>
     </footer>
 
+    <!-- Mobile Sticky Conversion Bar -->
+    <div class="mobile-sticky-cta" id="mobileStickyCta" role="region" aria-label="Quick Consultation Actions">
+        <a href="tel:+17323791797" class="mobile-sticky-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call (732) 379-1797</span>
+        </a>
+        <a href="#consultation-form" class="mobile-sticky-book" id="mobileStickyBookBtn">
+            <span>Book Consult</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+
     <!-- Scripts -->
     <script src="/js/main.js"></script>
 <?php
@@ -160,8 +172,10 @@ $schemas[] = [
     "telephone" => "+1-732-379-1797",
     "address" => [
         "@type" => "PostalAddress",
+        "streetAddress" => "35-37 Progress St, Suite AA5",
         "addressLocality" => "Edison",
         "addressRegion" => "NJ",
+        "postalCode" => "08820",
         "addressCountry" => "US"
     ]
 ];
@@ -174,50 +188,77 @@ $schemas[] = [
     "url" => "https://drriteshamin.com"
 ];
 
-// 3. FAQ Schema Extractor
-$dom = new DOMDocument();
-libxml_use_internal_errors(true);
-$dom->loadHTML('<?xml encoding="UTF-8">' . $html_content, LIBXML_NOERROR | LIBXML_NOWARNING);
-$xpath = new DOMXPath($dom);
+// 3. Universal FAQ Schema Extractor (only if page didn't already emit FAQPage in header)
+$has_header_faq_schema = !empty($page_schema_json) && stripos($page_schema_json, '"FAQPage"') !== false;
 $faq_items = [];
+$seen_questions = [];
 
-// For faq.php
-$faq_questions1 = $xpath->query("//*[contains(@class, 'faq-accordion-question')]");
-if ($faq_questions1) {
-    foreach ($faq_questions1 as $qNode) {
-        $item = $xpath->query("ancestor::*[contains(@class, 'faq-accordion-item')]", $qNode)->item(0);
-        if ($item) {
-            $aNode = $xpath->query(".//*[contains(@class, 'faq-accordion-answer-inner')]", $item)->item(0);
-            if ($aNode) {
-                $faq_items[] = [
-                    "@type" => "Question",
-                    "name" => trim(preg_replace('/^\d+\.\s*/', '', $qNode->textContent)),
-                    "acceptedAnswer" => [
-                        "@type" => "Answer",
-                        "text" => trim(preg_replace('/\s+/', ' ', $aNode->textContent))
-                    ]
-                ];
+if (!$has_header_faq_schema) {
+    $dom = new DOMDocument();
+    libxml_use_internal_errors(true);
+    $dom->loadHTML('<?xml encoding="UTF-8">' . $html_content, LIBXML_NOERROR | LIBXML_NOWARNING);
+    $xpath = new DOMXPath($dom);
+
+    $add_faq = function($q, $a) use (&$faq_items, &$seen_questions) {
+        $q = trim(preg_replace('/\s+/', ' ', preg_replace('/^\d+\.\s*/', '', $q)));
+        $a = trim(preg_replace('/\s+/', ' ', $a));
+        if ($q !== '' && $a !== '' && !isset($seen_questions[$q])) {
+            $seen_questions[$q] = true;
+            $faq_items[] = [
+                "@type" => "Question",
+                "name" => $q,
+                "acceptedAnswer" => [
+                    "@type" => "Answer",
+                    "text" => $a
+                ]
+            ];
+        }
+    };
+
+    // Pattern A: faq.php
+    $faq_questions1 = $xpath->query("//*[contains(@class, 'faq-accordion-question')]");
+    if ($faq_questions1) {
+        foreach ($faq_questions1 as $qNode) {
+            $item = $xpath->query("ancestor::*[contains(@class, 'faq-accordion-item')]", $qNode)->item(0);
+            if ($item) {
+                $aNode = $xpath->query(".//*[contains(@class, 'faq-accordion-answer-inner')]", $item)->item(0);
+                if ($aNode) $add_faq($qNode->textContent, $aNode->textContent);
             }
         }
     }
-}
 
-// For service pages (bi-faq-header)
-$faq_questions2 = $xpath->query("//*[contains(@class, 'bi-faq-header')]//h3");
-if ($faq_questions2) {
-    foreach ($faq_questions2 as $qNode) {
-        $item = $xpath->query("ancestor::*[contains(@class, 'bi-faq-item')]", $qNode)->item(0);
-        if ($item) {
-            $aNode = $xpath->query(".//*[contains(@class, 'bi-faq-content')]//div", $item)->item(0);
-            if ($aNode) {
-                $faq_items[] = [
-                    "@type" => "Question",
-                    "name" => trim(preg_replace('/^\d+\.\s*/', '', $qNode->textContent)),
-                    "acceptedAnswer" => [
-                        "@type" => "Answer",
-                        "text" => trim(preg_replace('/\s+/', ' ', $aNode->textContent))
-                    ]
-                ];
+    // Pattern B: bi-faq-header (psychiatry/, neurology/, root landing pages)
+    $faq_questions2 = $xpath->query("//*[contains(@class, 'bi-faq-header')]//h3");
+    if ($faq_questions2) {
+        foreach ($faq_questions2 as $qNode) {
+            $item = $xpath->query("ancestor::*[contains(@class, 'bi-faq-item')]", $qNode)->item(0);
+            if ($item) {
+                $aNode = $xpath->query(".//*[contains(@class, 'bi-faq-content')]//div", $item)->item(0);
+                if ($aNode) $add_faq($qNode->textContent, $aNode->textContent);
+            }
+        }
+    }
+
+    // Pattern C: .accordion-item (service-template.php & areas-we-serve/)
+    $faq_questions3 = $xpath->query("//*[contains(@class, 'accordion-item')]//*[contains(@class, 'accordion-header')]//h3");
+    if ($faq_questions3) {
+        foreach ($faq_questions3 as $qNode) {
+            $item = $xpath->query("ancestor::*[contains(@class, 'accordion-item')]", $qNode)->item(0);
+            if ($item) {
+                $aNode = $xpath->query(".//*[contains(@class, 'accordion-body')]", $item)->item(0);
+                if ($aNode) $add_faq($qNode->textContent, $aNode->textContent);
+            }
+        }
+    }
+
+    // Pattern D: toggleFaq buttons (root service & city pages)
+    $faq_questions4 = $xpath->query("//button[contains(@onclick, 'toggleFaq')]");
+    if ($faq_questions4) {
+        foreach ($faq_questions4 as $btn) {
+            $qSpan = $xpath->query("./span[1]", $btn)->item(0);
+            $aDiv = $xpath->query("following-sibling::div[1]", $btn)->item(0);
+            if ($qSpan && $aDiv) {
+                $add_faq($qSpan->textContent, $aDiv->textContent);
             }
         }
     }

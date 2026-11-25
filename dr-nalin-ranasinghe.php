@@ -155,8 +155,12 @@ include 'header.php';
                     <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">Cardiovascular Sonography</span>
                 </div>
 
-                <div class="flex gap-4">
-                    <a href="/contact.php" class="btn btn-primary" style="padding: 1rem 2rem;">Schedule a Consultation</a>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#consultation-form" class="btn btn-primary" style="padding: 1rem 2rem;">Schedule a Consultation</a>
+                    <a href="tel:+17323791797" class="btn-call-solid" style="padding: 1rem 2rem;">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <span>Call (732) 379-1797</span>
+                    </a>
                 </div>
             </div>
 
@@ -489,7 +493,13 @@ include 'header.php';
                             </div>
                         </div>
                     </div>
-                    <a href="/contact.php" class="inline-flex items-center justify-center px-8 py-4 font-semibold text-midnight transition-all duration-200 bg-white border border-transparent rounded-full hover:bg-gold hover:text-white hover:shadow-lg">Schedule a Visit</a>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#consultation-form" class="btn btn-primary py-4 px-8">Schedule a Visit</a>
+                        <a href="tel:+17323791797" class="btn-call-solid py-4 px-8">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            <span>Call (732) 379-1797</span>
+                        </a>
+                    </div>
                 </div>
                 <!-- Map -->
                 <div class="lg:w-1/2 reveal delay-1">
@@ -501,12 +511,20 @@ include 'header.php';
         </div>
     </section>
 
+    <?php include __DIR__ . '/_consultation-form-partial.php'; ?>
+
     <!-- Closing CTA -->
     <section class="closing-cta py-24 relative overflow-hidden" id="take-action">
         <div class="container mx-auto px-4 max-w-4xl text-center relative z-10 reveal">
             <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6">Take Charge of Your Health</h2>
             <p class="text-xl text-white/90 mb-10 max-w-2xl mx-auto">Don't wait for a health emergency. Schedule a consultation with Dr. Ranasinghe for personalized, proactive medical care tailored to your needs.</p>
-            <a href="/contact.php" class="inline-block bg-white text-midnight font-bold py-4 px-10 rounded-full text-lg shadow-xl hover:-translate-y-1 hover:shadow-2xl transition-all">Request Your Consultation</a>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#consultation-form" class="btn btn-primary py-4 px-10 text-lg">Request Your Consultation</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-10 text-lg">
+                    <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <span>Call (732) 379-1797</span>
+                </a>
+            </div>
         </div>
     </section>
 

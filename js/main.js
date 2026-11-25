@@ -39,28 +39,48 @@ document.addEventListener('DOMContentLoaded', () => {
     // Check on scroll
     window.addEventListener('scroll', revealOnScroll);
 
-    // 3. Smooth Scrolling for Anchor Links
-    document.querySelectorAll('.nav-links a[href^="#"], .hero-cta a[href^="#"], .text-link[href^="#"], .btn[href^="#"], .service-link-btn[href^="#"]').forEach(anchor => {
+    // 3. Smooth Scrolling for Anchor Links (global coverage for all CTAs)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            
             const targetId = this.getAttribute('href');
-            if(targetId === '#') return;
-            
+            if (!targetId || targetId === '#') return;
+
             const targetElement = document.querySelector(targetId);
-            
             if (targetElement) {
-                const navHeight = navbar.offsetHeight;
+                e.preventDefault();
+                const navHeight = navbar ? navbar.offsetHeight : 80;
                 const elementPosition = targetElement.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.pageYOffset - navHeight;
-                
+                const offsetPosition = elementPosition + window.pageYOffset - navHeight - 16;
+
                 window.scrollTo({
-                    top: offsetPosition,
+                    top: Math.max(0, offsetPosition),
                     behavior: 'smooth'
                 });
+            } else if (targetId === '#consultation-form') {
+                e.preventDefault();
+                window.location.href = '/contact.php';
             }
         });
     });
+
+    // 3b. Mobile Sticky Conversion Bar
+    const stickyBar = document.getElementById('mobileStickyCta');
+    const stickyBookBtn = document.getElementById('mobileStickyBookBtn');
+    if (stickyBar) {
+        if (stickyBookBtn && !document.getElementById('consultation-form')) {
+            stickyBookBtn.setAttribute('href', '/contact.php');
+        }
+        const toggleStickyBar = () => {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+            if (scrollTop > 260) {
+                stickyBar.classList.add('is-visible');
+            } else {
+                stickyBar.classList.remove('is-visible');
+            }
+        };
+        toggleStickyBar();
+        window.addEventListener('scroll', toggleStickyBar, { passive: true });
+    }
 
     // 4. Services Horizontal Scroll
     const servicesTrack = document.getElementById('servicesTrack');

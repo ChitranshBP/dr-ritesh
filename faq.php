@@ -877,12 +877,25 @@ include 'header.php';
     </section>
 
     <!-- Closing CTA -->
+    <?php
+    $form_eyebrow = 'Free Insurance Check & TMS Assessment';
+    $form_heading = 'Still Have Questions? Schedule a TMS Consultation';
+    $form_subtext = 'Speak directly with our clinical team or request an evaluation with Dr. Ritesh Amin, MD in Edison or Kendall Park, NJ.';
+    include __DIR__ . '/_consultation-form-partial.php';
+    ?>
+
     <section class="closing-cta py-16 lg:py-20 relative overflow-hidden" id="take-action">
         <div class="container mx-auto px-4 max-w-4xl text-center reveal relative z-10">
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Ready to Begin?</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Take the First Step Toward Better Mental Health</h2>
-            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">You don't have to navigate this journey alone. Dr. Amin and our dedicated team are here to help you regain your life.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Schedule a Consultation</a>
+            <p class="text-xl text-white/80 mb-10 max-w-2xl mx-auto">You don't have to navigate this journey alone. Dr. Amin and our dedicated team are here to help you regain your life.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#consultation-form" class="btn btn-primary py-5 px-10 text-lg">Verify Insurance &amp; Book TMS</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-5 px-10 text-lg">
+                    <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <span>Call (732) 379-1797</span>
+                </a>
+            </div>
         </div>
     </section>
 

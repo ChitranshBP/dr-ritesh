@@ -1,0 +1,119 @@
+<?php
+/**
+ * Shared High-Converting Consultation & Insurance Verification Partial
+ * Optional variables:
+ *   $form_eyebrow  - Small uppercase eyebrow
+ *   $form_heading  - Section H2 heading
+ *   $form_subtext  - Descriptive lead paragraph
+ *   $form_badge    - Top pill text inside form card
+ */
+$form_eyebrow = $form_eyebrow ?? 'Free Insurance Check & Clinical Intake';
+$form_heading = $form_heading ?? 'Schedule Your Consultation with Dr. Ritesh Amin';
+$form_subtext = $form_subtext ?? 'Take the first step toward lasting relief. Request an appointment with ABPN board-certified specialist Dr. Ritesh Amin, MD, and receive complimentary insurance benefit verification within 24 hours.';
+$form_badge   = $form_badge   ?? 'Confidential • HIPAA Compliant • 24-Hr Response';
+?>
+<!-- Embedded High-Converting Consultation Form -->
+<section class="py-16 md:py-24 bg-beige-dark relative" id="consultation-form" aria-label="Schedule a Consultation">
+    <div class="container mx-auto px-4 max-w-6xl relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+            <!-- Left Conversion & Trust Column -->
+            <div class="lg:col-span-5 min-w-0 reveal">
+                <span class="text-gold font-bold tracking-[2px] uppercase text-xs mb-3 block"><?= htmlspecialchars($form_eyebrow) ?></span>
+                <h2 class="text-3xl md:text-4xl font-serif text-midnight font-bold mb-4 leading-tight"><?= htmlspecialchars($form_heading) ?></h2>
+                <p class="text-gray-600 leading-relaxed mb-6"><?= htmlspecialchars($form_subtext) ?></p>
+
+                <!-- Key Conversion Reassurances -->
+                <ul class="space-y-3 mb-7">
+                    <li class="flex items-start gap-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        </span>
+                        <span class="text-sm text-midnight font-medium">Free insurance benefit &amp; prior authorization check before treatment</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        </span>
+                        <span class="text-sm text-midnight font-medium">Same-week evaluations in Edison, Kendall Park, or NJ Telehealth</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        </span>
+                        <span class="text-sm text-midnight font-medium">No physician referral required for most plans</span>
+                    </li>
+                </ul>
+
+                <div class="space-y-3.5 mb-6">
+                    <a href="tel:+17323791797" class="flex items-center gap-3.5 p-4 bg-white rounded-xl border border-gold/20 shadow-sm hover:border-gold hover:shadow-md transition-all group">
+                        <span class="w-11 h-11 rounded-full bg-gold text-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        </span>
+                        <div>
+                            <div class="text-[11px] uppercase font-bold tracking-wider text-gold">Call Now for Immediate Scheduling</div>
+                            <div class="text-lg font-bold text-midnight group-hover:text-gold transition-colors">(732) 379-1797</div>
+                        </div>
+                    </a>
+
+                    <div class="flex items-start gap-3.5 p-4 bg-white rounded-xl border border-gray-100 shadow-sm">
+                        <span class="w-11 h-11 rounded-full bg-gold/10 text-gold flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </span>
+                        <div class="text-xs text-gray-600 leading-relaxed">
+                            <div class="text-[11px] uppercase font-bold tracking-wider text-gray-500 mb-0.5">Central NJ Clinic Locations</div>
+                            <div><strong class="text-midnight">Edison:</strong> 35-37 Progress St, Suite AA5, Edison, NJ 08820</div>
+                            <div><strong class="text-midnight">Kendall Park:</strong> 3086 NJ-27 #10, Kendall Park, NJ 08824</div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3.5 p-4 bg-white rounded-xl border border-gray-100 shadow-sm">
+                        <span class="w-11 h-11 rounded-full bg-gold/10 text-gold flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </span>
+                        <div>
+                            <div class="text-[11px] uppercase font-bold tracking-wider text-gray-500">Office Hours</div>
+                            <div class="text-sm font-bold text-midnight">Monday – Friday: 9:00 AM – 5:00 PM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-white/90 rounded-2xl border border-gold/20">
+                    <div class="text-xs font-bold text-midnight uppercase tracking-wider mb-2">Accepted Insurance Plans</div>
+                    <div class="flex flex-wrap gap-1.5 mb-2">
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">Medicare</span>
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">Horizon BCBS</span>
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">Aetna</span>
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">Cigna</span>
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">UnitedHealthcare</span>
+                        <span class="px-2.5 py-1 bg-beige-dark text-midnight text-[11px] font-semibold rounded-full border border-gold/15">Oxford</span>
+                    </div>
+                    <p class="text-[11px] text-gray-500 leading-relaxed m-0">Our team handles 100% of prior authorization paperwork on your behalf.</p>
+                </div>
+            </div>
+
+            <!-- Right Form Column -->
+            <div class="lg:col-span-7 min-w-0 reveal delay-1">
+                <div class="bg-white rounded-[2rem] p-6 sm:p-8 border border-gold/20 shadow-[0_20px_50px_rgba(11,25,44,0.09)]">
+                    <div class="text-center mb-5">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider text-gold bg-gold/10 mb-2.5">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                            <?= htmlspecialchars($form_badge) ?>
+                        </span>
+                        <h3 class="text-2xl font-serif font-bold text-midnight mb-1">Request Your Consultation &amp; Insurance Check</h3>
+                        <p class="text-gray-500 text-xs m-0">Takes 60 seconds • Our clinical coordinator responds within 1 business day.</p>
+                    </div>
+                    <iframe src="https://us.makeforms.co/wfidshz" style="width: 100%; height: 530px; border: none; border-radius: 12px;" frameborder="0" loading="lazy" title="Consultation Request Form - Dr. Ritesh Amin"></iframe>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-500">
+                        <span>Prefer to speak directly with our coordinator?</span>
+                        <a href="tel:+17323791797" class="inline-flex items-center gap-1.5 font-bold text-gold hover:text-midnight transition-colors">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            Call (732) 379-1797
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

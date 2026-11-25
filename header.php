@@ -98,17 +98,52 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
           "url": "https://drriteshamin.com",
           "logo": "https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png",
           "image": "https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png",
-          "description": "Board-certified physician specializing in FDA-cleared Transcranial Magnetic Stimulation (TMS), Spravato (Esketamine), and innovative psychiatric & neurological care in Edison, NJ.",
+          "description": "ABPN board-certified psychiatrist specializing in FDA-cleared Transcranial Magnetic Stimulation (TMS), Deep TMS, Accelerated iTBS, Spravato (Esketamine), Ketamine infusions, and neurological & psychiatric care in Edison and Kendall Park, NJ.",
           "telephone": "+1-732-379-1797",
           "email": "psychiatrycare@gmail.com",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Edison Medical Center",
+            "streetAddress": "35-37 Progress St, Suite AA5",
             "addressLocality": "Edison",
             "addressRegion": "NJ",
             "postalCode": "08820",
             "addressCountry": "US"
           },
+          "location": [
+            {
+              "@type": "MedicalClinic",
+              "name": "Dr. Ritesh Amin, MD - Edison Clinic",
+              "telephone": "+1-732-379-1797",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "35-37 Progress St, Suite AA5",
+                "addressLocality": "Edison",
+                "addressRegion": "NJ",
+                "postalCode": "08820",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "MedicalClinic",
+              "name": "Dr. Ritesh Amin, MD - Kendall Park Clinic",
+              "telephone": "+1-732-379-1797",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3086 NJ-27 #10",
+                "addressLocality": "Kendall Park",
+                "addressRegion": "NJ",
+                "postalCode": "08824",
+                "addressCountry": "US"
+              }
+            }
+          ],
+          "areaServed": [
+            {"@type": "State", "name": "New Jersey"},
+            {"@type": "AdministrativeArea", "name": "Middlesex County, NJ"},
+            {"@type": "AdministrativeArea", "name": "Somerset County, NJ"},
+            {"@type": "AdministrativeArea", "name": "Mercer County, NJ"},
+            {"@type": "AdministrativeArea", "name": "Union County, NJ"}
+          ],
           "geo": {
             "@type": "GeoCoordinates",
             "latitude": 40.597565,
@@ -426,7 +461,13 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </a>
                     </div>
                 </div>
-                <a href="/contact.php" class="btn btn-primary btn-sm nav-cta">Schedule a Consultation</a>
+                <div class="flex items-center gap-3">
+                    <a href="tel:+17323791797" class="nav-call-btn" aria-label="Call Dr. Ritesh Amin Clinic">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>(732) 379-1797</span>
+                    </a>
+                    <a href="/contact.php" class="btn btn-primary btn-sm nav-cta">Schedule a Consultation</a>
+                </div>
             </div>
 
             <!-- Mobile hamburger -->
@@ -526,8 +567,12 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                 <a href="/contact.php" class="mobile-link">Contact</a>
             </div>
 
-            <div class="mobile-nav-cta">
-                <a href="/contact.php" class="btn btn-primary w-full">Schedule a Consultation</a>
+            <div class="mobile-nav-cta flex flex-col gap-3">
+                <a href="/contact.php" class="btn btn-primary w-full">Verify Insurance &amp; Book Consultation</a>
+                <a href="tel:+17323791797" class="btn-call-solid w-full py-3.5 px-6">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>Call (732) 379-1797</span>
+                </a>
             </div>
         </div>
     </div>

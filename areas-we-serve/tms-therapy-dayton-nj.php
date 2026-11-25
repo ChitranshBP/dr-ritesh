@@ -10,6 +10,66 @@ $extra_css = '
     .bihero-orb-2 { position: absolute; bottom: -35%; left: -6%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(37,111,168,0.08) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
     @media (max-width: 640px) { .bihero { padding: 8rem 0 3rem; } }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/areas-we-serve/tms-therapy-dayton-nj#webpage",
+      "url": "https://drriteshamin.com/areas-we-serve/tms-therapy-dayton-nj",
+      "name": "TMS Therapy Near Dayton, NJ | Dr. Ritesh Amin",
+      "description": "Advanced TMS therapy for mental health and neurological conditions serving Dayton, NJ. FDA-cleared, non-invasive brain stimulation. Call (732) 379-1797.",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "TMS Therapy & Psychiatric Care in Central NJ, NJ",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "Advanced TMS therapy for mental health and neurological conditions serving Dayton, NJ. FDA-cleared, non-invasive brain stimulation. Call (732) 379-1797.",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Central NJ, NJ"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Central NJ, NJ"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TMS Therapy & Psychiatric Care in Central NJ, NJ",
+          "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-dayton-nj"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include __DIR__ . '/../header.php';
 include __DIR__ . '/../_locations-tab.php';
 ?>
@@ -26,11 +86,11 @@ include __DIR__ . '/../_locations-tab.php';
                 </h2>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed mb-8">
-                    Residents of Dayton, NJ have access to advanced, FDA-cleared Transcranial Magnetic Stimulation (TMS) therapy with <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>. Conveniently located near Dayton, our practice provides personalized, non-invasive, medication-free treatment for depression, anxiety, OCD, and select neurological conditions. Our goal is to help patients achieve lasting symptom relief and improve their overall quality of life.
+                    Residents of Dayton, NJ have access to advanced, FDA-cleared Transcranial Magnetic Stimulation (TMS) therapy with <a href="/dr-ritesh-amin.php" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin</a>. Conveniently located near Dayton, our practice provides personalized, non-invasive, medication-free treatment for depression, anxiety, OCD, and select neurological conditions. Our goal is to help patients achieve lasting symptom relief and improve their overall quality of life.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mb-8">
-                    <a href="/contact.php" class="btn btn-primary shadow-lg shadow-gold/20">Book a Consultation</a>
-                    <a href="tel:+17323791797" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all">Call (732) 379-1797</a>
+                    <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
                 <div class="flex flex-wrap justify-center gap-3">
                     <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium text-white/80 border border-white/20 bg-white/5"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>FDA-Cleared</span>
@@ -41,6 +101,20 @@ include __DIR__ . '/../_locations-tab.php';
         </div>
     </section>
 
+    <?php
+$ai_summary_eyebrow = 'Local Clinic Guide · Central NJ, NJ';
+$ai_summary_title = 'Quick Facts: TMS Therapy Serving Central NJ, NJ';
+$ai_summary_answer = 'Residents of <strong>Central NJ, NJ</strong> have direct access to FDA-cleared TMS therapy, Deep TMS, Spravato®, and psychiatric &amp; neurological care with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison (08820) and Kendall Park (08824) offices.';
+$ai_summary_facts = [
+    'Community Served' => 'Central NJ, New Jersey',
+    'Treatments Offered' => 'TMS Therapy, Spravato®, Ketamine, Medication Management',
+    'Conditions Treated' => 'Depression, Anxiety, OCD, PTSD, Migraine, Stroke, ADHD',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
     <!-- Services Section -->
     <section class="services-section" id="services">
         <div class="container services-container">
@@ -297,12 +371,22 @@ include __DIR__ . '/../_locations-tab.php';
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board Certified by the ABPN</li>
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Specialized expertise in Neuromodulation</li>
                     </ul>
-                    <a href="/contact.php" class="btn btn-primary mt-6">Book a Consultation</a>
+                    <a href="#consultation-form" class="btn btn-primary mt-6">Verify Insurance &amp; Book TMS Consultation</a>
                 </div>
             </div>
         </div>
     </section>
 
+    <?php include dirname(__DIR__) . '/_tms-cta-banner.php'; ?>
+
+<?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
+
+<?php
+$form_eyebrow = 'Serving Central NJ, NJ · Free Insurance Check';
+$form_heading = 'Book Your Consultation Near Central NJ, NJ';
+$form_subtext = 'Verify your insurance benefits and schedule an evaluation with Dr. Ritesh Amin for Central NJ and surrounding communities.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
     <!-- FAQ Section -->
     <section class="tms-section bg-white" id="faq">
         <div class="container tms-container">
@@ -368,10 +452,10 @@ include __DIR__ . '/../_locations-tab.php';
     <section class="closing-cta" id="take-action">
         <div class="container text-center reveal">
             <h2 class="section-title text-white">Ready to Start Your TMS Journey?</h2>
-            <p class="section-subtitle text-white/70 mb-8 lg:whitespace-nowrap">Schedule your consultation today and take the first step toward lasting relief.</p>
+            <p class="section-subtitle text-white/70 mb-8">Schedule your consultation today and take the first step toward lasting relief.</p>
             <div class="flex flex-wrap justify-center gap-4 mt-6">
                 <a href="tel:+17323791797" class="btn btn-primary py-4 px-10 rounded-full text-lg shadow-[0_10px_30px_rgba(37,111,168,0.4)] hover:-translate-y-1 transition-transform">Call (732) 379-1797</a>
-                <a href="/contact.php" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all py-4 px-10 rounded-full text-lg">Book a Consultation</a>
+                <a href="#consultation-form" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all py-4 px-10 rounded-full text-lg">Verify Insurance &amp; Book TMS Consultation</a>
             </div>
         </div>
     </section>

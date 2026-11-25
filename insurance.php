@@ -900,13 +900,26 @@ include 'header.php';
         </div>
     </section>
 
+    <?php
+    $form_eyebrow = 'Free Insurance Benefit Check';
+    $form_heading = 'Verify Your TMS &amp; Psychiatric Insurance Coverage';
+    $form_subtext = 'Submit your details and our insurance specialists will verify your benefits and out-of-pocket coverage within 24 hours.';
+    include __DIR__ . '/_consultation-form-partial.php';
+    ?>
+
     <!-- Closing CTA -->
     <section class="closing-cta py-16 lg:py-20 relative overflow-hidden" id="take-action">
         <div class="container mx-auto px-4 max-w-4xl text-center reveal relative z-10">
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Your Health Comes First</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Don't Let Cost Be a Barrier</h2>
-            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">We'll work with you to find the most affordable path to the care you deserve.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+            <p class="text-xl text-white/80 mb-10 max-w-2xl mx-auto">We'll work with you to find the most affordable path to the care you deserve.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#consultation-form" class="btn btn-primary py-5 px-10 text-lg">Verify Insurance &amp; Book TMS</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-5 px-10 text-lg">
+                    <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <span>Call (732) 379-1797</span>
+                </a>
+            </div>
         </div>
     </section>
 

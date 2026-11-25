@@ -167,15 +167,11 @@ include 'header.php';
                 <div class="hero-rule"></div>
                 <p class="hero-subtitle">FDA-approved, non-invasive brain stimulation therapy tailored by Dr. Ritesh
                     Amin for treatment-resistant depression, anxiety, and complex psychiatric conditions.</p>
-                <div class="hero-actions">
-                    <a href="contact.php" class="btn btn-primary">Schedule a Consultation</a>
-                    <a href="#tms-therapy" class="btn btn-ghost">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10" />
-                            <path d="M10 8l6 4-6 4V8z" />
-                        </svg>
-                        Explore TMS
+                <div class="hero-actions flex flex-wrap gap-4">
+                    <a href="#consultation-form" class="btn btn-primary">Verify Insurance &amp; Book TMS</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <span>Call (732) 379-1797</span>
                     </a>
                 </div>
                 <div class="hero-stats">
@@ -1063,13 +1059,26 @@ include 'header.php';
     });
 </script>
 
+<?php
+$form_eyebrow = 'Free Insurance Verification & Scheduling';
+$form_heading = 'Book Your TMS & Psychiatry Consultation in NJ';
+$form_subtext = 'Verify your insurance coverage within 24 hours and schedule an in-person evaluation in Edison or Kendall Park, NJ.';
+include __DIR__ . '/_consultation-form-partial.php';
+?>
+
 <!-- Closing CTA -->
 <section class="closing-cta">
     <div class="container text-center reveal">
         <h2 class="section-title text-white">Take the First Step Toward Better Mental Health</h2>
-        <p class="section-subtitle text-white/70 mb-8">You don't have to navigate this journey alone. Dr. Amin and our
+        <p class="section-subtitle text-white/80 mb-8">You don't have to navigate this journey alone. Dr. Amin and our
             dedicated team are here to help you regain your life.</p>
-        <a href="contact.php" class="btn btn-primary py-5 px-12 text-lg mt-6">Book Your Consultation Today</a>
+        <div class="flex flex-wrap justify-center gap-4 mt-6">
+            <a href="#consultation-form" class="btn btn-primary py-5 px-10 text-lg">Book Your TMS Consultation</a>
+            <a href="tel:+17323791797" class="btn-call-solid py-5 px-10 text-lg">
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Call (732) 379-1797</span>
+            </a>
+        </div>
     </div>
 </section>
 

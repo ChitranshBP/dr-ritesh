@@ -37,6 +37,66 @@ $extra_css = '
         }
 ';
 
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/neurologist-kendall-park-nj/#webpage",
+      "url": "https://drriteshamin.com/neurologist-kendall-park-nj/",
+      "name": "Neurologist in Kendall Park, NJ | Dr. Ritesh Amin",
+      "description": "Looking for a neurologist in Kendall Park, NJ? Dr. Ritesh Amin provides expert neurological evaluations, customized care plans, and advanced treatments for patients in Kendall Park and surrounding communities.",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "Comprehensive Neurological Evaluation & TMS Care",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "Looking for a neurologist in Kendall Park, NJ? Dr. Ritesh Amin provides expert neurological evaluations, customized care plans, and advanced treatments for patients in Kendall Park and surrounding communities.",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Neurology",
+          "Psychiatry",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Kendall Park, NJ"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Kendall Park, NJ"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Comprehensive Neurological Evaluation & TMS Care",
+          "item": "https://drriteshamin.com/neurologist-kendall-park-nj/"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include '../header.php';
 ?>
 
@@ -58,12 +118,26 @@ include '../header.php';
             Providing comprehensive neurological evaluation and personalized care to patients in Kendall Park and surrounding communities.
         </p>
         <div class="flex flex-col sm:flex-row gap-6">
-            <a href="/contact.php" class="btn btn-primary text-center px-8 py-4 rounded-full text-lg font-semibold bg-white text-midnight hover:bg-gold hover:text-white transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">Schedule a Consultation</a>
+            <a href="#consultation-form" class="btn btn-primary text-center px-8 py-4 rounded-full text-lg font-semibold bg-white text-midnight hover:bg-gold hover:text-white transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">Schedule a Consultation</a>
             <a href="/neurology-tms-therapy.php" class="btn btn-secondary text-center px-8 py-4 rounded-full text-lg font-semibold bg-transparent border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all">Explore Neurology Care</a>
         </div>
     </div>
 </section>
 
+<?php
+$ai_summary_eyebrow = 'Local Neurology Summary · Kendall Park, NJ';
+$ai_summary_title = 'Quick Facts: Neurologist in Kendall Park, NJ';
+$ai_summary_answer = '<strong>Dr. Ritesh Amin, MD</strong> provides comprehensive neurological evaluations, migraine care, neuropathy assessment, memory evaluations, and neuromodulation at <strong>3086 NJ-27 #10, Kendall Park, NJ 08824</strong>. Patients throughout South Brunswick, Princeton, Franklin Park, and Middlesex/Somerset counties can self-refer or schedule directly.';
+$ai_summary_facts = [
+    'Kendall Park Clinic' => '3086 NJ-27 #10, Kendall Park, NJ 08824',
+    'Specialty Care' => 'Migraine, Neuropathy, Memory/Dementia, Seizures, Stroke, TMS',
+    'Physician' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Office Hours' => 'Monday – Friday: 9:00 AM – 5:00 PM',
+    'Direct Scheduling' => '(732) 379-1797 • Same-Week Consultations',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
 <!-- SECTION 2: NEUROLOGY CARE IN KENDALL PARK -->
 <section id="neurology-care" class="py-24 bg-beige relative">
     <div class="container max-w-7xl relative z-10">
@@ -333,6 +407,15 @@ include '../header.php';
     </div>
 </section>
 
+<?php include dirname(__DIR__) . '/_tms-cta-banner.php'; ?>
+
+<?php
+$form_eyebrow = 'Kendall Park Clinic · 3086 NJ-27 #10';
+$form_heading = 'Schedule Your Neurological Consultation in Kendall Park, NJ';
+$form_subtext = 'Verify your insurance coverage and book an appointment at our Kendall Park office on Route 27.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
+
 <!-- SECTION 6: LOCAL SEO & SERVING AREAS -->
 <section class="py-24 bg-midnight text-white relative border-t border-white/10">
     <div class="container max-w-5xl text-center reveal">
@@ -396,8 +479,8 @@ include '../header.php';
                 Take the next step in understanding your neurological health. Contact our office to determine whether Dr. Amin's neurological services are appropriate for your specific clinical needs.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-6">
-                <a href="/contact.php" class="btn btn-primary px-10 py-4 rounded-full font-semibold bg-gold hover:bg-gold-light transition-all shadow-xl text-lg">Schedule a Consultation</a>
-                <a href="tel:+17323791797" class="btn btn-secondary px-10 py-4 rounded-full font-semibold border-2 border-white text-white hover:bg-white hover:text-midnight transition-all text-lg">Contact Our Office</a>
+                <a href="#consultation-form" class="btn btn-primary px-10 py-4 rounded-full font-semibold bg-gold hover:bg-gold-light transition-all shadow-xl text-lg">Schedule a Consultation</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-lg"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
         </div>
     </div>

@@ -56,6 +56,66 @@ $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     @media (max-width: 991px) { .bi-condition { padding: 3.5rem 0; } .bi-cards-grid { grid-template-columns: repeat(2, 1fr); } .bi-how-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); } .bi-split { grid-template-columns: 1fr !important; gap: 2.5rem; } }
     @media (max-width: 640px) { .bi-condition { padding: 3rem 0; } .bi-how-grid { margin-top: 2.5rem; } .bihero { padding: 8rem 0 3rem; } .bi-cards-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; } .bi-stat { padding: 1.25rem 0.75rem; } .bi-stat-num { font-size: 2rem; } .bi-condition h2 { font-size: 1.75rem; } }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/psychiatry/tms-for-adhd-east-brunswick-nj#webpage",
+      "url": "https://drriteshamin.com/psychiatry/tms-for-adhd-east-brunswick-nj",
+      "name": "TMS for ADHD near East Brunswick, NJ | Dr. Ritesh Amin",
+      "description": "FDA-cleared TMS for ADHD near East Brunswick, NJ (Middlesex County). Convenient care for East Brunswick residents at our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)). Call (732) 379-1797.",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "TMS for ADHD near East Brunswick, NJ",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "FDA-cleared TMS for ADHD near East Brunswick, NJ (Middlesex County). Convenient care for East Brunswick residents at our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)). Call (732) 379-1797.",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "East Brunswick, NJ"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "East Brunswick, NJ"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TMS for ADHD near East Brunswick, NJ",
+          "item": "https://drriteshamin.com/psychiatry/tms-for-adhd-east-brunswick-nj"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -71,11 +131,11 @@ include __DIR__ . '/../header.php';
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">TMS for ADHD near <span class="text-gold-light">East Brunswick, NJ</span></h1>
             <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
             <p class="text-lg text-white/75 max-w-2xl mx-auto leading-relaxed">
-                Board-certified specialist <a href="/dr-ritesh-amin" class="text-gold hover:underline">Dr. Ritesh Amin</a> delivers advanced, non-invasive Transcranial Magnetic Stimulation (TMS) for attention-deficit / hyperactivity disorder (adhd) serving patients living near East Brunswick and across Central New Jersey from our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)).
+                Board-certified specialist <a href="/dr-ritesh-amin" class="text-white underline font-semibold hover:text-gold-light ">Dr. Ritesh Amin</a> delivers advanced, non-invasive Transcranial Magnetic Stimulation (TMS) for attention-deficit / hyperactivity disorder (adhd) serving patients living near East Brunswick and across Central New Jersey from our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)).
             </p>
             <div class="flex flex-wrap justify-center gap-4 mt-8">
-                <a href="/contact" class="btn btn-primary shadow-lg shadow-gold/20">Schedule Consultation</a>
-                <a href="tel:+17323791797" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all">Call (732) 379-1797</a>
+                <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
             <div class="flex flex-wrap justify-center gap-3 mt-8 text-xs text-white/70">
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10"><svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
@@ -97,6 +157,22 @@ include __DIR__ . '/../header.php';
         </div>
     </div>
 </section>
+
+<?php
+$ai_summary_eyebrow = 'Local Clinical Summary · East Brunswick, NJ';
+$ai_summary_title = 'Quick Clinical Answers: TMS for ADHD near East Brunswick, NJ';
+$ai_summary_answer = 'Patients in <strong>East Brunswick, NJ</strong> can receive <strong>TMS for ADHD near East Brunswick, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for ADHD near East Brunswick, NJ (Middlesex County). Convenient care for East Brunswick residents at our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)). Call (732) 379-1797.';
+$ai_summary_facts = [
+    'Service & Condition' => 'TMS for ADHD near East Brunswick, NJ',
+    'Service Area' => 'East Brunswick, New Jersey',
+    'Proximity & Access' => 'Approx. 8-10 miles (15-18 mins)',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
+
 
 <!-- Clinical Overview -->
 <div class="bi-condition" id="overview">
@@ -271,7 +347,7 @@ include __DIR__ . '/../header.php';
                     </div>
                 </div>
                 <div class="pt-4 border-t border-gray-100 flex flex-wrap gap-4">
-                    <a href="/contact" class="btn btn-primary text-sm py-3 px-6">Book an Evaluation</a>
+                    <a href="#consultation-form" class="btn btn-primary text-sm py-3 px-6">Book an Evaluation</a>
                     <a href="tel:+17323791797" class="btn-call-outline">
                         <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                         <span>Call (732) 379-1797</span>
@@ -310,7 +386,17 @@ include __DIR__ . '/../header.php';
 </section>
 
 <!-- Reviews Partial -->
+<?php include dirname(__DIR__) . '/_tms-cta-banner.php'; ?>
+
 <?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
+
+<?php
+$form_eyebrow = 'Serving East Brunswick, NJ · Free Insurance Check';
+$form_heading = 'Schedule Your Consultation Near East Brunswick, NJ';
+$form_subtext = 'Request an appointment and complimentary insurance verification for East Brunswick residents at our nearby Kendall Park or Edison clinic.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
+
 
 <!-- FAQ Section -->
 <section class="py-14 md:py-20 bg-white" id="faq">
@@ -618,8 +704,8 @@ include __DIR__ . '/../header.php';
             Experience advanced, non-invasive neuromodulation with Dr. Ritesh Amin. Contact our clinical team today to schedule your consultation.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact" class="btn btn-primary py-5 px-12 text-lg">Book Consultation Today</a>
-            <a href="tel:+17323791797" class="btn btn-ghost !border-white/30 !text-white hover:!bg-white hover:!text-midnight py-5 px-8 text-lg">Call (732) 379-1797</a>
+            <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg">Book Your TMS Consultation</a>
+            <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
         </div>
         <p class="text-sm text-white/50 mt-6">
             View our comprehensive guide on <a href="/psychiatry/tms-for-adhd" class="underline hover:text-white">TMS for ADHD</a>.

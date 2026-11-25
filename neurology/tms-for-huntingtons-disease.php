@@ -67,6 +67,66 @@ $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     @media (max-width: 991px) { .bi-condition { padding: 3.5rem 0; } .bi-cards-grid { grid-template-columns: repeat(2, 1fr); } .bi-how-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); } .bi-split { grid-template-columns: 1fr !important; gap: 2.5rem; } }
     @media (max-width: 640px) { .bi-condition { padding: 3rem 0; } .bi-how-grid { margin-top: 2.5rem; } .bihero { padding: 8rem 0 3rem; } .bi-cards-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; } .bi-stat { padding: 1.25rem 0.75rem; } .bi-stat-num { font-size: 2rem; } .bi-cta-card { grid-template-columns: 1fr; padding: 2rem; text-align: center; } .bi-condition h2 { font-size: 1.75rem; } }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease#webpage",
+      "url": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease",
+      "name": "TMS Therapy for Huntington\\",
+      "description": "Advanced TMS therapy for Huntington\\",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "TMS for Huntington's Disease (HD) in Edison, NJ",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "Advanced TMS therapy for Huntington\\",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Edison, NJ & Central New Jersey"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TMS for Huntington's Disease (HD) in Edison, NJ",
+          "item": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -85,8 +145,9 @@ include __DIR__ . '/../header.php';
                     Addressing the psychiatric and cognitive symptoms of Huntington's Disease through targeted, non-invasive brain stimulation to improve quality of life.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-10">
-                    <a href="/contact.php" class="btn btn-primary shadow-lg shadow-gold/20">Schedule a Consultation</a>
+                    <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
                     <a href="#understanding" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all">Explore HD Therapy</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
             </div>
         </div>
@@ -99,10 +160,26 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">Non-Inv</div><div class="bi-stat-label">Non-Invasive Therapy</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Neuro</div><div class="bi-stat-label">Neuroprotective Potential</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Dual</div><div class="bi-stat-label">Motor &amp; Mood Relief</div></div>
-                <div class="bi-stat"><div class="bi-stat-num"></div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
             </div>
         </div>
     </section>
+
+<?php
+$ai_summary_eyebrow = 'Clinical Summary & Key Facts';
+$ai_summary_title = 'Quick Clinical Answers: TMS for Huntington\'s Disease (HD) in Edison, NJ';
+$ai_summary_answer = '<strong>TMS for Huntington\'s Disease (HD) in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Huntington\\';
+$ai_summary_facts = [
+    'Treatment Focus' => 'TMS for Huntington\'s Disease (HD) in Edison, NJ',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
+    'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
+    'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
+
 
     <!-- SECTION 1: Understanding HD -->
     <div class="bi-condition" id="understanding">
@@ -312,6 +389,14 @@ include __DIR__ . '/../header.php';
     
 <?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
 
+<?php
+$form_eyebrow = 'Free Insurance Check & Scheduling';
+$form_heading = 'Schedule Your TMS for Huntington\'s Disease (HD) in Edison, NJ Consultation';
+$form_subtext = 'Verify your insurance coverage and book an evaluation with ABPN board-certified specialist Dr. Ritesh Amin, MD.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
+
+
     <!-- FAQ Section -->
     <section class="py-14 md:py-20 bg-white" id="faq">
         <div class="container mx-auto px-4 max-w-4xl">
@@ -400,10 +485,11 @@ include __DIR__ . '/../header.php';
                     <p class="text-white/60 text-sm leading-relaxed max-w-md mb-0">If medications aren't adequately managing the psychiatric or cognitive symptoms of HD, explore how targeted TMS can help.</p>
                 </div>
                 <div class="relative z-10 flex flex-col items-center gap-4">
-                    <a href="/contact.php" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
+                    <a href="#consultation-form" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
                         Schedule Evaluation
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-5 h-5 ml-2 inline-block" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-3.5 px-7 text-sm bi-cta-card-call-added"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
             </div>
         </div>
@@ -415,7 +501,10 @@ include __DIR__ . '/../header.php';
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Reclaim Quality of Life</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Manage HD Symptoms Differently</h2>
             <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">Non-invasive. Non-pharmacological. Discover how TMS can address the psychiatric and cognitive burden of Huntington's Disease.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+            <div class="flex flex-wrap justify-center gap-4 mt-2">
+                <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
+            </div>
             <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-alzheimers-dementia.php" class="underline hover:text-white">TMS for Alzheimer's</a> and <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a>.
         </div>
     </section>

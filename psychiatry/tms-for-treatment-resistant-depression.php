@@ -67,6 +67,66 @@ $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     @media (max-width: 991px) { .bi-condition { padding: 3.5rem 0; } .bi-cards-grid { grid-template-columns: repeat(2, 1fr); } .bi-how-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); } .bi-split { grid-template-columns: 1fr !important; gap: 2.5rem; } }
     @media (max-width: 640px) { .bi-condition { padding: 3rem 0; } .bi-how-grid { margin-top: 2.5rem; } .bihero { padding: 8rem 0 3rem; } .bi-cards-grid { grid-template-columns: 1fr; } .bi-stats-row { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; } .bi-stat { padding: 1.25rem 0.75rem; } .bi-stat-num { font-size: 2rem; } .bi-cta-card { grid-template-columns: 1fr; padding: 2rem; text-align: center; } .bi-condition h2 { font-size: 1.75rem; } }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression#webpage",
+      "url": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression",
+      "name": "TMS Therapy for Treatment-Resistant Depression | Dr. Ritesh Amin – Edison, NJ",
+      "description": "Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "TMS for Treatment-Resistant Depression in Edison, NJ",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Edison, NJ & Central New Jersey"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TMS for Treatment-Resistant Depression in Edison, NJ",
+          "item": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -85,8 +145,9 @@ include __DIR__ . '/../header.php';
                     When multiple medications have failed, TMS offers a proven, FDA-cleared alternative to reclaim your life from severe, persistent depression.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-10">
-                    <a href="/contact.php" class="btn btn-primary shadow-lg shadow-gold/20">Schedule a Consultation</a>
+                    <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
                     <a href="#what-is-trd" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all">Explore Therapy</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
             </div>
         </div>
@@ -99,10 +160,26 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">2+</div><div class="bi-stat-label">Meds Failed</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for TRD</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">30%</div><div class="bi-stat-label">Of MDD is TRD</div></div>
-                <div class="bi-stat"><div class="bi-stat-num"></div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
             </div>
         </div>
     </section>
+
+<?php
+$ai_summary_eyebrow = 'Clinical Summary & Key Facts';
+$ai_summary_title = 'Quick Clinical Answers: TMS for Treatment-Resistant Depression in Edison, NJ';
+$ai_summary_answer = '<strong>TMS for Treatment-Resistant Depression in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.';
+$ai_summary_facts = [
+    'Treatment Focus' => 'TMS for Treatment-Resistant Depression in Edison, NJ',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
+    'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
+    'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
+
 
     <!-- SECTION 1: What is TRD? -->
     <div class="bi-condition" id="what-is-trd">
@@ -184,7 +261,7 @@ include __DIR__ . '/../header.php';
                     <div class="bi-card">
                         <div class="bi-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
                         <h4>Spravato Synergy</h4>
-                        <p>As an interventional psychiatrist, Dr. Amin can combine TMS with <a href="/what-is-spravato.php">Spravato</a> (Esketamine) to aggressively treat rigid TRD.</p>
+                        <p>As an interventional psychiatrist, Dr. Amin can combine TMS with <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (Esketamine) to aggressively treat rigid TRD.</p>
                     </div>
                 </div>
             </div>
@@ -241,7 +318,7 @@ include __DIR__ . '/../header.php';
                     <h2 class="text-[2rem] md:text-[2.5rem] leading-tight font-serif font-bold mb-6 text-white">Meet Dr. Ritesh Amin, MD</h2>
                     <h3 class="text-xl text-[#c1d9f8] mb-8 font-light border-b border-white/10 pb-6">Board Certified Psychiatrist</h3>
                     <p class="text-lg text-white/80 leading-relaxed mb-6">
-                        Having witnessed countless patients lose hope after cycling through dozens of medications, Dr. Amin specializes specifically in Treatment-Resistant Depression. He operates as an expert in Interventional Psychiatry—using advanced tools like TMS, Ketamine, and <a href="/what-is-spravato.php">Spravato</a> to aggressively and successfully manage diseases that others have given up on.
+                        Having witnessed countless patients lose hope after cycling through dozens of medications, Dr. Amin specializes specifically in Treatment-Resistant Depression. He operates as an expert in Interventional Psychiatry—using advanced tools like TMS, Ketamine, and <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> to aggressively and successfully manage diseases that others have given up on.
                     </p>
                     <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
                         Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -252,6 +329,14 @@ include __DIR__ . '/../header.php';
     </section>
 
         <?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
+
+<?php
+$form_eyebrow = 'Free Insurance Check & Scheduling';
+$form_heading = 'Schedule Your TMS for Treatment-Resistant Depression in Edison, NJ Consultation';
+$form_subtext = 'Verify your insurance coverage and book an evaluation with ABPN board-certified specialist Dr. Ritesh Amin, MD.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
+
 
     <!-- FAQ Section -->
     <section class="py-14 md:py-20 bg-white" id="faq">
@@ -309,7 +394,7 @@ include __DIR__ . '/../header.php';
                     </button>
                     <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
                         <div class="p-6 pt-0 text-gray-600 leading-relaxed">
-                            Yes, in severe cases of TRD, Dr. Amin may utilize both modalities. TMS builds long-term neural pathways, while <a href="/what-is-spravato.php">Spravato</a> (esketamine) can provide rapid, acute relief from severe depressive symptoms.
+                            Yes, in severe cases of TRD, Dr. Amin may utilize both modalities. TMS builds long-term neural pathways, while <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (esketamine) can provide rapid, acute relief from severe depressive symptoms.
                         </div>
                     </div>
                 </div>
@@ -334,8 +419,11 @@ include __DIR__ . '/../header.php';
         <div class="container mx-auto px-4 max-w-4xl text-center reveal relative z-10">
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Don't Accept Depression As Normal</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Find Your Breakthrough</h2>
-            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">It's time to try a treatment that works differently. Contact <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> to discover if TMS is the right path forward for your TRD.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">It's time to try a treatment that works differently. Contact <a href="/dr-ritesh-amin.php" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin</a> to discover if TMS is the right path forward for your TRD.</p>
+            <div class="flex flex-wrap justify-center gap-4 mt-2">
+                <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
+            </div>
             <p class="text-sm text-white/50 mt-6">Also learn about <a href="/psychiatry/tms-for-ocd.php" class="underline hover:text-white">TMS for OCD</a> and <a href="/psychiatry/tms-for-bipolar-depression.php" class="underline hover:text-white">TMS for Bipolar Depression</a>.
         </div>
     </section>

@@ -45,8 +45,15 @@ $total = count($locations);
                 <h1 class="text-4xl lg:text-5xl font-serif text-white leading-tight mb-4">Service Locations</h1>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed">
-                    <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> provides advanced TMS therapy to patients across <?php echo $total; ?> communities in central New Jersey. Select a location below to learn more.
+                    <a href="/dr-ritesh-amin.php" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin</a> provides advanced TMS therapy to patients across <?php echo $total; ?> communities in central New Jersey. Select a location below to learn more.
                 </p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <a href="/contact.php" class="btn btn-primary py-3.5 px-7">Verify Insurance &amp; Book TMS</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-3.5 px-7">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <span>Call (732) 379-1797</span>
+                    </a>
+                </div>
             </div>
         </div>
     </section>

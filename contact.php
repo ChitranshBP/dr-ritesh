@@ -227,7 +227,7 @@ include 'header.php';
                 </h1>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed">
-                    Whether you're exploring TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, or Ketamine infusions — or simply seeking compassionate psychiatric care — we're here to answer your questions and help you take the first step.
+                    Whether you're exploring TMS therapy, <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a>, or Ketamine infusions — or simply seeking compassionate psychiatric care — we're here to answer your questions and help you take the first step.
                 </p>
             </div>
         </div>

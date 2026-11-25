@@ -403,6 +403,66 @@ $extra_css = '    .section-header.center { margin-bottom: 3rem; }
         .bi-image-wrapper { margin: 1rem 0; border-radius: 1rem; }
     }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/neurology/tms-for-brain-injury-trauma#webpage",
+      "url": "https://drriteshamin.com/neurology/tms-for-brain-injury-trauma",
+      "name": "TMS for Brain Injury & Trauma | Dr. Ritesh Amin – Edison, NJ",
+      "description": "Advanced TMS therapy for brain injuries and trauma in Edison, NJ. Treating Traumatic Brain Injury (TBI), concussions, post-concussion syndrome, and head trauma with precision neuromodulation.",
+      "mainEntity": {
+        "@type": "MedicalProcedure",
+        "name": "TMS for Brain Injury & Trauma in Edison, NJ",
+        "procedureType": "NoninvasiveProcedure",
+        "description": "Advanced TMS therapy for brain injuries and trauma in Edison, NJ. Treating Traumatic Brain Injury (TBI), concussions, post-concussion syndrome, and head trauma with precision neuromodulation.",
+        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Edison, NJ & Central New Jersey"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TMS for Brain Injury & Trauma in Edison, NJ",
+          "item": "https://drriteshamin.com/neurology/tms-for-brain-injury-trauma"
+        }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -421,8 +481,9 @@ include __DIR__ . '/../header.php';
                     Harnessing precision neuromodulation to promote recovery, restore neural function, and accelerate healing after brain injuries and trauma.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-10">
-                    <a href="/contact.php" class="btn btn-primary shadow-lg shadow-gold/20">Schedule a Consultation</a>
+                    <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
                     <a href="#tbi" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all">Explore Conditions</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
             </div>
         </div>
@@ -445,12 +506,28 @@ include __DIR__ . '/../header.php';
                     <div class="bi-stat-label">Cleared Technology</div>
                 </div>
                 <div class="bi-stat">
-                    <div class="bi-stat-num"></div>
+                    <div class="bi-stat-num">0</div>
                     <div class="bi-stat-label">Systemic Side Effects</div>
                 </div>
             </div>
         </div>
     </section>
+
+<?php
+$ai_summary_eyebrow = 'Clinical Summary & Key Facts';
+$ai_summary_title = 'Quick Clinical Answers: TMS for Brain Injury & Trauma in Edison, NJ';
+$ai_summary_answer = '<strong>TMS for Brain Injury & Trauma in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for brain injuries and trauma in Edison, NJ. Treating Traumatic Brain Injury (TBI), concussions, post-concussion syndrome, and head trauma with precision neuromodulation.';
+$ai_summary_facts = [
+    'Treatment Focus' => 'TMS for Brain Injury & Trauma in Edison, NJ',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
+    'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
+    'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include dirname(__DIR__) . '/_ai-summary-partial.php';
+?>
+
 
     <!-- ═══════════════════════════════════════
          SECTION 1: Traumatic Brain Injury (TBI)
@@ -801,6 +878,14 @@ include __DIR__ . '/../header.php';
     <!-- Patient Stories Section -->
         <?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
 
+<?php
+$form_eyebrow = 'Free Insurance Check & Scheduling';
+$form_heading = 'Schedule Your TMS for Brain Injury & Trauma in Edison, NJ Consultation';
+$form_subtext = 'Verify your insurance coverage and book an evaluation with ABPN board-certified specialist Dr. Ritesh Amin, MD.';
+include dirname(__DIR__) . '/_consultation-form-partial.php';
+?>
+
+
     <!-- FAQ Section -->
     <section class="py-14 md:py-20 bg-white" id="faq">
         <div class="container mx-auto px-4 max-w-4xl">
@@ -888,7 +973,7 @@ include __DIR__ . '/../header.php';
                     <p class="text-white/60 text-sm leading-relaxed max-w-md mb-0">Dr. Amin provides thorough neurological evaluations to determine if TMS therapy can benefit your specific injury and recovery goals.</p>
                 </div>
                 <div class="relative z-10 flex flex-col items-center gap-4">
-                    <a href="/contact.php" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
+                    <a href="#consultation-form" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
                         Schedule Evaluation
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-5 h-5 ml-2 inline-block" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
@@ -904,7 +989,10 @@ include __DIR__ . '/../header.php';
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Recovery Begins Here</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Reclaim Your Life After Brain Injury</h2>
             <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">Advanced TMS therapy can help you move past the plateau. Dr. Amin and our team are ready to guide your recovery.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+            <div class="flex flex-wrap justify-center gap-4 mt-2">
+                <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
+            </div>
             <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a> and <a href="/neurology/tms-for-movement-disorders.php" class="underline hover:text-white">TMS for Movement Disorders</a>.
         </div>
     </section>

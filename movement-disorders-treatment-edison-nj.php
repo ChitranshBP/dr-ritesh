@@ -16,6 +16,10 @@ $page_schema_json = <<<'SCHEMA'
                 "@type": "MedicalCondition",
                 "name": "Parkinsonian Tremors, Essential Tremor, Dystonia & Tardive Dyskinesia"
             },
+            "reviewedBy": {
+                "@type": "Physician",
+                "name": "Dr. Ritesh Amin, MD"
+            },
             "provider": {
                 "@type": "Physician",
                 "name": "Dr. Ritesh Amin, MD",
@@ -124,11 +128,11 @@ include __DIR__ . '/header.php';
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">Specialized Movement Disorders Treatment in Edison, NJ</h1>
             <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
             <p class="text-lg text-white/80 max-w-2xl mx-auto leading-relaxed mb-8">
-                Regain physical steadiness, mobility, and confidence. Board-certified physician <a href="/dr-ritesh-amin" class="text-gold-light hover:underline font-semibold">Dr. Ritesh Amin, MD</a> provides targeted psychiatric and neuromodulation care for movement disorders in Edison, NJ.
+                Regain physical steadiness, mobility, and confidence. Board-certified physician <a href="/dr-ritesh-amin" class="text-white underline font-semibold hover:text-gold-light  ">Dr. Ritesh Amin, MD</a> provides targeted psychiatric and neuromodulation care for movement disorders in Edison, NJ.
             </p>
             <div class="flex flex-wrap justify-center gap-4 mt-8">
-                <a href="#consultation-form" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base font-semibold">Schedule Consultation</a>
-                <a href="tel:+17323791797" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all py-4 px-8 text-base font-semibold">Call (732) 379-1797</a>
+                <a href="#consultation-form" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base font-semibold">Verify Insurance &amp; Book TMS Consultation</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
             <div class="flex flex-wrap justify-center gap-3 mt-8 text-xs text-white/70">
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10"><svg class="w-3.5 h-3.5 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Interventions</span>
@@ -151,6 +155,20 @@ include __DIR__ . '/header.php';
     </div>
 </section>
 
+<?php
+$ai_summary_eyebrow = 'Clinical Summary & Key Facts';
+$ai_summary_title = 'Quick Clinical Answers: Specialized Movement Disorders Treatment in Edison, NJ';
+$ai_summary_answer = '<strong>Specialized Movement Disorders Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Expert movement disorders treatment in Edison, NJ. Dr. Ritesh Amin offers specialized psychiatric and neuromodulation care for tremors, dystonia, and motor challenges.';
+$ai_summary_facts = [
+    'Specialty & Focus' => 'Specialized Movement Disorders Treatment in Edison, NJ',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'FDA & Clinical Status' => 'FDA-Cleared & Evidence-Based Protocols',
+    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+];
+include __DIR__ . '/_ai-summary-partial.php';
+?>
 <!-- Clinical Overview -->
 <div class="bi-condition" id="overview">
     <div class="container mx-auto px-4 max-w-6xl">
@@ -310,6 +328,8 @@ include __DIR__ . '/header.php';
 </section>
 
 <!-- Reviews Partial -->
+<?php include __DIR__ . '/_tms-cta-banner.php'; ?>
+
 <?php include __DIR__ . '/_reviews-partial.php'; ?>
 
 <!-- Patient FAQs Section -->
@@ -386,8 +406,8 @@ include __DIR__ . '/header.php';
             Contact Dr. Ritesh Amin's dedicated clinical team in Edison, NJ today to schedule your comprehensive consultation.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg">Book Consultation Today</a>
-            <a href="tel:+17323791797" class="btn btn-ghost !border-white/30 !text-white hover:!bg-white hover:!text-midnight py-5 px-8 text-lg">Call (732) 379-1797</a>
+            <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg">Book Your TMS Consultation</a>
+            <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
         </div>
     </div>
 </section>

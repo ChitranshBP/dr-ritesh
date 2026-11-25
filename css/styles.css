@@ -98,16 +98,19 @@ img {
 }
 
 .btn-primary {
+    background: linear-gradient(135deg, #256fa8 0%, #1b5685 100%);
     background-color: var(--color-gold);
-    color: var(--color-white);
-    box-shadow: 0 4px 15px rgba(37, 111, 168, 0.3);
+    color: var(--color-white) !important;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(37, 111, 168, 0.38);
 }
 
 .btn-primary:hover {
+    background: linear-gradient(135deg, #2f83c4 0%, #256fa8 100%);
     background-color: var(--color-gold-light);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(37, 111, 168, 0.4);
-    color: var(--color-midnight);
+    box-shadow: 0 10px 28px rgba(37, 111, 168, 0.48);
+    color: var(--color-white) !important;
 }
 
 .btn-secondary {
@@ -3856,5 +3859,186 @@ img {
 .btn-call-outline:hover svg {
     color: #ffffff !important;
 }
+
+/* ── High-Contrast White Links on Dark Backgrounds ── */
+.bihero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.banner-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.bio-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.contact-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.faq-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.ins-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.reviews-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.loc-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost),
+.closing-cta a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost) {
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.bihero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.banner-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.bio-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.contact-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.faq-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.ins-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.reviews-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.loc-hero a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover,
+.closing-cta a:not(.btn):not(.btn-call-outline):not(.btn-call-solid):not(.btn-ghost):hover {
+    color: var(--color-gold-light) !important;
+}
+
+/* ── Solid High-Visibility Call Buttons ── */
+.btn-call-solid {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    padding: 1rem 2rem;
+    border-radius: 50px !important;
+    font-family: var(--font-sans) !important;
+    font-weight: 700 !important;
+    font-size: 1rem;
+    text-align: center !important;
+    cursor: pointer !important;
+    background-color: #ffffff !important;
+    color: var(--color-midnight) !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+}
+
+.btn-call-solid:hover {
+    background-color: var(--color-gold-light) !important;
+    border-color: var(--color-gold-light) !important;
+    color: var(--color-midnight) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 28px rgba(93, 173, 238, 0.38) !important;
+}
+
+.nav-call-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.65rem 1.05rem;
+    border-radius: 50px;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    white-space: nowrap;
+    transition: all 0.25s ease;
+    text-decoration: none;
+}
+
+.nav-call-btn:hover {
+    background: #ffffff;
+    color: var(--color-midnight) !important;
+}
+
+#navbar.scrolled .nav-call-btn,
+.navbar.scrolled .nav-call-btn {
+    color: var(--color-midnight) !important;
+    background: rgba(37, 111, 168, 0.08);
+    border-color: var(--color-gold);
+}
+
+#navbar.scrolled .nav-call-btn:hover,
+.navbar.scrolled .nav-call-btn:hover {
+    background: var(--color-gold);
+    color: #ffffff !important;
+}
+
+@media (max-width: 1120px) {
+    .nav-call-btn {
+        display: none;
+    }
+}
+
+/* ── Global Overlap / Grid-Overflow Prevention ── */
+.bi-cta-card > div {
+    min-width: 0;
+}
+
+@media (max-width: 991px) {
+    .bi-cta-card {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+        gap: 1.75rem !important;
+    }
+}
+
+@media (max-width: 1260px) {
+    .nav-links {
+        gap: 1.35rem;
+    }
+    .nav-cta {
+        padding: 0.65rem 1.15rem !important;
+        white-space: nowrap;
+    }
+}
+
+/* ── Smooth Scroll Clearance & Mobile Sticky Conversion Bar ── */
+html {
+    scroll-padding-top: 6.25rem;
+}
+
+.mobile-sticky-cta {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .mobile-sticky-cta {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 950;
+        display: grid;
+        grid-template-columns: 1fr 1.15fr;
+        gap: 0.6rem;
+        padding: 0.75rem 0.9rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+        background: rgba(11, 25, 44, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(93, 173, 238, 0.3);
+        box-shadow: 0 -8px 30px rgba(11, 25, 44, 0.25);
+        transform: translateY(110%);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .mobile-sticky-cta.is-visible {
+        transform: translateY(0);
+    }
+    .mobile-sticky-call,
+    .mobile-sticky-book {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        padding: 0.8rem 0.75rem;
+        border-radius: 9999px;
+        font-family: var(--font-sans);
+        font-size: 0.84rem;
+        font-weight: 700;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+    .mobile-sticky-call {
+        background: rgba(255, 255, 255, 0.1);
+        color: #ffffff;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .mobile-sticky-book {
+        background: var(--color-gold);
+        color: #ffffff;
+        box-shadow: 0 4px 16px rgba(37, 111, 168, 0.45);
+    }
+    body {
+        padding-bottom: 4.5rem;
+    }
+}
+
 
 

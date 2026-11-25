@@ -4,16 +4,62 @@ $page_desc = "Advanced TMS therapy serving Clark, NJ. Board-certified psychiatri
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
-    "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    "name": "TMS Therapy in Clark, NJ | Dr. Ritesh Amin \u2013 Psychiatrist",
-    "description": "Advanced TMS therapy serving Clark, NJ. Board-certified psychiatric care for depression and anxiety. Call (732) 379-1797.",
-    "mainEntity": {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drriteshamin.com/tms-therapy-clark-nj#webpage",
+      "url": "https://drriteshamin.com/tms-therapy-clark-nj",
+      "name": "TMS Therapy in Clark, NJ | Dr. Ritesh Amin \\u2013 Psychiatrist",
+      "description": "Advanced TMS therapy serving Clark, NJ. Board-certified psychiatric care for depression and anxiety. Call (732) 379-1797.",
+      "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "Transcranial Magnetic Stimulation (TMS)",
         "procedureType": "NoninvasiveProcedure",
+        "description": "Advanced TMS therapy serving Clark, NJ. Board-certified psychiatric care for depression and anxiety. Call (732) 379-1797.",
         "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
+      },
+      "author": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD",
+        "medicalSpecialty": [
+          "Psychiatry",
+          "Neurology",
+          "Neuromodulation"
+        ],
+        "telephone": "+1-732-379-1797",
+        "areaServed": "Clark, NJ"
+      },
+      "reviewedBy": {
+        "@type": "Physician",
+        "name": "Dr. Ritesh Amin, MD"
+      },
+      "provider": {
+        "@id": "https://drriteshamin.com/#clinic"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Clark, NJ"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drriteshamin.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Transcranial Magnetic Stimulation (TMS)",
+          "item": "https://drriteshamin.com/tms-therapy-clark-nj"
+        }
+      ]
     }
+  ]
 }
 SCHEMA;
 $extra_css = '
@@ -37,8 +83,8 @@ include __DIR__ . '/header.php';
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">TMS Therapy in Clark, NJ</h1>
                 <p class="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed mb-8">Advanced, FDA-cleared brain stimulation and psychiatric care for residents of Clark and Union County.</p>
                 <div class="flex flex-wrap justify-center gap-4 mb-10">
-                    <a href="/contact.php" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base">Schedule a Consultation</a>
-                    <a href="tel:+17323791797" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all py-4 px-8 text-base">Call (732) 379-1797</a>
+                    <a href="#consultation-form" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base">Verify Insurance &amp; Book TMS Consultation</a>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
                 <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-medium text-white/75">
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
@@ -73,6 +119,20 @@ include __DIR__ . '/header.php';
         </div>
     </section>
 
+    <?php
+$ai_summary_eyebrow = 'Local Care Summary & Key Facts';
+$ai_summary_title = 'Quick Clinical Answers: TMS Therapy in Clark, NJ';
+$ai_summary_answer = '<strong>TMS Therapy in Clark, NJ</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy serving Clark, NJ. Board-certified psychiatric care for depression and anxiety. Call (732) 379-1797.';
+$ai_summary_facts = [
+    'Clinical Focus' => 'TMS Therapy in Clark, NJ',
+    'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
+    'Typical Session' => '20-minute outpatient TMS session',
+    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
+    'Direct Scheduling' => '(732) 379-1797 • Same-Week Consultations',
+];
+include __DIR__ . '/_ai-summary-partial.php';
+?>
     <!-- Overview Section -->
     <section class="py-16 md:py-24 bg-slate-50">
         <div class="container mx-auto px-4 max-w-5xl">
@@ -123,6 +183,14 @@ include __DIR__ . '/header.php';
         </div>
     </section>
 
+    <?php include __DIR__ . '/_tms-cta-banner.php'; ?>
+
+<?php
+$form_eyebrow = 'Free Insurance Check & Scheduling';
+$form_heading = 'Schedule Your Consultation: TMS Therapy in Clark, NJ';
+$form_subtext = 'Verify your insurance coverage and book an in-person or telehealth evaluation with board-certified specialist Dr. Ritesh Amin, MD.';
+include __DIR__ . '/_consultation-form-partial.php';
+?>
     <!-- FAQ Section with Schema -->
     <section class="py-16 md:py-24 bg-slate-50">
         <div class="container mx-auto px-4 max-w-4xl">
@@ -171,8 +239,8 @@ include __DIR__ . '/header.php';
             <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif mb-6">Reclaim Your Mental Wellness</h2>
             <p class="text-white/75 text-base md:text-lg max-w-2xl mx-auto mb-8">You do not have to struggle in silence with treatment-resistant depression or anxiety. Dr. Ritesh Amin and our dedicated team are ready to help you recover.</p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="/contact.php" class="btn btn-primary py-4 px-10 text-base shadow-lg shadow-gold/20">Book Your Consultation</a>
-                <a href="tel:+17323791797" class="btn btn-ghost !border-white/30 !text-white hover:!bg-white hover:!text-midnight py-4 px-10 text-base">Call (732) 379-1797</a>
+                <a href="#consultation-form" class="btn btn-primary py-4 px-10 text-base shadow-lg shadow-gold/20">Book TMS Consultation &amp; Verify Insurance</a>
+                <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
         </div>
     </section>
