@@ -470,9 +470,7 @@ include __DIR__ . '/../header.php';
                         <p>Dr. Amin uses advanced MRI-guided neuronavigation to map the precise areas of injury, ensuring each TMS pulse reaches exactly where it's needed most.</p>
                     </div>
                 </div>
-                <div class="bi-image-wrapper">
-                    <img src="/assets/neurology-tms/tbi.png" alt="3D rendering of glowing neural networks representing neuroplasticity and brain recovery">
-                </div>
+                <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/tbi.png" alt="3D rendering of glowing neural networks representing neuroplasticity and brain recovery" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
             </div>
             
             <div class="reveal mt-12">
@@ -515,9 +513,7 @@ include __DIR__ . '/../header.php';
             </div>
 
             <div class="bi-split reveal" style="grid-template-columns: 0.9fr 1.1fr; align-items: center;">
-                <div class="bi-image-wrapper">
-                    <img src="/assets/neurology-tms/recovery.png" alt="Patient experiencing peaceful recovery and mental clarity after brain injury treatment">
-                </div>
+                <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/recovery.png" alt="Patient experiencing peaceful recovery and mental clarity after brain injury treatment" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
                 <div>
                     <p>Brain injuries can be acquired (from external forces) or non-traumatic (from oxygen deprivation, infections, or tumors). Regardless of cause, the result is disrupted neural connectivity that affects cognition, motor function, speech, and emotional regulation.</p>
                     <p>TMS provides a unique advantage in brain injury recovery: it works at the <strong>circuit level</strong>, not the chemical level. By stimulating specific cortical networks, TMS can help rebuild the neural highways that were damaged, complementing traditional physical and occupational therapy.</p>
@@ -565,9 +561,7 @@ include __DIR__ . '/../header.php';
                     <p>While rest and gradual return to activity remain the foundation of concussion management, TMS offers an additional tool to <strong>accelerate neural recovery</strong>. By targeting the prefrontal cortex and other affected regions, TMS can help restore normal brain signaling patterns and reduce inflammation.</p>
                     <p>This is especially valuable for athletes, military personnel, accident victims, and anyone whose recovery is stalling despite conventional management.</p>
                 </div>
-                <div class="bi-image-wrapper">
-                    <img src="/assets/neurology-tms/athlete.png" alt="Athlete looking determined, representing dedicated concussion recovery and brain restoration">
-                </div>
+                <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/athlete.png" alt="Athlete looking determined, representing dedicated concussion recovery and brain restoration" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
             </div>
             
             <div class="reveal mt-12">
@@ -614,9 +608,7 @@ include __DIR__ . '/../header.php';
             </div>
 
             <div class="bi-split reveal" style="grid-template-columns: 0.9fr 1.1fr; align-items: center;">
-                <div class="bi-image-wrapper">
-                    <img src="/assets/neurology-tms/post-concussion.png" alt="Patient demonstrating clear cognitive function and relief from post-concussion syndrome">
-                </div>
+                <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/post-concussion.png" alt="Patient demonstrating clear cognitive function and relief from post-concussion syndrome" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
                 <div>
                     <p>Post-Concussion Syndrome (PCS) is diagnosed when concussion symptoms persist for <strong>weeks, months, or even years</strong> after the initial injury. Up to 30% of concussion patients develop PCS, experiencing a debilitating cycle of headaches, cognitive impairment, dizziness, sleep disturbances, and emotional changes that significantly impact quality of life.</p>
                     <p>Traditional treatments for PCS are limited — medications address individual symptoms (pain, sleep, mood) but don't address the underlying neural disruption. TMS directly targets the dysfunctional brain circuits responsible for persistent symptoms.</p>
@@ -677,9 +669,7 @@ include __DIR__ . '/../header.php';
                         <li style="display: flex; align-items: center; gap: 0.65rem; padding: 0.4rem 0; font-size: 0.95rem; color: var(--color-text-light);"><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2" style="width:16px;height:16px;min-width:16px;"><path d="M9 12l2 2 4-4"/></svg> Need to return to work, sports, or daily life faster</li>
                     </ul>
                 </div>
-                <div class="bi-image-wrapper">
-                    <img src="/assets/neurology-tms/head-trauma.png" alt="3D brain render showing healing neural pathways from head trauma">
-                </div>
+                <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/head-trauma.png" alt="3D brain render showing healing neural pathways from head trauma" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
             </div>
 
             <div class="reveal mt-12">
@@ -721,17 +711,17 @@ include __DIR__ . '/../header.php';
             
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch reveal delay-1">
                 <div class="bi-image-wrapper is-fill shadow-lg">
-                    <img src="/assets/images/clinic-img-4.jpg" alt="TMS Treatment Room at Dr. Ritesh Amin's Clinic" class="w-full object-cover">
+                    <img src="/assets/images/clinic-img-4.jpg" alt="TMS Treatment Room at Dr. Ritesh Amin's Clinic" width="4032" height="3024" loading="lazy" class="w-full h-full object-cover">
                 </div>
                 <div class="grid grid-cols-2 gap-4">
                     <div class="bi-image-wrapper is-cover aspect-square shadow-sm">
-                        <img src="/assets/images/clinic-img-3.jpg" alt="TMS Therapy Room" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/assets/images/clinic-img-3.jpg" alt="TMS Therapy Room" width="740" height="1600" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="bi-image-wrapper is-cover aspect-square shadow-sm">
-                        <img src="/assets/images/clinic-img-1.jpg" alt="TMS Equipment" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/assets/images/clinic-img-1.jpg" alt="TMS Equipment" width="1024" height="768" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="bi-image-wrapper is-cover aspect-[2/1] col-span-2 shadow-sm">
-                        <img src="/assets/images/clinic-img-2.jpg" alt="Relaxing Patient Experience" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/assets/images/clinic-img-2.jpg" alt="Relaxing Patient Experience" width="768" height="1024" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                 </div>
             </div>
@@ -782,7 +772,7 @@ include __DIR__ . '/../header.php';
             <div class="flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-5/12 reveal shrink-0">
                     <div class="relative rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/10 p-2 bg-[#0d1a2d]">
-                        <img src="/assets/images/dr-ritesh-hero.webp" alt="Dr. Ritesh Amin" class="w-full h-auto aspect-[4/5] object-cover rounded-2xl">
+                        <img src="/assets/images/dr-ritesh-hero.webp" alt="Dr. Ritesh Amin" width="480" height="600" loading="lazy" class="w-full h-auto aspect-[4/5] object-cover rounded-2xl">
                     </div>
                 </div>
                 <div class="lg:w-7/12 reveal delay-1">
@@ -919,28 +909,239 @@ include __DIR__ . '/../header.php';
         </div>
     </section>
 
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-        document.querySelectorAll('.bi-faq-header').forEach(header => {
-            header.addEventListener('click', function() {
-                const content = this.nextElementSibling;
-                const icon = this.querySelector('.bi-faq-icon');
-                const isOpen = content.classList.contains('max-h-[1000px]');
 
-                document.querySelectorAll('.bi-faq-content').forEach(c => {
-                    c.classList.add('max-h-0', 'opacity-0');
-                    c.classList.remove('max-h-[1000px]', 'opacity-100');
-                });
-                document.querySelectorAll('.bi-faq-icon').forEach(i => i.classList.remove('rotate-45'));
+<!-- Our Service Areas Section -->
+<section class="py-14 md:py-20 bg-beige" id="service-areas">
+    <div class="container mx-auto px-4 max-w-6xl">
+        <div class="section-header center reveal mb-10 text-center">
+            <span class="eyebrow text-gold font-sans text-sm font-semibold uppercase tracking-[2px] block mb-2">Areas We Serve</span>
+            <h2 class="section-title text-midnight font-serif font-bold text-3xl md:text-4xl mb-4">Our Service Areas for TMS for Brain Injury & Trauma</h2>
+            <div class="w-16 h-1 bg-gold mb-6 mx-auto"></div>
+            <p class="section-subtitle max-w-2xl mx-auto text-gray-600 leading-relaxed">
+                Dr. Ritesh Amin provides specialized, evidence-based care for traumatic brain injury & concussion across Central New Jersey from our Kendall Park and Edison clinics. Select your community below to view local service and travel details:
+            </p>
+        </div>
 
-                if (!isOpen) {
-                    content.classList.remove('max-h-0', 'opacity-0');
-                    content.classList.add('max-h-[1000px]', 'opacity-100');
-                    icon.classList.add('rotate-45');
-                }
-            });
-        });
-    });
-</script>
+        <!-- Interactive Service Areas Dropdown -->
+        <div class="max-w-2xl mx-auto mb-12 reveal">
+            <label for="service-location-select" class="block text-sm font-semibold text-midnight mb-2 text-center">
+                Select Your Nearest Location:
+            </label>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <div class="relative flex-1">
+                    <select id="service-location-select" class="w-full bg-white border border-gold/40 rounded-xl px-4 py-3.5 text-midnight text-sm font-medium focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 appearance-none cursor-pointer pr-10 shadow-sm" onchange="if(this.value) window.location.href=this.value;">
+                        <option value="">-- Choose a Service Location --</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-kendall-park-nj">TMS for Brain Injury & Trauma in Kendall Park, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-monmouth-junction-nj">TMS for Brain Injury & Trauma near Monmouth Junction, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-franklin-park-nj">TMS for Brain Injury & Trauma near Franklin Park, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-north-brunswick-nj">TMS for Brain Injury & Trauma near North Brunswick, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-south-brunswick-nj">TMS for Brain Injury & Trauma near South Brunswick, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-princeton-nj">TMS for Brain Injury & Trauma near Princeton, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-princeton-junction-nj">TMS for Brain Injury & Trauma near Princeton Junction, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-plainsboro-nj">TMS for Brain Injury & Trauma near Plainsboro, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-dayton-nj">TMS for Brain Injury & Trauma near Dayton, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-kingston-nj">TMS for Brain Injury & Trauma near Kingston, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-rocky-hill-nj">TMS for Brain Injury & Trauma near Rocky Hill, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-milltown-nj">TMS for Brain Injury & Trauma near Milltown, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-east-brunswick-nj">TMS for Brain Injury & Trauma near East Brunswick, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-somerset-nj">TMS for Brain Injury & Trauma near Somerset, NJ</option>
+                        <option value="/neurology/tms-for-brain-injury-trauma-new-brunswick-nj">TMS for Brain Injury & Trauma near New Brunswick, NJ</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-gold">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                </div>
+                <button onclick="var s = document.getElementById('service-location-select'); if(s.value) window.location.href=s.value;" class="btn btn-primary py-3.5 px-6 text-sm shrink-0 font-semibold shadow-md flex items-center justify-center gap-2">
+                    <span>Visit Page</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Rich Anchor Text Links Grid for All 15 Areas -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
+            <a href="/neurology/tms-for-brain-injury-trauma-kendall-park-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma in Kendall Park</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; In-Town Clinic Location (0-3 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-monmouth-junction-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Monmouth Junction</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 3 miles (5-7 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-franklin-park-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Franklin Park</span>
+                        <span class="block text-xs text-gray-500">Somerset County &middot; Approx. 2 miles (3-5 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-north-brunswick-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near North Brunswick</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 4-5 miles (8-10 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-south-brunswick-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near South Brunswick</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Local Township (2-8 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-princeton-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Princeton</span>
+                        <span class="block text-xs text-gray-500">Mercer County &middot; Approx. 7 miles (12-15 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-princeton-junction-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Princeton Junction</span>
+                        <span class="block text-xs text-gray-500">Mercer County &middot; Approx. 6-7 miles (12-15 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-plainsboro-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Plainsboro</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 5 miles (8-10 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-dayton-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Dayton</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 3-4 miles (5-8 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-kingston-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Kingston</span>
+                        <span class="block text-xs text-gray-500">Middlesex / Somerset County &middot; Approx. 2 miles (3-5 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-rocky-hill-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Rocky Hill</span>
+                        <span class="block text-xs text-gray-500">Somerset County &middot; Approx. 4-5 miles (8-10 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-milltown-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Milltown</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 7-8 miles (12-15 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-east-brunswick-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near East Brunswick</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 8-10 miles (15-18 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-somerset-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near Somerset</span>
+                        <span class="block text-xs text-gray-500">Somerset County &middot; Approx. 5-7 miles (10-12 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="/neurology/tms-for-brain-injury-trauma-new-brunswick-nj" class="p-4 rounded-xl border border-gray-200 bg-white hover:border-gold hover:shadow-lg transition-all duration-300 flex items-center justify-between group">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-beige-dark text-gold group-hover:bg-gold group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </span>
+                    <div>
+                        <span class="block font-semibold text-sm text-midnight group-hover:text-gold transition-colors">TMS for Brain Injury & Trauma near New Brunswick</span>
+                        <span class="block text-xs text-gray-500">Middlesex County &middot; Approx. 6 miles (10-12 mins)</span>
+                    </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+    </div>
+</section>
 
 <?php include __DIR__ . '/../footer.php'; ?>

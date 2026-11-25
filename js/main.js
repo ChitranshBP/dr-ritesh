@@ -145,28 +145,52 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 6. Global BI FAQ Accordion Interaction
-    const faqHeaders = document.querySelectorAll('.bi-faq-header');
-    faqHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const content = header.nextElementSibling;
-            const icon = header.querySelector('.bi-faq-icon');
-            const isOpen = content.classList.contains('max-h-[1000px]');
-            
-            // Close all
-            document.querySelectorAll('.bi-faq-content').forEach(c => {
-                c.classList.remove('max-h-[1000px]', 'opacity-100');
-                c.classList.add('max-h-0', 'opacity-0');
-            });
-            document.querySelectorAll('.bi-faq-icon').forEach(i => {
-                if(i) i.classList.remove('rotate-45');
-            });
+    document.addEventListener('click', (e) => {
+        const header = e.target.closest('.bi-faq-header');
+        if (!header) return;
 
-            // Set min heights appropriately for Tailwind classes to animate over
-            if (!isOpen) {
-                content.classList.remove('max-h-0', 'opacity-0');
-                content.classList.add('max-h-[1000px]', 'opacity-100');
-                if(icon) icon.classList.add('rotate-45');
+        e.preventDefault();
+        e.stopPropagation();
+
+        const item = header.closest('.bi-faq-item');
+        if (!item) return;
+
+        const content = item.querySelector('.bi-faq-content');
+        const icon = item.querySelector('.bi-faq-icon');
+        const wasActive = item.classList.contains('active');
+
+        // Close all in this accordion
+        const accordion = item.closest('.bi-faq-accordion') || document;
+        accordion.querySelectorAll('.bi-faq-item').forEach(otherItem => {
+            otherItem.classList.remove('active');
+            const otherContent = otherItem.querySelector('.bi-faq-content');
+            if (otherContent) {
+                otherContent.classList.remove('is-open', 'max-h-[1000px]', 'opacity-100');
+                otherContent.classList.add('max-h-0', 'opacity-0');
+                otherContent.style.maxHeight = null;
+                otherContent.style.opacity = '0';
+            }
+            const otherIcon = otherItem.querySelector('.bi-faq-icon');
+            if (otherIcon) {
+                otherIcon.classList.remove('is-open', 'rotate-45');
+                otherIcon.style.transform = '';
             }
         });
+
+        // Toggle clicked item
+        if (!wasActive) {
+            item.classList.add('active');
+            if (content) {
+                content.classList.add('is-open');
+                content.classList.remove('max-h-0', 'opacity-0');
+                const scrollH = content.scrollHeight || 300;
+                content.style.maxHeight = (scrollH + 60) + 'px';
+                content.style.opacity = '1';
+            }
+            if (icon) {
+                icon.classList.add('is-open', 'rotate-45');
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
     });
 });
