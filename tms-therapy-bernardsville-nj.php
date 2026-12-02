@@ -100,8 +100,8 @@ include __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-6xl">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">83%</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Clinical Response Rate</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">FDA</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Cleared for Major Depression</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">0</div>

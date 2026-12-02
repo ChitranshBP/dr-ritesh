@@ -148,7 +148,7 @@ include __DIR__ . '/header.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
             <div class="bi-stat"><div class="bi-stat-num">15+</div><div class="bi-stat-label">Years Board-Certified Experience</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">83%</div><div class="bi-stat-label">Clinical Response Rate</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for Major Depression</div></div>
             <div class="bi-stat"><div class="bi-stat-num">100%</div><div class="bi-stat-label">Confidential & In-Office Care</div></div>
             <div class="bi-stat"><div class="bi-stat-num">Medicare</div><div class="bi-stat-label">& Major Insurances Accepted</div></div>
         </div>

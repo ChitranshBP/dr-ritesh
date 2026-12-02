@@ -151,7 +151,7 @@ include __DIR__ . '/../header.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
             <div class="bi-stat"><div class="bi-stat-num">795K</div><div class="bi-stat-label">Strokes Annually in US</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">2-3x</div><div class="bi-stat-label">Faster Motor Gains with TMS</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">Adjunct</div><div class="bi-stat-label">Alongside Rehab Therapy</div></div>
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Neuromodulation</div></div>
             <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Drug Side Effects</div></div>
         </div>

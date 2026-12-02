@@ -151,7 +151,7 @@ include __DIR__ . '/../header.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
             <div class="bi-stat"><div class="bi-stat-num">STAR*D</div><div class="bi-stat-label">Proof: Pills Lose Efficacy</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">70%+</div><div class="bi-stat-label">Response in Drug-Resistant Cases</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">4–6 Wks</div><div class="bi-stat-label">Typical Course of Treatment</div></div>
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Primary TRD Clearance</div></div>
             <div class="bi-stat"><div class="bi-stat-num">No ECT</div><div class="bi-stat-label">Zero Memory Loss</div></div>
         </div>

@@ -147,10 +147,10 @@ include __DIR__ . '/header.php';
 <section class="py-12 md:py-16 bg-beige-dark" id="stats">
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
-            <div class="bi-stat"><div class="bi-stat-num">83%</div><div class="bi-stat-label">Depression Response Rate</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for Major Depression</div></div>
             <div class="bi-stat"><div class="bi-stat-num">20 Min</div><div class="bi-stat-label">Daily Session Time</div></div>
             <div class="bi-stat"><div class="bi-stat-num">Edison</div><div class="bi-stat-label">Convenient Clinic Location</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">100%</div><div class="bi-stat-label">Covered by Most Major Insurers</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">In-Network</div><div class="bi-stat-label">With Most Major NJ Plans</div></div>
         </div>
     </div>
 </section>
