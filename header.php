@@ -214,7 +214,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     <link rel="icon" type="image/png" href="/assets/Dr.-Ritesh-Amin-favicon.png">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/styles.css?v=20261203">
 
     <!-- Tailwind CSS Play CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
