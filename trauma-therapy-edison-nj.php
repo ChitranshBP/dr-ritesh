@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Advanced Trauma Therapy & Brain Injury Treatment in Edison, NJ';
-$ai_summary_answer = '<strong>Advanced Trauma Therapy & Brain Injury Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Comprehensive trauma therapy and traumatic brain injury (TBI) treatment in Edison, NJ. Board-certified neuromodulation restoring emotional balance and cognitive clarity.';
+$ai_summary_answer = '<strong>Advanced Trauma Therapy & Brain Injury Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Comprehensive trauma therapy and traumatic brain injury (TBI) treatment in Edison, NJ. Board-certified neuromodulation restoring emotional balance and cognitive clarity.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Advanced Trauma Therapy & Brain Injury Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

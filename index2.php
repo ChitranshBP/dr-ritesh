@@ -118,7 +118,7 @@ include 'header.php';
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal delay-1">
                 <!-- Bento Item 1 -->
-                <a href="/psychiatry-tms-therapy.php" class="relative rounded-3xl overflow-hidden group h-96 block">
+                <a href="/psychiatry-tms-therapy" class="relative rounded-3xl overflow-hidden group h-96 block">
                     <img src="assets/images/psychiatry_tms_therapy.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Psychiatry TMS">
                     <div class="absolute inset-0 bg-gradient-to-t from-midnight/95 via-midnight/40 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
@@ -134,7 +134,7 @@ include 'header.php';
                 </a>
                 
                 <!-- Bento Item 2 -->
-                <a href="/neurology-tms-therapy.php" class="relative rounded-3xl overflow-hidden group h-96 block">
+                <a href="/neurology-tms-therapy" class="relative rounded-3xl overflow-hidden group h-96 block">
                     <img src="assets/images/neurology_tms_therapy.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Neurology TMS">
                     <div class="absolute inset-0 bg-gradient-to-t from-midnight/95 via-midnight/40 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
@@ -150,7 +150,7 @@ include 'header.php';
                 </a>
 
                 <!-- Bento Item 3 -->
-                <a href="/what-is-spravato.php" class="relative rounded-3xl overflow-hidden group h-80 block">
+                <a href="/what-is-spravato" class="relative rounded-3xl overflow-hidden group h-80 block">
                     <img src="assets/images/spravato_treatment.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Spravato">
                     <div class="absolute inset-0 bg-gradient-to-t from-midnight/95 via-midnight/40 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
@@ -166,7 +166,7 @@ include 'header.php';
                 </a>
                 
                 <!-- Bento Item 4 -->
-                <a href="/what-is-ketamine-therapy.php" class="relative rounded-3xl overflow-hidden group h-80 block">
+                <a href="/what-is-ketamine-therapy" class="relative rounded-3xl overflow-hidden group h-80 block">
                     <img src="assets/images/ketamine_therapy.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Ketamine">
                     <div class="absolute inset-0 bg-gradient-to-t from-midnight/95 via-midnight/40 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
@@ -201,7 +201,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Treatment-Resistant Depression</h3>
                     <p class="text-gray-600 mb-4">When traditional antidepressants fail, TMS provides a proven pathway to remission by targeting underactive brain regions.</p>
-                    <a href="/psychiatry/tms-for-treatment-resistant-depression.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/psychiatry/tms-for-treatment-resistant-depression" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
                 <!-- Condition 2 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
@@ -210,7 +210,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Severe Anxiety & PTSD</h3>
                     <p class="text-gray-600 mb-4">Calm overactive neural pathways associated with generalized anxiety, panic disorder, and severe trauma.</p>
-                    <a href="/psychiatry/tms-for-generalized-anxiety.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/psychiatry/tms-for-generalized-anxiety" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
                 <!-- Condition 3 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
@@ -219,7 +219,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Obsessions & Compulsions (OCD)</h3>
                     <p class="text-gray-600 mb-4">FDA-cleared deep TMS protocols to disrupt compulsive behavioral loops and radically restore cognitive control.</p>
-                    <a href="/psychiatry/tms-for-ocd.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/psychiatry/tms-for-ocd" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
                 <!-- Condition 4 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
@@ -228,7 +228,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Cognitive Decline & Alzheimer's</h3>
                     <p class="text-gray-600 mb-4">Neuromodulation approaches designed to powerfully stimulate memory centers and support structural neuroplasticity.</p>
-                    <a href="/neurology/tms-for-alzheimers-dementia.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/neurology/tms-for-alzheimers-dementia" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
                 <!-- Condition 5 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
@@ -237,7 +237,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Traumatic Brain Injury (TBI)</h3>
                     <p class="text-gray-600 mb-4">Accelerate functional recovery from post-concussive syndrome by enhancing targeted neuronal firing.</p>
-                    <a href="/neurology/tms-for-brain-injury-trauma.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/neurology/tms-for-brain-injury-trauma" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
                 <!-- Condition 6 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
@@ -246,7 +246,7 @@ include 'header.php';
                     </div>
                     <h3 class="text-xl font-bold text-midnight mb-3">Neuropathic Pain & Migraines</h3>
                     <p class="text-gray-600 mb-4">Non-pharmacological relief for debilitating chronic pain syndromes by modulating deep sensory processing networks.</p>
-                    <a href="/neurology/tms-for-neuropathic-pain.php" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="/neurology/tms-for-neuropathic-pain" class="text-gold font-semibold flex items-center gap-2 hover:gap-3 transition-all">Learn More <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
             </div>
         </div>

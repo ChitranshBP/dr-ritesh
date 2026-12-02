@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · near Monmouth Junction, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Neuropathic Pain near Monmouth Junction, NJ';
-$ai_summary_answer = 'Patients in <strong>near Monmouth Junction, NJ</strong> can receive <strong>TMS for Neuropathic Pain near Monmouth Junction, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Neuropathic Pain near Monmouth Junction, NJ (Middlesex County). Convenient care for Monmouth Junction residents at our nearby Kendall Park clinic (Approx. 3 miles (5-7 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>near Monmouth Junction, NJ</strong> can receive <strong>TMS for Neuropathic Pain near Monmouth Junction, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Neuropathic Pain near Monmouth Junction, NJ (Middlesex County). Convenient care for Monmouth Junction residents at our nearby Kendall Park clinic (Approx. 3 miles (5-7 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Neuropathic Pain near Monmouth Junction, NJ',
     'Service Area' => 'near Monmouth Junction, New Jersey',

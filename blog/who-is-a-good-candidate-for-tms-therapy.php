@@ -14,10 +14,10 @@ $read_time  = 8;
 $content = <<<'HTML'
 <h2 id="what-is-tms">What Is TMS Therapy?</h2>
 <p>
-    <a href="/psychiatry/tms-for-major-depression.php">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared brain stimulation treatment that uses targeted magnetic pulses to activate specific areas of the brain associated with mood regulation. Unlike medications that affect the entire body, TMS precisely targets the prefrontal cortex — the brain region responsible for controlling mood and emotional responses.
+    <a href="/psychiatry/tms-for-major-depression">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared brain stimulation treatment that uses targeted magnetic pulses to activate specific areas of the brain associated with mood regulation. Unlike medications that affect the entire body, TMS precisely targets the prefrontal cortex — the brain region responsible for controlling mood and emotional responses.
 </p>
 <p>
-    At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin's practice in Edison, NJ</a>, TMS is offered as an advanced treatment option for patients who have not responded adequately to traditional therapies. Understanding whether you are a good candidate is the first step toward determining if TMS could help transform your mental health journey.
+    At <a href="/dr-ritesh-amin">Dr. Ritesh Amin's practice in Edison, NJ</a>, TMS is offered as an advanced treatment option for patients who have not responded adequately to traditional therapies. Understanding whether you are a good candidate is the first step toward determining if TMS could help transform your mental health journey.
 </p>
 
 <h2 id="ideal-candidates">Who Is an Ideal Candidate for TMS Therapy?</h2>
@@ -143,7 +143,7 @@ $content = <<<'HTML'
 
 <h2 id="evaluation-process">The TMS Candidate Evaluation Process</h2>
 <p>
-    At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>'s Edison, NJ practice, every potential TMS candidate undergoes a comprehensive evaluation to ensure safety and maximize treatment effectiveness.
+    At <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>'s Edison, NJ practice, every potential TMS candidate undergoes a comprehensive evaluation to ensure safety and maximize treatment effectiveness.
 </p>
 
 <h3 id="step-1-consultation">Step 1: Initial Consultation</h3>
@@ -246,7 +246,7 @@ $content = <<<'HTML'
 
 <h2 id="next-steps">Take the Next Step</h2>
 <p>
-    If you believe you may be a good candidate for TMS therapy, the first step is a comprehensive evaluation with an experienced provider. At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin's practice in Edison, NJ</a>, you will receive:
+    If you believe you may be a good candidate for TMS therapy, the first step is a comprehensive evaluation with an experienced provider. At <a href="/dr-ritesh-amin">Dr. Ritesh Amin's practice in Edison, NJ</a>, you will receive:
 </p>
 <ul>
     <li>Thorough assessment by a board-certified psychiatrist</li>
@@ -255,7 +255,7 @@ $content = <<<'HTML'
     <li>Ongoing support throughout your treatment journey</li>
 </ul>
 <p>
-    Do not give up hope if traditional treatments have not worked for you. <a href="/contact.php">Schedule a consultation today</a> to learn whether TMS therapy could be the right choice for your mental health.
+    Do not give up hope if traditional treatments have not worked for you. <a href="/contact">Schedule a consultation today</a> to learn whether TMS therapy could be the right choice for your mental health.
 </p>
 
 <h2 id="final-thoughts">Final Thoughts</h2>
@@ -266,7 +266,7 @@ $content = <<<'HTML'
     Key factors that make someone a good candidate include treatment-resistant depression, medication intolerance, anxiety disorders, OCD, or simply the desire for a non-drug approach to mental health treatment. A comprehensive evaluation with a qualified TMS provider is the best way to determine if this innovative treatment is right for you.
 </p>
 <p>
-    At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin's Edison, NJ practice</a>, patients receive expert care from a board-certified psychiatrist with extensive experience in TMS therapy. Take the first step toward feeling like yourself again — <a href="/contact.php">request a consultation</a> today.
+    At <a href="/dr-ritesh-amin">Dr. Ritesh Amin's Edison, NJ practice</a>, patients receive expert care from a board-certified psychiatrist with extensive experience in TMS therapy. Take the first step toward feeling like yourself again — <a href="/contact">request a consultation</a> today.
 </p>
 HTML;
 
@@ -600,11 +600,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -695,7 +695,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -709,8 +709,8 @@ include dirname(__DIR__) . '/header.php';
     <div class="max-w-3xl mx-auto text-center">
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Is TMS Right for You?</h2>
-        <p class="mb-8" style="color:rgba(255,255,255,.5);">Take the first step toward relief. Schedule a consultation with <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> to determine if you are a candidate for TMS therapy.</p>
-        <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <p class="mb-8" style="color:rgba(255,255,255,.5);">Take the first step toward relief. Schedule a consultation with <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> to determine if you are a candidate for TMS therapy.</p>
+        <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             Request a Consultation
         </a>
@@ -802,7 +802,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "@type": "BlogPosting",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://drriteshamin.com/blog/who-is-a-good-candidate-for-tms-therapy.php"
+    "@id": "https://drriteshamin.com/blog/who-is-a-good-candidate-for-tms-therapy"
   },
   "headline": "Who Is a Good Candidate for TMS Therapy? A Complete Guide",
   "description": "Not everyone is a candidate for Transcranial Magnetic Stimulation (TMS) therapy. Learn who makes an ideal candidate, what conditions qualify, and how to determine if TMS is right for you.",
@@ -810,7 +810,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

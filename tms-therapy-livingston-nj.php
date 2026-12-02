@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Local Care Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy in Livingston, NJ';
-$ai_summary_answer = '<strong>TMS Therapy in Livingston, NJ</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Leading TMS therapy serving Livingston, NJ. Evidence-based neuromodulation for depression & anxiety. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy in Livingston, NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Leading TMS therapy serving Livingston, NJ. Evidence-based neuromodulation for depression & anxiety. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy in Livingston, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

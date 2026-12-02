@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Local Care Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Advanced TMS Therapy in Middlesex County, NJ';
-$ai_summary_answer = '<strong>Advanced TMS Therapy in Middlesex County, NJ</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Looking for TMS therapy in Middlesex County, NJ? Dr. Ritesh Amin provides FDA-cleared brain stimulation for depression & OCD. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>Advanced TMS Therapy in Middlesex County, NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Looking for TMS therapy in Middlesex County, NJ? Dr. Ritesh Amin provides FDA-cleared brain stimulation for depression & OCD. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'Advanced TMS Therapy in Middlesex County, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

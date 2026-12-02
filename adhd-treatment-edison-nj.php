@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Comprehensive ADHD Treatment & Therapy in Edison, NJ';
-$ai_summary_answer = '<strong>Comprehensive ADHD Treatment & Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Specialized ADHD treatment and therapy in Edison, NJ and throughout New Jersey. Dr. Ritesh Amin provides diagnostic evaluations, focus optimization & non-drug care.';
+$ai_summary_answer = '<strong>Comprehensive ADHD Treatment & Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Specialized ADHD treatment and therapy in Edison, NJ and throughout New Jersey. Dr. Ritesh Amin provides diagnostic evaluations, focus optimization & non-drug care.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Comprehensive ADHD Treatment & Therapy in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

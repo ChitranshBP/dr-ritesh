@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Advanced Depression Treatment in Edison, NJ';
-$ai_summary_answer = '<strong>Advanced Depression Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Overcome depression with specialized depression treatment in Edison, NJ. Board-certified Dr. Ritesh Amin offers FDA-cleared TMS therapy, Spravato & psychiatric care.';
+$ai_summary_answer = '<strong>Advanced Depression Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Overcome depression with specialized depression treatment in Edison, NJ. Board-certified Dr. Ritesh Amin offers FDA-cleared TMS therapy, Spravato & psychiatric care.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Advanced Depression Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · East Brunswick, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Alzheimer\'s & Dementia near East Brunswick, NJ';
-$ai_summary_answer = 'Patients in <strong>East Brunswick, NJ</strong> can receive <strong>TMS for Alzheimer\'s & Dementia near East Brunswick, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Alzheimer\\';
+$ai_summary_answer = 'Patients in <strong>East Brunswick, NJ</strong> can receive <strong>TMS for Alzheimer\'s & Dementia near East Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Alzheimer\\';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Alzheimer\'s & Dementia near East Brunswick, NJ',
     'Service Area' => 'East Brunswick, New Jersey',

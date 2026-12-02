@@ -61,14 +61,14 @@ $content = '
 </p>
 <h3 id="tms-for-ocd">Transcranial Magnetic Stimulation (TMS)</h3>
 <p>
-    In 2018, the FDA cleared <strong><a href="/psychiatry-tms-therapy.php">Deep Transcranial Magnetic Stimulation (dTMS)</a></strong> for the treatment of OCD. While <a href="/tms-for-depression.php">traditional TMS for depression</a> targets the dorsolateral prefrontal cortex, <a href="/psychiatry/tms-for-ocd.php">TMS for OCD</a> targets deeper structures, specifically the anterior cingulate cortex (ACC) and the medial prefrontal cortex (mPFC). These areas are heavily implicated in the hyperactive "error-detection" circuitry characteristic of OCD.
+    In 2018, the FDA cleared <strong><a href="/psychiatry-tms-therapy">Deep Transcranial Magnetic Stimulation (dTMS)</a></strong> for the treatment of OCD. While <a href="/tms-for-depression">traditional TMS for depression</a> targets the dorsolateral prefrontal cortex, <a href="/psychiatry/tms-for-ocd">TMS for OCD</a> targets deeper structures, specifically the anterior cingulate cortex (ACC) and the medial prefrontal cortex (mPFC). These areas are heavily implicated in the hyperactive "error-detection" circuitry characteristic of OCD.
 </p>
 <p>
     By delivering targeted magnetic pulses, TMS helps to normalize the activity in these circuits, breaking the intense urge to perform compulsions and reducing the distress associated with obsessions. TMS is non-invasive, does not involve the systemic side effects of medication, and has shown remarkable efficacy even in patients who have suffered from severe OCD for decades.
 </p>
-<h3 id="ketamine-therapy"><a href="/what-is-ketamine-therapy.php">Ketamine</a> and <a href="/what-is-spravato.php">Spravato (Esketamine)</a></h3>
+<h3 id="ketamine-therapy"><a href="/what-is-ketamine-therapy">Ketamine</a> and <a href="/what-is-spravato">Spravato (Esketamine)</a></h3>
 <p>
-    While primarily known for treating treatment-resistant depression, there is growing clinical interest and research into the use of <a href="/what-is-ketamine-therapy.php">ketamine therapy</a> for severe, refractory OCD. Ketamine works rapidly to promote neuroplasticity by acting on the glutamate system. Some patients report a profound, immediate reduction in the "stickiness" of their obsessive thoughts following treatment, providing a crucial window of relief during which behavioral therapy can be more effective.
+    While primarily known for treating treatment-resistant depression, there is growing clinical interest and research into the use of <a href="/what-is-ketamine-therapy">ketamine therapy</a> for severe, refractory OCD. Ketamine works rapidly to promote neuroplasticity by acting on the glutamate system. Some patients report a profound, immediate reduction in the "stickiness" of their obsessive thoughts following treatment, providing a crucial window of relief during which behavioral therapy can be more effective.
 </p>
 
 <h2 id="taking-control">Taking Control: Steps to Manage OCD as You Age</h2>
@@ -78,7 +78,7 @@ $content = '
 <ul>
     <li><strong>Seek Specialized Care:</strong> Ensure you are working with a provider who specializes in OCD and understands the nuances of treatment-resistant cases. General anxiety management is rarely sufficient for clinical OCD.</li>
     <li><strong>Commit to ERP:</strong> Exposure and Response Prevention remains the gold standard of behavioral treatment. It is difficult but highly effective.</li>
-    <li><strong>Explore Neuromodulation:</strong> If you have not found relief through medication and therapy, ask your psychiatrist if you are a candidate for <a href="/psychiatry-tms-therapy.php">TMS therapy</a>.</li>
+    <li><strong>Explore Neuromodulation:</strong> If you have not found relief through medication and therapy, ask your psychiatrist if you are a candidate for <a href="/psychiatry-tms-therapy">TMS therapy</a>.</li>
     <li><strong>Prioritize Overall Health:</strong> Sleep hygiene, stress management, and a healthy lifestyle create a stronger physiological foundation for managing anxiety.</li>
 </ul>
 
@@ -87,7 +87,7 @@ $content = '
     OCD does not have to be a life sentence of worsening anxiety. Regardless of your age or how long you have struggled with the disorder, effective, evidence-based treatments are available. The cycle of obsessions and compulsions can be broken.
 </p>
 <p>
-    If you are dealing with chronic, treatment-resistant OCD and want to explore advanced options like TMS therapy, <a href="/contact.php">schedule a consultation</a> with <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>. Our clinic specializes in comprehensive, personalized psychiatric care to help you regain control and improve your quality of life.
+    If you are dealing with chronic, treatment-resistant OCD and want to explore advanced options like TMS therapy, <a href="/contact">schedule a consultation</a> with <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>. Our clinic specializes in comprehensive, personalized psychiatric care to help you regain control and improve your quality of life.
 </p>
 ';
 
@@ -423,9 +423,9 @@ include dirname(__DIR__) . '/header.php';
                     <div>
                         <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><?= htmlspecialchars($author) ?></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -483,7 +483,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -598,7 +598,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

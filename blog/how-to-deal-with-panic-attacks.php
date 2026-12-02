@@ -17,7 +17,7 @@ $content = <<<'HTML'
     If you need to know <strong>how to deal with panic attacks</strong> in the moment, focus on immediate physiological grounding: practice <strong>4-4-4-4 box breathing</strong>, use the <strong>5-4-3-2-1 sensory grounding method</strong>, loosen tight clothing, and remind yourself that panic attacks—while intensely uncomfortable—are temporary, non-fatal surges of adrenaline that peak within 10 minutes.
 </p>
 <p>
-    For long-term relief from recurring panic attacks or panic disorder, combining evidence-based psychotherapy, lifestyle adjustments, and advanced non-invasive neuromodulation like <a href="/tms-for-severe-anxiety.php">Transcranial Magnetic Stimulation (TMS) therapy</a> can retrain hyperactive brain circuits to deliver lasting emotional balance.
+    For long-term relief from recurring panic attacks or panic disorder, combining evidence-based psychotherapy, lifestyle adjustments, and advanced non-invasive neuromodulation like <a href="/tms-for-severe-anxiety">Transcranial Magnetic Stimulation (TMS) therapy</a> can retrain hyperactive brain circuits to deliver lasting emotional balance.
 </p>
 
 <h2 id="what-is-a-panic-attack">What Is a Panic Attack and Why Does It Happen?</h2>
@@ -152,7 +152,7 @@ $content = <<<'HTML'
     When traditional medications (such as SSRIs or benzodiazepines) fail to deliver relief, or when side effects like fatigue, weight gain, or emotional blunting become intolerable, advanced neuromodulation offers groundbreaking hope.
 </p>
 <p>
-    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive, drug-free therapy that uses targeted magnetic pulses to stimulate and rebalance neural circuits in the brain. While widely recognized for treatment-resistant depression, growing clinical research and clinical practice demonstrate how <a href="/blog/does-tms-help-with-anxiety.php">TMS helps relieve severe anxiety and panic disorder</a>.
+    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive, drug-free therapy that uses targeted magnetic pulses to stimulate and rebalance neural circuits in the brain. While widely recognized for treatment-resistant depression, growing clinical research and clinical practice demonstrate how <a href="/blog/does-tms-help-with-anxiety">TMS helps relieve severe anxiety and panic disorder</a>.
 </p>
 
 <h3 id="how-tms-works-brain">How TMS Targets the Neurological Basis of Panic</h3>
@@ -173,7 +173,7 @@ $content = <<<'HTML'
     <li><strong>Zero Systemic Side Effects:</strong> Does not enter the bloodstream, eliminating drug interactions, nausea, sexual dysfunction, or sedation.</li>
 </ul>
 <p>
-    At our clinical practice led by <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ, patients undergoing TMS for panic and anxiety frequently report a dramatic decline in panic attack frequency, reduced physical tension, and a newfound sense of calm.
+    At our clinical practice led by <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, patients undergoing TMS for panic and anxiety frequently report a dramatic decline in panic attack frequency, reduced physical tension, and a newfound sense of calm.
 </p>
 
 <h2 id="tms-vs-medication-therapy">TMS Therapy vs. Medications vs. Psychotherapy for Panic Attacks</h2>
@@ -237,16 +237,16 @@ $content = <<<'HTML'
     Managing panic attacks requires a compassionate, highly skilled medical team that understands both the psychological and neurobiological dimensions of anxiety.
 </p>
 <p>
-    At the practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a>, we provide state-of-the-art mental health care tailored to your unique needs. Located in Edison, NJ, our clinic offers:
+    At the practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, we provide state-of-the-art mental health care tailored to your unique needs. Located in Edison, NJ, our clinic offers:
 </p>
 <ul>
     <li><strong>Expert Psychiatric Evaluation:</strong> Thorough diagnostic workups by a board-certified psychiatrist.</li>
-    <li><strong>Advanced Neuromodulation:</strong> Cutting-edge TMS technology (including Magstim) for treatment-resistant anxiety and panic. Learn more about <a href="/blog/is-tms-therapy-safe.php">TMS safety and efficacy</a>.</li>
-    <li><strong>Insurance Guidance:</strong> Comprehensive support navigating insurance coverage and out-of-pocket options. Review our <a href="/tms-therapy-cost-insurance-nj.php">TMS insurance and cost guide</a>.</li>
-    <li><strong>Convenient Local Access:</strong> Conveniently located for patients across Middlesex County, Central New Jersey, and surrounding regions. Check our <a href="/locations.php">locations page</a> or find a <a href="/psychiatrist-near-me-edison-nj.php">psychiatrist near you in Edison, NJ</a>.</li>
+    <li><strong>Advanced Neuromodulation:</strong> Cutting-edge TMS technology (including Magstim) for treatment-resistant anxiety and panic. Learn more about <a href="/blog/is-tms-therapy-safe">TMS safety and efficacy</a>.</li>
+    <li><strong>Insurance Guidance:</strong> Comprehensive support navigating insurance coverage and out-of-pocket options. Review our <a href="/tms-therapy-cost-insurance-nj">TMS insurance and cost guide</a>.</li>
+    <li><strong>Convenient Local Access:</strong> Conveniently located for patients across Middlesex County, Central New Jersey, and surrounding regions. Check our <a href="/locations">locations page</a> or find a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near you in Edison, NJ</a>.</li>
 </ul>
 <p>
-    Take control of your mental health today. <a href="/contact.php">Schedule a personalized consultation with Dr. Ritesh Amin</a> to explore how TMS therapy and holistic psychiatric care can help you live free from panic attacks.
+    Take control of your mental health today. <a href="/contact">Schedule a personalized consultation with Dr. Ritesh Amin</a> to explore how TMS therapy and holistic psychiatric care can help you live free from panic attacks.
 </p>
 
 <!-- ── Centered Panic Attack Consultation CTA Banner ── -->
@@ -267,7 +267,7 @@ $content = <<<'HTML'
     
     <!-- Centered White Pill Button -->
     <div class="mb-6 flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0d2847; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
             REQUEST CONSULTATION &amp; PANIC EVALUATION
         </a>
@@ -678,11 +678,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/tms-for-severe-anxiety.php">anxiety disorders</a>, and advanced neuromodulation in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/tms-for-severe-anxiety">anxiety disorders</a>, and advanced neuromodulation in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -773,7 +773,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions about panic attack relief or TMS therapy?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
                     </p>
                 </div>
 
@@ -788,7 +788,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more evidence-based articles on psychiatric treatments, anxiety relief, and brain wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -880,7 +880,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "@type": "BlogPosting",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://drriteshamin.com/blog/how-to-deal-with-panic-attacks.php"
+    "@id": "https://drriteshamin.com/blog/how-to-deal-with-panic-attacks"
   },
   "headline": <?= json_encode($title) ?>,
   "description": <?= json_encode($excerpt) ?>,
@@ -888,7 +888,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

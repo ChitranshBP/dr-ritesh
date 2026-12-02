@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Effective Panic Disorder Treatment in Edison, NJ';
-$ai_summary_answer = '<strong>Effective Panic Disorder Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Stop unexpected panic attacks with specialized panic disorder treatment in Edison, NJ. Dr. Ritesh Amin provides targeted medical care & neuromodulation.';
+$ai_summary_answer = '<strong>Effective Panic Disorder Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Stop unexpected panic attacks with specialized panic disorder treatment in Edison, NJ. Dr. Ritesh Amin provides targeted medical care & neuromodulation.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Effective Panic Disorder Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

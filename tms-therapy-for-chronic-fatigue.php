@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Chronic Fatigue Syndrome & Low Energy';
-$ai_summary_answer = '<strong>TMS Therapy for Chronic Fatigue Syndrome & Low Energy</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Overcome chronic fatigue syndrome and cognitive exhaustion with targeted brain stimulation in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy for Chronic Fatigue Syndrome & Low Energy</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Overcome chronic fatigue syndrome and cognitive exhaustion with targeted brain stimulation in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy for Chronic Fatigue Syndrome & Low Energy',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

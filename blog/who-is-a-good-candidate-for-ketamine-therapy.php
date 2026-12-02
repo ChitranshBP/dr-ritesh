@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>A good candidate for ketamine therapy is an adult (typically aged 18 and older) diagnosed with severe, chronic, or treatment-resistant mood disorders</strong>—most commonly Major Depressive Disorder (MDD), bipolar depression, severe generalized anxiety disorder, post-traumatic stress disorder (PTSD), obsessive-compulsive disorder (OCD), or acute suicidal ideation—who has failed to achieve adequate symptom relief from at least two standard antidepressant medications or psychotherapy trials.
 </p>
 <p>
-    Ideal candidates are medically stable with well-managed blood pressure and have no active psychosis, schizophrenia, active mania, or untreated substance use disorders. Because ketamine bypasses traditional serotonin pathways to stimulate rapid neuroplasticity via glutamate, it offers an effective alternative for patients who feel "stuck." Under the medical direction of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ, candidates undergo a comprehensive psychiatric evaluation to verify whether IV ketamine or <a href="/spravato-provider-near-me.php">Spravato® (esketamine)</a> is the right clinical approach.
+    Ideal candidates are medically stable with well-managed blood pressure and have no active psychosis, schizophrenia, active mania, or untreated substance use disorders. Because ketamine bypasses traditional serotonin pathways to stimulate rapid neuroplasticity via glutamate, it offers an effective alternative for patients who feel "stuck." Under the medical direction of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, candidates undergo a comprehensive psychiatric evaluation to verify whether IV ketamine or <a href="/spravato-provider-near-me">Spravato® (esketamine)</a> is the right clinical approach.
 </p>
 
 <!-- ── Candidate Self-Assessment Callout Card ── -->
@@ -40,7 +40,7 @@ $content = <<<'HTML'
             </p>
         </div>
         <div class="shrink-0 text-center">
-            <a href="/contact.php" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl"
+            <a href="/contact" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl"
                style="background:#ffffff;color:#0b192c;font-family:var(--font-sans);text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,0.25);">
                 Check Your Candidacy
             </a>
@@ -66,12 +66,12 @@ $content = <<<'HTML'
 
 <h3 id="treatment-resistant-depression"><span class="step-num">1.</span> Treatment-Resistant Depression (TRD)</h3>
 <p>
-    The most common indication for ketamine therapy is <a href="/blog/what-causes-treatment-resistant-depression.php">treatment-resistant depression</a>. Clinically, TRD is defined as failing to achieve significant remission after two or more distinct antidepressant medications of adequate dose and duration. Ketamine delivers clinical improvement in up to 70% of TRD patients. Many individuals also evaluate complementary options such as <a href="/tms-for-depression.php">TMS therapy for depression</a> for long-term stabilization.
+    The most common indication for ketamine therapy is <a href="/blog/what-causes-treatment-resistant-depression">treatment-resistant depression</a>. Clinically, TRD is defined as failing to achieve significant remission after two or more distinct antidepressant medications of adequate dose and duration. Ketamine delivers clinical improvement in up to 70% of TRD patients. Many individuals also evaluate complementary options such as <a href="/tms-for-depression">TMS therapy for depression</a> for long-term stabilization.
 </p>
 
 <h3 id="severe-anxiety-gad"><span class="step-num">2.</span> Severe Generalized Anxiety Disorder (GAD) &amp; Social Anxiety</h3>
 <p>
-    Anxiety frequently co-occurs with depression. When chronic worry, panic episodes, or social anxiety resist traditional medications, ketamine helps by dampening hyperactivity in the Default Mode Network (DMN)—the brain region associated with repetitive rumination. For related non-medication approaches, explore <a href="/tms-for-severe-anxiety.php">TMS for severe anxiety</a> and practical methods on <a href="/blog/how-to-deal-with-panic-attacks.php">how to deal with panic attacks</a>.
+    Anxiety frequently co-occurs with depression. When chronic worry, panic episodes, or social anxiety resist traditional medications, ketamine helps by dampening hyperactivity in the Default Mode Network (DMN)—the brain region associated with repetitive rumination. For related non-medication approaches, explore <a href="/tms-for-severe-anxiety">TMS for severe anxiety</a> and practical methods on <a href="/blog/how-to-deal-with-panic-attacks">how to deal with panic attacks</a>.
 </p>
 
 <h3 id="ptsd-trauma"><span class="step-num">3.</span> Post-Traumatic Stress Disorder (PTSD)</h3>
@@ -91,7 +91,7 @@ $content = <<<'HTML'
 
 <h3 id="chronic-pain-neuropathic"><span class="step-num">6.</span> Chronic Pain Syndromes with Secondary Depression</h3>
 <p>
-    Patients with Complex Regional Pain Syndrome (CRPS), fibromyalgia, or chronic neuropathic pain frequently experience severe co-occurring depression. Ketamine's dual action as an NMDA antagonist and central analgesic helps ease both physical nerve signaling and emotional distress. Learn more about our protocols for <a href="/what-is-ketamine-therapy.php">ketamine therapy in Edison, NJ</a>.
+    Patients with Complex Regional Pain Syndrome (CRPS), fibromyalgia, or chronic neuropathic pain frequently experience severe co-occurring depression. Ketamine's dual action as an NMDA antagonist and central analgesic helps ease both physical nerve signaling and emotional distress. Learn more about our protocols for <a href="/what-is-ketamine-therapy">ketamine therapy in Edison, NJ</a>.
 </p>
 
 <h2 id="candidate-signs">Key Signs You May Be an Ideal Candidate for Ketamine Treatment</h2>
@@ -205,7 +205,7 @@ $content = <<<'HTML'
 </div>
 
 <p>
-    Dr. Amin offers both options in Edison, NJ. Learn more on our dedicated pages for <a href="/ketamine-infusion-near-me.php">ketamine infusions near you</a> and finding a certified <a href="/spravato-provider-near-me.php">Spravato provider near you</a>.
+    Dr. Amin offers both options in Edison, NJ. Learn more on our dedicated pages for <a href="/ketamine-infusion-near-me">ketamine infusions near you</a> and finding a certified <a href="/spravato-provider-near-me">Spravato provider near you</a>.
 </p>
 
 <h2 id="ketamine-vs-tms">Ketamine vs. TMS Therapy: Choosing the Right Treatment</h2>
@@ -219,12 +219,12 @@ $content = <<<'HTML'
     <li><strong>Complementary Synergy:</strong> In advanced psychiatry, ketamine and TMS can be combined. Ketamine quickly opens a window of neuroplasticity, while TMS reinforces positive frontostriatal brain pathways.</li>
 </ul>
 <p>
-    To evaluate TMS eligibility, read our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a> and review our safety report on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe</a>.
+    To evaluate TMS eligibility, read our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a> and review our safety report on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe</a>.
 </p>
 
 <h2 id="evaluation-process">What to Expect During Your Ketamine Evaluation in Edison, NJ</h2>
 <p>
-    Determining whether you are a good candidate involves a thorough, safety-first evaluation led by board-certified psychiatrist <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>:
+    Determining whether you are a good candidate involves a thorough, safety-first evaluation led by board-certified psychiatrist <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>:
 </p>
 <ul>
     <li><strong>Step 1: Psychiatric History &amp; Medication Review:</strong> We analyze your past antidepressant trials, therapy history, and current symptoms to confirm treatment-resistant criteria.</li>
@@ -241,7 +241,7 @@ $content = <<<'HTML'
     <li><strong>Direct Physician Leadership:</strong> Every evaluation and treatment protocol is personally directed by a board-certified psychiatrist specializing in neuromodulation and complex mood disorders.</li>
     <li><strong>Comprehensive Interventional Care:</strong> We provide IV ketamine, FDA-approved Spravato® esketamine, and FDA-cleared TMS therapy under one roof, matching the exact treatment to your biology.</li>
     <li><strong>Insurance &amp; Financial Support:</strong> Our team assists with insurance verification, prior authorizations for Spravato®, and transparent out-of-pocket guidance for IV infusions.</li>
-    <li><strong>Convenient Central NJ Location:</strong> Our Edison office conveniently serves Middlesex, Somerset, Union, and Mercer County patients. Discover our <a href="/locations.php">locations</a> or connect with a <a href="/psychiatrist-near-me-edison-nj.php">psychiatrist near you in Edison, NJ</a>.</li>
+    <li><strong>Convenient Central NJ Location:</strong> Our Edison office conveniently serves Middlesex, Somerset, Union, and Mercer County patients. Discover our <a href="/locations">locations</a> or connect with a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near you in Edison, NJ</a>.</li>
 </ul>
 
 <h2 id="conclusion">Conclusion: Taking the Next Step Toward Restoring Your Mental Health</h2>
@@ -249,7 +249,7 @@ $content = <<<'HTML'
     Understanding <strong>who is a good candidate for ketamine therapy</strong> provides hope for those who have spent years cycling through ineffective oral medications. With its rapid neuroplastic mechanism and proven efficacy for treatment-resistant depression, ketamine offers a scientifically validated way forward.
 </p>
 <p>
-    If you or a loved one in Central New Jersey are seeking expert psychiatric evaluation, contact the practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ today to schedule a confidential consultation.
+    If you or a loved one in Central New Jersey are seeking expert psychiatric evaluation, contact the practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ today to schedule a confidential consultation.
 </p>
 HTML;
 
@@ -261,7 +261,7 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/who-is-a-good-candidate-for-ketamine-therapy.php"
+        "@id" => "https://drriteshamin.com/blog/who-is-a-good-candidate-for-ketamine-therapy"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -270,7 +270,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -776,7 +776,7 @@ include dirname(__DIR__) . '/header.php';
                         </div>
                         <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
                             Have questions about ketamine therapy, Spravato®, or TMS in Edison, NJ?
-                            <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+                            <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
                         </p>
                     </div>
                 </div>
@@ -803,11 +803,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in Ketamine therapy, Spravato® esketamine, TMS therapy, treatment-resistant depression, and advanced clinical neuromodulation in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in Ketamine therapy, Spravato® esketamine, TMS therapy, treatment-resistant depression, and advanced clinical neuromodulation in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
             </div>
@@ -822,7 +822,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Schedule Your Ketamine Therapy Evaluation in Edison, NJ</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak directly with Dr. Ritesh Amin to determine if IV ketamine infusion or Spravato® esketamine is the right biological pathway to lift your treatment-resistant depression.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

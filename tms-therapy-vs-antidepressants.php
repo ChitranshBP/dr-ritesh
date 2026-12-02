@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy vs. Antidepressants: Which Is Right for You?';
-$ai_summary_answer = '<strong>TMS Therapy vs. Antidepressants: Which Is Right for You?</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.';
+$ai_summary_answer = '<strong>TMS Therapy vs. Antidepressants: Which Is Right for You?</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy vs. Antidepressants: Which Is Right for You?',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

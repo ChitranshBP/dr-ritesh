@@ -22,7 +22,7 @@ $content = <<<'HTML'
     In fact, the opposite is frequently observed: <strong>many patients experience measurable cognitive improvements following TMS</strong>. Severe major depression, chronic anxiety, and neurological burnout often cause "depressive pseudodementia"—a condition characterized by mental fogginess, forgetfulness, and slowed information processing. By stimulating dormant neural pathways and promoting neuroplasticity, TMS lifts depression and frequently sharpens working memory, concentration, and mental clarity.
 </p>
 <p>
-    Under the care of experienced physicians like <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Central New Jersey, patients discover that TMS offers a targeted, non-pharmacological route to emotional relief without the cognitive dulling, sedation, or memory impairments common to other interventions.
+    Under the care of experienced physicians like <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Central New Jersey, patients discover that TMS offers a targeted, non-pharmacological route to emotional relief without the cognitive dulling, sedation, or memory impairments common to other interventions.
 </p>
 
 <h2 id="why-patients-worry-tms-vs-ect">Why Patients Worry About Memory Loss: TMS vs. ECT</h2>
@@ -31,7 +31,7 @@ $content = <<<'HTML'
 </p>
 
 <ul>
-    <li><strong>Electroconvulsive Therapy (ECT):</strong> ECT delivers electrical currents across electrodes on the scalp under general anesthesia and muscle relaxation. This current intentionally induces a brief generalized seizure. A well-known side effect is retrograde amnesia (loss of past memories) and temporary anterograde amnesia. Learn more in our comparison of <a href="/tms-therapy-vs-ect.php">TMS therapy vs. ECT</a>.</li>
+    <li><strong>Electroconvulsive Therapy (ECT):</strong> ECT delivers electrical currents across electrodes on the scalp under general anesthesia and muscle relaxation. This current intentionally induces a brief generalized seizure. A well-known side effect is retrograde amnesia (loss of past memories) and temporary anterograde amnesia. Learn more in our comparison of <a href="/tms-therapy-vs-ect">TMS therapy vs. ECT</a>.</li>
     <li><strong>Transcranial Magnetic Stimulation (TMS):</strong> TMS utilizes focused magnetic pulses—identical in physics to an MRI scan. TMS delivers pulses to precise millimeter targets on the cerebral cortex without passing electricity through the skull, without general anesthesia, and without triggering seizures. Patients remain awake and comfortable, able to converse or listen to music during each 19-to-37-minute session.</li>
 </ul>
 
@@ -55,7 +55,7 @@ $content = <<<'HTML'
     <li><strong>Enhanced Connectivity:</strong> By re-establishing healthy communication between the prefrontal cortex and striatum, TMS normalizes processing speed and working memory capacity.</li>
 </ul>
 <p>
-    For deeper clinical details, read our guide on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for the brain</a>.
+    For deeper clinical details, read our guide on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for the brain</a>.
 </p>
 
 <h2 id="can-tms-improve-memory">Can TMS Actually Improve Memory and Mental Clarity?</h2>
@@ -72,7 +72,7 @@ $content = <<<'HTML'
     <li>Word-finding hesitations and persistent brain fog</li>
 </ul>
 <p>
-    When a course of <a href="/psychiatry/tms-for-major-depression.php">TMS for depression</a> resolves the depressive episode, the frontolimbic network regains balance. Standardized cognitive tests (such as the MoCA and Trail Making Tests) before and after TMS show:
+    When a course of <a href="/psychiatry/tms-for-major-depression">TMS for depression</a> resolves the depressive episode, the frontolimbic network regains balance. Standardized cognitive tests (such as the MoCA and Trail Making Tests) before and after TMS show:
 </p>
 <ul>
     <li><strong>Improved Verbal Fluency:</strong> Faster and more effortless word recall.</li>
@@ -81,7 +81,7 @@ $content = <<<'HTML'
     <li><strong>Faster Processing Speed:</strong> Sharper mental agility in complex daily tasks.</li>
 </ul>
 <p>
-    Cognitive gains are equally evident in patients overcoming <a href="/blog/what-causes-treatment-resistant-depression.php">treatment-resistant depression</a>.
+    Cognitive gains are equally evident in patients overcoming <a href="/blog/what-causes-treatment-resistant-depression">treatment-resistant depression</a>.
 </p>
 
 <h2 id="common-temporary-side-effects">Common and Temporary Side Effects of TMS Therapy</h2>
@@ -89,7 +89,7 @@ $content = <<<'HTML'
     While memory loss is not a side effect of TMS, patients should understand the genuine, temporary physiological responses that may occur:
 </p>
 <p>
-    Because TMS is non-systemic (it does not enter the bloodstream), it avoids the side effects of antidepressant pills—such as sexual dysfunction, weight gain, nausea, and emotional numbness. Read our full analysis of <a href="/tms-therapy-side-effects-safety.php">TMS side effects and safety profile</a>.
+    Because TMS is non-systemic (it does not enter the bloodstream), it avoids the side effects of antidepressant pills—such as sexual dysfunction, weight gain, nausea, and emotional numbness. Read our full analysis of <a href="/tms-therapy-side-effects-safety">TMS side effects and safety profile</a>.
 </p>
 <p>
     The documented side effects of TMS are mild, localized, and short-lived:
@@ -166,7 +166,7 @@ $content = <<<'HTML'
     <li><strong>Multi-Center Registry Trials:</strong> Multi-site clinical registry studies tracking thousands of TMS patients found zero evidence of cognitive deterioration. Patients assessed across delayed recall, cued recall, visual memory, and spatial orientation demonstrated stability or significant improvement.</li>
     <li><strong>Testing in Older Adults:</strong> In older adults with late-life depression—a demographic vulnerable to cognitive decline—TMS relieved depression without inducing memory loss, distinguishing it markedly from ECT.</li>
     <li><strong>Hippocampal Neurogenesis:</strong> Preclinical and MRI volumetric neuroimaging studies reveal that repetitive magnetic stimulation encourages neuroplastic branching in the hippocampus, counteracting the atrophy caused by prolonged emotional distress.</li>
-    <li><strong>Dual-Action Efficacy:</strong> Investigating comorbid anxiety, researchers found calming hyperactive cortical areas with low-frequency TMS reduced anxiety-induced distractibility, as documented in our reviews of <a href="/blog/does-tms-therapy-work-for-anxiety.php">TMS for anxiety</a> and <a href="/blog/does-tms-therapy-work-for-bipolar-disorder.php">TMS for bipolar depression</a>.</li>
+    <li><strong>Dual-Action Efficacy:</strong> Investigating comorbid anxiety, researchers found calming hyperactive cortical areas with low-frequency TMS reduced anxiety-induced distractibility, as documented in our reviews of <a href="/blog/does-tms-therapy-work-for-anxiety">TMS for anxiety</a> and <a href="/blog/does-tms-therapy-work-for-bipolar-disorder">TMS for bipolar depression</a>.</li>
 </ul>
 
 <h2 id="who-should-consider-tms">Who Should Consider TMS for Mood and Cognitive Recovery?</h2>
@@ -181,7 +181,7 @@ $content = <<<'HTML'
     <li>Desire an outpatient treatment that allows driving oneself to and from appointments with zero downtime</li>
 </ul>
 <p>
-    Review candidacy details in our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a> and explore <a href="/insurance.php">TMS insurance coverage guidelines</a>.
+    Review candidacy details in our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a> and explore <a href="/insurance">TMS insurance coverage guidelines</a>.
 </p>
 
 <!-- ── Strategic Mid-Article CTA Banner ── -->
@@ -207,7 +207,7 @@ $content = <<<'HTML'
     </p>
 
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-        <a href="/contact.php"
+        <a href="/contact"
            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all hover:opacity-95 shadow-lg cursor-pointer"
            style="background: var(--color-gold); font-family: var(--font-sans);">
             Book Your Free Consultation
@@ -237,7 +237,7 @@ $content = <<<'HTML'
     By lifting the weight of treatment-resistant depression and anxiety, TMS frequently delivers the dual benefit of emotional renewal and enhanced mental clarity—allowing patients to reclaim their memory, focus, and overall quality of life.
 </p>
 <p>
-    Under the guidance of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a>, patients in Middlesex County, Somerset County, and across Central New Jersey receive individualized neuromodulation protocols tailored to their unique brain health needs. Contact our clinic today to begin your path to wellness.
+    Under the guidance of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, patients in Middlesex County, Somerset County, and across Central New Jersey receive individualized neuromodulation protocols tailored to their unique brain health needs. Contact our clinic today to begin your path to wellness.
 </p>
 
 <h2 id="faqs">Frequently Asked Questions About TMS and Memory</h2>
@@ -370,7 +370,7 @@ $article_schema = [
         '@type' => 'Person',
         'name'  => 'Dr. Ritesh Amin',
         'jobTitle' => 'Board-Certified Physician & TMS Specialist',
-        'url'   => 'https://drriteshamin.com/dr-ritesh-amin.php'
+        'url'   => 'https://drriteshamin.com/dr-ritesh-amin'
     ],
     'publisher'        => [
         '@type' => 'MedicalBusiness',
@@ -382,7 +382,7 @@ $article_schema = [
     ],
     'mainEntityOfPage' => [
         '@type' => 'WebPage',
-        '@id'   => 'https://drriteshamin.com/blog/does-tms-cause-memory-loss.php'
+        '@id'   => 'https://drriteshamin.com/blog/does-tms-cause-memory-loss'
     ]
 ];
 
@@ -459,7 +459,7 @@ $faq_schema = [
 
 $page_title       = $title;
 $page_description = $excerpt;
-$canonical_url    = 'https://drriteshamin.com/blog/does-tms-cause-memory-loss.php';
+$canonical_url    = 'https://drriteshamin.com/blog/does-tms-cause-memory-loss';
 
 $extra_css = '
     html, body {
@@ -771,7 +771,7 @@ include dirname(__DIR__) . '/header.php';
             </div>
             <div class="text-left">
                 <p class="text-xs font-semibold text-white leading-none mb-0.5" style="font-family:var(--font-sans);">
-                    <a href="/dr-ritesh-amin.php" class="text-white hover:text-gold transition-colors"><?= htmlspecialchars($author) ?></a>
+                    <a href="/dr-ritesh-amin" class="text-white hover:text-gold transition-colors"><?= htmlspecialchars($author) ?></a>
                 </p>
                 <p class="text-xs leading-none" style="color:rgba(255,255,255,.5);font-family:var(--font-sans);">Dual Board-Certified Physician</p>
             </div>
@@ -832,11 +832,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-lg font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div class="flex-1 text-center sm:text-left">
-                        <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin.php" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, cognitive brain health, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
+                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, cognitive brain health, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
             </div>
@@ -851,7 +851,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your TMS Cognitive Health Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak directly with Dr. Ritesh Amin to discover how non-drug Transcranial Magnetic Stimulation can lift depressive fatigue and restore mental clarity without memory disruption at our Edison, NJ clinic.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

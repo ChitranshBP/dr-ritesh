@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Plainsboro, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Major Depression near Plainsboro, NJ';
-$ai_summary_answer = 'Patients in <strong>Plainsboro, NJ</strong> can receive <strong>TMS for Major Depression near Plainsboro, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Major Depression near Plainsboro, NJ (Middlesex County). Convenient care for Plainsboro residents at our nearby Kendall Park clinic (Approx. 5 miles (8-10 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>Plainsboro, NJ</strong> can receive <strong>TMS for Major Depression near Plainsboro, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Major Depression near Plainsboro, NJ (Middlesex County). Convenient care for Plainsboro residents at our nearby Kendall Park clinic (Approx. 5 miles (8-10 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Major Depression near Plainsboro, NJ',
     'Service Area' => 'Plainsboro, New Jersey',

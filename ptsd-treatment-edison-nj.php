@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Specialized PTSD Treatment & Counseling in Edison, NJ';
-$ai_summary_answer = '<strong>Specialized PTSD Treatment & Counseling in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break free from trauma with advanced PTSD treatment and counseling in Edison, NJ. Board-certified Dr. Ritesh Amin offers compassionate, non-invasive brain care.';
+$ai_summary_answer = '<strong>Specialized PTSD Treatment & Counseling in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break free from trauma with advanced PTSD treatment and counseling in Edison, NJ. Board-certified Dr. Ritesh Amin offers compassionate, non-invasive brain care.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Specialized PTSD Treatment & Counseling in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

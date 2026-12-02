@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Holistic & Interventional Psychiatry in New Jersey';
-$ai_summary_answer = '<strong>Holistic & Interventional Psychiatry in New Jersey</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Experience holistic and interventional psychiatry in New Jersey. Integrating brain stimulation, nutrition, lifestyle & psychiatric medicine. (732) 379-1797.';
+$ai_summary_answer = '<strong>Holistic & Interventional Psychiatry in New Jersey</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Experience holistic and interventional psychiatry in New Jersey. Integrating brain stimulation, nutrition, lifestyle & psychiatric medicine. (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'Holistic & Interventional Psychiatry in New Jersey',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

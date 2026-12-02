@@ -14,7 +14,7 @@ $read_time  = 6;
 $content = <<<'HTML'
 <h2 id="what-is-tms">What Is TMS Therapy?</h2>
 <p>
-    <a href="/psychiatry/tms-for-major-depression.php">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared brain stimulation treatment that uses magnetic pulses to activate specific areas of the brain involved in mood regulation.
+    <a href="/psychiatry/tms-for-major-depression">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared brain stimulation treatment that uses magnetic pulses to activate specific areas of the brain involved in mood regulation.
 </p>
 <ul>
     <li>No surgery</li>
@@ -44,7 +44,7 @@ $content = <<<'HTML'
 <h2 id="does-it-help">Does TMS Help with Anxiety Disorders?</h2>
 <p><strong>The Short Answer:</strong></p>
 <p>
-    Yes - TMS can help reduce anxiety symptoms, but results vary and research is still evolving. If you are also dealing with <a href="/psychiatry/tms-for-major-depression.php">depression alongside your anxiety</a>, TMS may be an especially good fit.
+    Yes - TMS can help reduce anxiety symptoms, but results vary and research is still evolving. If you are also dealing with <a href="/psychiatry/tms-for-major-depression">depression alongside your anxiety</a>, TMS may be an especially good fit.
 </p>
 <h3 id="what-research-says">What Research Says:</h3>
 <p>
@@ -61,17 +61,17 @@ $content = <<<'HTML'
 <blockquote>
     <p><strong>Translation for patients:</strong> Even if TMS is prescribed primarily for depression, many people notice their anxiety improves significantly as well.</p>
 </blockquote>
-<p>For our latest in-depth clinical analysis and updated protocols, read our comprehensive guide: <a href="/blog/does-tms-therapy-work-for-anxiety.php">Does TMS Therapy Work for Anxiety? Success Rates, Science &amp; Guide</a>.</p>
+<p>For our latest in-depth clinical analysis and updated protocols, read our comprehensive guide: <a href="/blog/does-tms-therapy-work-for-anxiety">Does TMS Therapy Work for Anxiety? Success Rates, Science &amp; Guide</a>.</p>
 
 <h2 id="good-candidate">Who Is a Good Candidate for TMS for Anxiety?</h2>
 <p>
-    At a practice like <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ, TMS may be recommended if:
+    At a practice like <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, TMS may be recommended if:
 </p>
 <ul>
     <li>You have chronic or severe anxiety</li>
     <li>Medications caused side effects or did not work</li>
     <li>Therapy alone has not been enough</li>
-    <li>You have anxiety + depression together - <a href="/psychiatry/tms-for-ptsd.php">co-occurring PTSD</a> is also common</li>
+    <li>You have anxiety + depression together - <a href="/psychiatry/tms-for-ptsd">co-occurring PTSD</a> is also common</li>
     <li>You want a non-medication treatment option</li>
 </ul>
 
@@ -162,7 +162,7 @@ $content = <<<'HTML'
 
 <h2 id="why-choose-dr-amin">Why Choose Dr. Ritesh Amin for TMS in Edison, NJ?</h2>
 <p>
-    Choosing the right provider matters just as much as the treatment itself. At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>'s practice, patients benefit from:
+    Choosing the right provider matters just as much as the treatment itself. At <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>'s practice, patients benefit from:
 </p>
 <ul>
     <li>Comprehensive mental health evaluation</li>
@@ -186,7 +186,7 @@ $content = <<<'HTML'
     If anxiety is interfering with your life, you do not have to keep pushing through it alone.
 </p>
 <p>
-    <a href="/contact.php">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ today</a> to see if TMS therapy is right for you.
+    <a href="/contact">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ today</a> to see if TMS therapy is right for you.
 </p>
 
 <h2 id="final-thoughts">Final Thoughts</h2>
@@ -194,7 +194,7 @@ $content = <<<'HTML'
     TMS is an exciting advancement in mental health care. While it is not a one-size-fits-all solution, it offers real hope for people struggling with anxiety - especially when other treatments have not worked.
 </p>
 <p>
-    If you are exploring options in Edison, NJ, connecting with an experienced provider like <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> can help you determine the right path forward.
+    If you are exploring options in Edison, NJ, connecting with an experienced provider like <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> can help you determine the right path forward.
 </p>
 HTML;
 
@@ -528,11 +528,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -612,7 +612,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -627,7 +627,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -727,7 +727,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

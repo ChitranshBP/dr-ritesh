@@ -122,7 +122,7 @@ $content = <<<'HTML'
 <ul>
     <li><strong>Unplanned Medication Changes:</strong> Discontinuing an antidepressant abruptly mid-treatment triggers withdrawal and rebound depression. Regimens must remain stable unless directed by your doctor.</li>
     <li><strong>Mild Scalp Sensitivity:</strong> Harmless muscle twitching or scalp tenderness during early sessions can create physical fatigue, temporarily exacerbating feeling drained.</li>
-    <li><strong>Unscreened Bipolar Diathesis:</strong> High-frequency left-sided TMS can occasionally trigger hypomania or agitation in unrecognized bipolar disorder. Receiving care from a dual-certified specialist like <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> ensures accurate screening and specialized protocols. Review details in <a href="/blog/does-tms-work-for-bipolar-disorder">TMS therapy for bipolar disorder</a>.</li>
+    <li><strong>Unscreened Bipolar Diathesis:</strong> High-frequency left-sided TMS can occasionally trigger hypomania or agitation in unrecognized bipolar disorder. Receiving care from a dual-certified specialist like <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> ensures accurate screening and specialized protocols. Review details in <a href="/blog/does-tms-therapy-work-for-bipolar-disorder">TMS therapy for bipolar disorder</a>.</li>
     <li><strong>External Stressors &amp; Poor Sleep:</strong> Acute life stressors or severe sleep deprivation can temporarily mask progressive neurological gains.</li>
 </ul>
 

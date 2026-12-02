@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: FDA-Cleared TMS Therapy Near You in New Jersey';
-$ai_summary_answer = '<strong>FDA-Cleared TMS Therapy Near You in New Jersey</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Looking for TMS therapy near you in NJ? Dr. Ritesh Amin provides FDA-cleared Transcranial Magnetic Stimulation for depression, OCD & anxiety. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>FDA-Cleared TMS Therapy Near You in New Jersey</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Looking for TMS therapy near you in NJ? Dr. Ritesh Amin provides FDA-cleared Transcranial Magnetic Stimulation for depression, OCD & anxiety. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'FDA-Cleared TMS Therapy Near You in New Jersey',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

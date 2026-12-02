@@ -3,40 +3,40 @@
 $ROOT_DIR = __DIR__;
 
 $KEYWORD_MAPPING = [
-    "tms for treatment resistant depression" => "/psychiatry/tms-for-treatment-resistant-depression.php",
-    "tms for major depression" => "/psychiatry/tms-for-major-depression.php",
-    "tms for brain injury" => "/neurology/tms-for-brain-injury-trauma.php",
-    "tms for alzheimer's" => "/neurology/tms-for-alzheimers-dementia.php",
-    "tms for dementia" => "/neurology/tms-for-alzheimers-dementia.php",
-    "tms for fibromuscular dysplasia" => "/neurology/tms-for-fibromuscular-dysplasia.php",
-    "tms for fibromyalgia" => "/neurology/tms-for-fibromyalgia.php",
-    "tms for huntington's disease" => "/neurology/tms-for-huntingtons-disease.php",
-    "tms for huntingtons disease" => "/neurology/tms-for-huntingtons-disease.php",
-    "tms for movement disorders" => "/neurology/tms-for-movement-disorders.php",
-    "tms for neuropathic pain" => "/neurology/tms-for-neuropathic-pain.php",
-    "tms for parkinson's" => "/neurology/tms-for-parkinsons-symptoms.php",
-    "tms for stroke recovery" => "/neurology/tms-for-stroke-recovery.php",
-    "tms for migraine" => "/neurology/tms-for-migraine.php",
-    "tms for bipolar depression" => "/psychiatry/tms-for-bipolar-depression.php",
-    "tms for generalized anxiety" => "/psychiatry/tms-for-generalized-anxiety.php",
-    "tms for panic disorder" => "/psychiatry/tms-for-panic-disorder.php",
-    "tms for depression" => "/tms-for-depression.php",
-    "tms for adhd" => "/psychiatry/tms-for-adhd.php",
-    "tms for ptsd" => "/psychiatry/tms-for-ptsd.php",
-    "tms for ocd" => "/psychiatry/tms-for-ocd.php",
-    "ketamine therapy" => "/what-is-ketamine-therapy.php",
-    "spravato" => "/what-is-spravato.php",
-    "nad+" => "/nad-plus.php",
-    "medical management" => "/medical-management.php",
-    "dr. ritesh amin" => "/dr-ritesh-amin.php",
-    "dr. nalin ranasinghe" => "/dr-nalin-ranasinghe.php",
-    "tms therapy cost" => "/blog/how-much-does-tms-cost-with-insurance.php",
-    "tms cost" => "/blog/how-much-does-tms-cost-with-insurance.php",
-    "tms therapy candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy.php",
-    "tms candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy.php",
-    "tms legitimate" => "/blog/is-tms-legitimate.php",
-    "tms anxiety" => "/blog/does-tms-help-with-anxiety.php",
-    "ocd age" => "/blog/can-ocd-get-worse-with-age.php"
+    "tms for treatment resistant depression" => "/psychiatry/tms-for-treatment-resistant-depression",
+    "tms for major depression" => "/psychiatry/tms-for-major-depression",
+    "tms for brain injury" => "/neurology/tms-for-brain-injury-trauma",
+    "tms for alzheimer's" => "/neurology/tms-for-alzheimers-dementia",
+    "tms for dementia" => "/neurology/tms-for-alzheimers-dementia",
+    "tms for fibromuscular dysplasia" => "/neurology/tms-for-fibromuscular-dysplasia",
+    "tms for fibromyalgia" => "/neurology/tms-for-fibromyalgia",
+    "tms for huntington's disease" => "/neurology/tms-for-huntingtons-disease",
+    "tms for huntingtons disease" => "/neurology/tms-for-huntingtons-disease",
+    "tms for movement disorders" => "/neurology/tms-for-movement-disorders",
+    "tms for neuropathic pain" => "/neurology/tms-for-neuropathic-pain",
+    "tms for parkinson's" => "/neurology/tms-for-parkinsons-symptoms",
+    "tms for stroke recovery" => "/neurology/tms-for-stroke-recovery",
+    "tms for migraine" => "/neurology/tms-for-migraine",
+    "tms for bipolar depression" => "/psychiatry/tms-for-bipolar-depression",
+    "tms for generalized anxiety" => "/psychiatry/tms-for-generalized-anxiety",
+    "tms for panic disorder" => "/psychiatry/tms-for-panic-disorder",
+    "tms for depression" => "/tms-for-depression",
+    "tms for adhd" => "/psychiatry/tms-for-adhd",
+    "tms for ptsd" => "/psychiatry/tms-for-ptsd",
+    "tms for ocd" => "/psychiatry/tms-for-ocd",
+    "ketamine therapy" => "/what-is-ketamine-therapy",
+    "spravato" => "/what-is-spravato",
+    "nad+" => "/nad-plus",
+    "medical management" => "/medical-management",
+    "dr. ritesh amin" => "/dr-ritesh-amin",
+    "dr. nalin ranasinghe" => "/dr-nalin-ranasinghe",
+    "tms therapy cost" => "/blog/how-much-does-tms-cost-with-insurance",
+    "tms cost" => "/blog/how-much-does-tms-cost-with-insurance",
+    "tms therapy candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy",
+    "tms candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy",
+    "tms legitimate" => "/blog/is-tms-legitimate",
+    "tms anxiety" => "/blog/does-tms-help-with-anxiety",
+    "ocd age" => "/blog/can-ocd-get-worse-with-age"
 ];
 
 $MAX_LINKS_PER_KEYWORD = 50;
@@ -125,7 +125,7 @@ function main() {
         
         $rel_path = str_replace("\\", "/", str_replace($ROOT_DIR . "\\", "", $file_path));
         $current_url = "/" . $rel_path;
-        if ($current_url == "/index.php") {
+        if ($current_url == "/") {
             $current_url = "/";
         }
         

@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Board-Certified Psychiatrist in Edison, NJ';
-$ai_summary_answer = '<strong>Board-Certified Psychiatrist in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Looking for the best psychiatrist in Edison, NJ? Dr. Ritesh Amin, MD offers expert psychiatric evaluations, medication management & TMS in Edison. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>Board-Certified Psychiatrist in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Looking for the best psychiatrist in Edison, NJ? Dr. Ritesh Amin, MD offers expert psychiatric evaluations, medication management & TMS in Edison. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Board-Certified Psychiatrist in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

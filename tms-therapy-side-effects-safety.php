@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy Side Effects, Safety & Tolerability';
-$ai_summary_answer = '<strong>TMS Therapy Side Effects, Safety & Tolerability</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Learn about TMS therapy side effects and safety. Non-systemic, non-invasive treatment with zero memory loss or weight gain. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy Side Effects, Safety & Tolerability</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Learn about TMS therapy side effects and safety. Non-systemic, non-invasive treatment with zero memory loss or weight gain. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy Side Effects, Safety & Tolerability',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
@@ -242,7 +242,7 @@ include __DIR__ . '/_consultation-form-partial.php';
                 <a href="#consultation-form" class="btn btn-primary py-4 px-10 text-base shadow-lg shadow-gold/20">Book TMS Consultation &amp; Verify Insurance</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also explore our guide on <a href="/blog/does-tms-cause-memory-loss.php" class="underline hover:text-white">Does TMS Cause Memory Loss?</a> or <a href="/tms-therapy-vs-ect.php" class="underline hover:text-white">TMS vs. ECT</a>.</p>
+            <p class="text-sm text-white/50 mt-6">Also explore our guide on <a href="/blog/does-tms-cause-memory-loss" class="underline hover:text-white">Does TMS Cause Memory Loss?</a> or <a href="/tms-therapy-vs-ect" class="underline hover:text-white">TMS vs. ECT</a>.</p>
         </div>
     </section>
 

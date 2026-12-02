@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Yes, a full recovery from a stroke is possible</strong>, particularly for patients who receive rapid emergency medical treatment, begin intensive neurorehabilitation early, and leverage advanced brain stimulation techniques. Approximately 10% to 15% of stroke survivors achieve complete functional recovery with no lingering impairments, while another 25% to 30% recover with only minor long-term deficits.
 </p>
 <p>
-    The key to full recovery lies in <strong>neuroplasticity</strong>—the central nervous system's remarkable ability to repair damaged neural pathways and reroute brain signals around injured tissue. For stroke survivors facing persistent motor weakness, speech difficulties (aphasia), post-stroke depression, or cognitive brain fog, non-invasive neuromodulation like <a href="/neurology-tms-therapy.php">Transcranial Magnetic Stimulation (TMS) therapy</a> offers a powerful tool to reactivate dormant brain circuits and break through recovery plateaus under the guidance of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ.
+    The key to full recovery lies in <strong>neuroplasticity</strong>—the central nervous system's remarkable ability to repair damaged neural pathways and reroute brain signals around injured tissue. For stroke survivors facing persistent motor weakness, speech difficulties (aphasia), post-stroke depression, or cognitive brain fog, non-invasive neuromodulation like <a href="/neurology-tms-therapy">Transcranial Magnetic Stimulation (TMS) therapy</a> offers a powerful tool to reactivate dormant brain circuits and break through recovery plateaus under the guidance of <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ.
 </p>
 
 <h2 id="understanding-stroke">Understanding Stroke: What Happens in the Brain During an Ischemic vs. Hemorrhagic Event?</h2>
@@ -84,7 +84,7 @@ $content = <<<'HTML'
     
     <!-- Centered White Pill Button -->
     <div class="mb-6 flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0d2847; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
             SCHEDULE NEUROLOGICAL EVALUATION
         </a>
@@ -173,12 +173,12 @@ $content = <<<'HTML'
     </li>
 </ul>
 <p>
-    To learn more about how brain circuits adapt to neurological conditions, read our guide on <a href="/blog/what-causes-involuntary-movements.php">what causes involuntary movements and motor control disruptions</a>.
+    To learn more about how brain circuits adapt to neurological conditions, read our guide on <a href="/blog/what-causes-involuntary-movements">what causes involuntary movements and motor control disruptions</a>.
 </p>
 
 <h2 id="tms-therapy-stroke-recovery">Accelerating Stroke Recovery with TMS Therapy (Transcranial Magnetic Stimulation)</h2>
 <p>
-    While traditional physical and speech therapy provide the foundation for stroke rehabilitation, many stroke survivors reach a frustrating recovery plateau after 6 to 12 months. This is where <a href="/neurology-tms-therapy.php">neurological TMS therapy</a> plays a transformative role.
+    While traditional physical and speech therapy provide the foundation for stroke rehabilitation, many stroke survivors reach a frustrating recovery plateau after 6 to 12 months. This is where <a href="/neurology-tms-therapy">neurological TMS therapy</a> plays a transformative role.
 </p>
 <p>
     <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive neuromodulation technique that utilizes highly focused magnetic pulses to stimulate specific cortical regions of the brain. TMS requires no surgery, no sedation, and carries no systemic medication side effects.
@@ -203,7 +203,7 @@ $content = <<<'HTML'
 </p>
 <ul>
     <li>
-        <strong>Post-Stroke Motor Recovery:</strong> TMS enhances hand dexterity, arm strength, leg movement, and gait stability for patients experiencing <a href="/tms-therapy-for-brain-fog.php">post-stroke paralysis or motor weakness</a>.
+        <strong>Post-Stroke Motor Recovery:</strong> TMS enhances hand dexterity, arm strength, leg movement, and gait stability for patients experiencing <a href="/tms-therapy-for-brain-fog">post-stroke paralysis or motor weakness</a>.
     </li>
     <li>
         <strong>Aphasia &amp; Speech Rehabilitation:</strong> When applied over Broca’s or Wernicke’s language areas (or non-dominant hemisphere homologues), TMS helps stroke survivors recover word-finding abilities, expressive speech, and language comprehension.
@@ -212,7 +212,7 @@ $content = <<<'HTML'
         <strong>Spasticity &amp; Muscle Rigidity Relief:</strong> Inhibitory TMS protocols ease painful muscle tightness and involuntary spasms in hemiparetic limbs.
     </li>
     <li>
-        <strong>Post-Stroke Depression &amp; Cognitive Fog:</strong> Stroke survivors frequently struggle with emotional changes and cognitive slowing. TMS is FDA-cleared for treatment-resistant depression, restoring mood and mental clarity alongside physical gains. Explore more in our article <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe and effective</a>.
+        <strong>Post-Stroke Depression &amp; Cognitive Fog:</strong> Stroke survivors frequently struggle with emotional changes and cognitive slowing. TMS is FDA-cleared for treatment-resistant depression, restoring mood and mental clarity alongside physical gains. Explore more in our article <a href="/blog/is-tms-therapy-safe">is TMS therapy safe and effective</a>.
     </li>
 </ul>
 
@@ -226,7 +226,7 @@ $content = <<<'HTML'
     Many stroke survivors are told by healthcare providers that functional recovery stops after the first year. Modern neuroscience proves this assumption wrong. The human brain retains its neuroplastic potential throughout life.
 </p>
 <p>
-    If you or a loved one have hit a wall in stroke rehab, integrating advanced modalities like non-invasive TMS therapy can re-ignite neural signaling and unlock further functional improvements—even years after the initial stroke event. Learn if you qualify by reviewing <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.
+    If you or a loved one have hit a wall in stroke rehab, integrating advanced modalities like non-invasive TMS therapy can re-ignite neural signaling and unlock further functional improvements—even years after the initial stroke event. Learn if you qualify by reviewing <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.
 </p>
 
 <h2 id="when-to-see-neurologist">When to Consult a Neurologist &amp; TMS Specialist</h2>
@@ -234,10 +234,10 @@ $content = <<<'HTML'
     Every stroke survivor deserves a personalized, cutting-edge recovery strategy tailored to their unique neurological profile. If you reside in Edison, NJ, or surrounding Central Jersey areas, consultation with an experienced neuropsychiatrist can help determine the ideal combination of therapies for your care plan.
 </p>
 <p>
-    At our practice in Edison, NJ, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> provides comprehensive evaluations for patients seeking advanced <a href="/tms-therapy-near-me.php">TMS therapy near me</a> and specialized neurological care. Whether you are recovering from an acute stroke or seeking to regain lost mobility years later, our clinical team is dedicated to guiding your journey back to independence. Conveniently serving patients across Central Jersey including <a href="/neurologist-kendall-park-nj/">Kendall Park</a>, Edison, Woodbridge, Metuchen, and beyond.
+    At our practice in Edison, NJ, <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> provides comprehensive evaluations for patients seeking advanced <a href="/tms-therapy-near-me">TMS therapy near me</a> and specialized neurological care. Whether you are recovering from an acute stroke or seeking to regain lost mobility years later, our clinical team is dedicated to guiding your journey back to independence. Conveniently serving patients across Central Jersey including <a href="/neurologist-kendall-park-nj/">Kendall Park</a>, Edison, Woodbridge, Metuchen, and beyond.
 </p>
 <p>
-    <a href="/contact.php">Schedule your consultation today</a> to learn how non-invasive TMS therapy can help you achieve maximum stroke recovery.
+    <a href="/contact">Schedule your consultation today</a> to learn how non-invasive TMS therapy can help you achieve maximum stroke recovery.
 </p>
 HTML;
 
@@ -521,7 +521,7 @@ $article_schema = [
     "@type" => ["Article", "BlogPosting", "MedicalWebPage"],
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/can-you-make-a-full-recovery-from-a-stroke.php"
+        "@id" => "https://drriteshamin.com/blog/can-you-make-a-full-recovery-from-a-stroke"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -530,7 +530,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist & TMS Specialist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "MedicalOrganization",
@@ -814,7 +814,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
                         Have questions about stroke rehabilitation or TMS therapy in Edison, NJ?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
                     </p>
                 </div>
             </div>
@@ -841,11 +841,11 @@ include dirname(__DIR__) . '/header.php';
                     <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                 </div>
                 <div>
-                    <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                    <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                     <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                        <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/neurology-tms-therapy.php">neurological disorders</a>, stroke recovery neuromodulation, and clinical brain stimulation in Edison, NJ.
+                        <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/neurology-tms-therapy">neurological disorders</a>, stroke recovery neuromodulation, and clinical brain stimulation in Edison, NJ.
                     </p>
-                    <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                    <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                 </div>
             </div>
         </div>
@@ -858,7 +858,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Schedule Your Neurological TMS Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak with Dr. Ritesh Amin in Edison, NJ to discover how precision TMS therapy can help accelerate stroke recovery, rebuild neural pathways, and restore quality of life.</p>
-        <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+        <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
             Book Your Consultation
         </a>
     </div>

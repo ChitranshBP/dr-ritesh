@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Severe Anxiety & Panic Disorder in NJ';
-$ai_summary_answer = '<strong>TMS Therapy for Severe Anxiety & Panic Disorder in NJ</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Struggling with debilitating anxiety? Discover FDA-cleared TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy for Severe Anxiety & Panic Disorder in NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Struggling with debilitating anxiety? Discover FDA-cleared TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy for Severe Anxiety & Panic Disorder in NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
@@ -207,7 +207,7 @@ include __DIR__ . '/_consultation-form-partial.php';
                         <svg class="w-5 h-5 text-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                     </button>
                     <div class="hidden px-5 pb-5 text-slate-600 text-sm md:text-base leading-relaxed border-t border-slate-100 pt-3">
-                        Yes. Low-frequency TMS targeting the right prefrontal cortex has demonstrated remarkable clinical efficacy for treatment-resistant GAD. Read our in-depth clinical guide on <a href="/blog/does-tms-therapy-work-for-anxiety.php" class="text-gold font-semibold hover:underline">does TMS therapy work for anxiety</a> to explore research, success rates, and protocols.
+                        Yes. Low-frequency TMS targeting the right prefrontal cortex has demonstrated remarkable clinical efficacy for treatment-resistant GAD. Read our in-depth clinical guide on <a href="/blog/does-tms-therapy-work-for-anxiety" class="text-gold font-semibold hover:underline">does TMS therapy work for anxiety</a> to explore research, success rates, and protocols.
                     </div>
                 </div>
                 <div class="border border-slate-200 rounded-xl overflow-hidden mb-4 bg-white shadow-sm">

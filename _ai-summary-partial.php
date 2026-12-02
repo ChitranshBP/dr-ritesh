@@ -50,7 +50,7 @@ $ai_summary_cta_text = $ai_summary_cta_text ?? 'Verify Insurance &amp; Book Cons
             <?php endif; ?>
 
             <div class="mt-6 pt-4 border-t border-gold/15 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-600">
-                <span><strong>Medically Reviewed By:</strong> <a href="/dr-ritesh-amin.php" class="text-gold font-semibold hover:underline">Dr. Ritesh Amin, MD</a> — ABPN Board-Certified Psychiatrist &amp; Neuromodulation Specialist</span>
+                <span><strong>Medically Reviewed By:</strong> <a href="/dr-ritesh-amin" class="text-gold font-semibold hover:underline">Dr. Ritesh Amin, MD</a> — ABPN Board-Certified Psychiatrist &amp; Neuromodulation Specialist</span>
                 <span><strong>Clinics:</strong> Edison, NJ (08820) &amp; Kendall Park, NJ (08824)</span>
             </div>
         </div>

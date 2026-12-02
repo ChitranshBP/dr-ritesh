@@ -123,7 +123,7 @@ include 'header.php';
 
                 <div class="flex flex-wrap gap-4 mb-10">
                     <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm text-white">TMS Therapy</span>
-                    <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm text-white"><a href="/what-is-spravato.php" class="text-white underline hover:text-gold-light">Spravato</a></span>
+                    <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm text-white"><a href="/what-is-spravato" class="text-white underline hover:text-gold-light">Spravato</a></span>
                     <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm text-white">Ketamine Infusions</span>
                     <span class="bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm text-white">Complex Diagnostics</span>
                 </div>
@@ -154,7 +154,7 @@ include 'header.php';
                         Widely regarded as the best psychiatrist in Edison, NJ, Dr. Amin has dedicated his career to resolving cases that standard medical approaches have failed to improve. Recognizing early on that traditional oral antidepressants have limitations and often unbearable side effects, he pivoted his practice to the forefront of psychiatric innovation: Neuromodulation and interventional therapies.
                     </p>
                     <p class="mb-6">
-                        Today, his clinic stands as a premier center for FDA-approved Transcranial Magnetic Stimulation (TMS), <a href="/what-is-spravato.php">Spravato</a> (Esketamine), and Ketamine Infusion therapies. By mapping treatment protocols specifically to an individual's brain topology and personal history, Dr. Amin dramatically increases the probability of remission for Treatment-Resistant Depression (TRD), severe Anxiety, PTSD, OCD, and a spectrum of neurological conditions.
+                        Today, his clinic stands as a premier center for FDA-approved Transcranial Magnetic Stimulation (TMS), <a href="/what-is-spravato">Spravato</a> (Esketamine), and Ketamine Infusion therapies. By mapping treatment protocols specifically to an individual's brain topology and personal history, Dr. Amin dramatically increases the probability of remission for Treatment-Resistant Depression (TRD), severe Anxiety, PTSD, OCD, and a spectrum of neurological conditions.
                     </p>
                     <p>
                         Beyond his technical expertise, patients recognize Dr. Amin for his deeply empathetic, unhurried approach. He views his relationship with patients as a true partnership—taking the time to understand their life circumstances, explaining complex medical concepts clearly, and fostering a safe, luxurious environment conducive to healing. 
@@ -247,7 +247,7 @@ include 'header.php';
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="text-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>
-                                <span class="font-medium text-gray-700"><a href="/what-is-spravato.php">Spravato</a> (Esketamine) Therapy</span>
+                                <span class="font-medium text-gray-700"><a href="/what-is-spravato">Spravato</a> (Esketamine) Therapy</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="text-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>

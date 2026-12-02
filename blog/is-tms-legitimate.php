@@ -14,7 +14,7 @@ $read_time  = 8;
 $content = <<<'HTML'
 <h2 id="introduction">Is TMS Therapy Legitimate? Understanding the Question</h2>
 <p>
-    In the search for effective mental health treatments, it is natural to ask: <strong>is TMS therapy legitimate?</strong> With a growing number of wellness trends and off-label therapies marketed online, skepticism is healthy. Patients struggling with treatment-resistant depression, severe anxiety, or other mental health conditions deserve to know if <a href="/psychiatry/tms-for-treatment-resistant-depression.php">Transcranial Magnetic Stimulation (TMS)</a> is a scientifically backed medical procedure or merely an overhyped technology.
+    In the search for effective mental health treatments, it is natural to ask: <strong>is TMS therapy legitimate?</strong> With a growing number of wellness trends and off-label therapies marketed online, skepticism is healthy. Patients struggling with treatment-resistant depression, severe anxiety, or other mental health conditions deserve to know if <a href="/psychiatry/tms-for-treatment-resistant-depression">Transcranial Magnetic Stimulation (TMS)</a> is a scientifically backed medical procedure or merely an overhyped technology.
 </p>
 <p>
     The short answer is yes. TMS is a highly legitimate, FDA-cleared, and scientifically validated medical treatment. It is recommended by the American Psychiatric Association (APA) and is widely covered by major health insurance companies because of its proven clinical efficacy. In this detailed guide, we will examine the neurobiology, clinical trial statistics, FDA history, and safety data that substantiate TMS therapy.
@@ -105,13 +105,13 @@ $content = <<<'HTML'
 
 <h2 id="insurance-coverage">Insurance Coverage as a Marker of Medical Legitimacy</h2>
 <p>
-    In the United States, health insurance companies generally do not cover experimental or unproven therapies. The fact that almost all major commercial plans, including Aetna, Cigna, Blue Cross Blue Shield, UnitedHealthcare, Medicare, and Medicaid, cover <a href="/tms-for-depression.php">TMS for depression</a> is one of the strongest proofs of its legitimacy.
+    In the United States, health insurance companies generally do not cover experimental or unproven therapies. The fact that almost all major commercial plans, including Aetna, Cigna, Blue Cross Blue Shield, UnitedHealthcare, Medicare, and Medicaid, cover <a href="/tms-for-depression">TMS for depression</a> is one of the strongest proofs of its legitimacy.
 </p>
 <p>
-    Coverage requires documenting medical necessity, which typically means showing that standard medications and psychotherapy have failed to provide relief. If you are wondering about the authorization process, you can read our complete guide on <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much does TMS cost with insurance</a> to understand criteria and coverage.
+    Coverage requires documenting medical necessity, which typically means showing that standard medications and psychotherapy have failed to provide relief. If you are wondering about the authorization process, you can read our complete guide on <a href="/blog/how-much-does-tms-cost-with-insurance">how much does TMS cost with insurance</a> to understand criteria and coverage.
 </p>
 <p>
-    Furthermore, many clinics explore its secondary benefits for co-occurring symptoms, such as <a href="/blog/does-tms-help-with-anxiety.php">whether TMS helps with anxiety disorders</a> or PTSD.
+    Furthermore, many clinics explore its secondary benefits for co-occurring symptoms, such as <a href="/blog/does-tms-help-with-anxiety">whether TMS helps with anxiety disorders</a> or PTSD.
 </p>
 
 <h2 id="why-choose-dr-amin">Choosing a Board-Certified Specialist for TMS in Edison, NJ</h2>
@@ -119,7 +119,7 @@ $content = <<<'HTML'
     While TMS is a legitimate and safe medical tool, its success depends heavily on the expertise of the clinic administering it. A high-quality treatment plan requires precise brain mapping, individualized dosing calibration, and psychiatric oversight.
 </p>
 <p>
-    At the practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ, we combine clinical expertise with state-of-the-art technology to offer:
+    At the practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, we combine clinical expertise with state-of-the-art technology to offer:
 </p>
 <ul>
     <li>A detailed diagnostic review to ensure you are a safe candidate.</li>
@@ -133,7 +133,7 @@ $content = <<<'HTML'
     If you are feeling stuck in your mental health journey, traditional treatments have let you down, or medication side effects are too severe to tolerate, TMS therapy is a highly legitimate option to explore. Supported by decades of clinical science, regulatory clearances, and medical consensus, it offers a safe path toward long-term remission.
 </p>
 <p>
-    Ready to learn more? <a href="/contact.php">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ</a> today to discuss your symptoms and determine if TMS is the right step for your recovery.
+    Ready to learn more? <a href="/contact">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ</a> today to discuss your symptoms and determine if TMS is the right step for your recovery.
 </p>
 HTML;
 
@@ -467,11 +467,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -551,7 +551,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -566,7 +566,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -666,7 +666,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

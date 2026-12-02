@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Non-Invasive Chronic Migraines Treatment in Edison, NJ';
-$ai_summary_answer = '<strong>Non-Invasive Chronic Migraines Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break free from debilitating headache days with chronic migraines treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared neuromodulation to stop cortical depression.';
+$ai_summary_answer = '<strong>Non-Invasive Chronic Migraines Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break free from debilitating headache days with chronic migraines treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared neuromodulation to stop cortical depression.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Non-Invasive Chronic Migraines Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

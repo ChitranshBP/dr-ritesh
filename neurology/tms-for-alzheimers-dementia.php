@@ -168,7 +168,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Alzheimer\'s & Memory Loss in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\';
+$ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Alzheimer\'s & Memory Loss in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
@@ -373,7 +373,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <p class="text-lg text-white/80 leading-relaxed mb-6">
                         Navigating cognitive decline is vastly challenging for both the patient and their family. Dr. Amin approaches Alzheimer's and MCI with a compassionate, realistic, and science-driven mindset. He utilizes TMS not as a cure, but as a stabilizing tool to enhance the brain's remaining reserves and improve daily mood and function.
                     </p>
-                    <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
+                    <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
                         Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
                 </div>
@@ -498,7 +498,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a> and <a href="/neurology/tms-for-fibromyalgia.php" class="underline hover:text-white">TMS for Fibromyalgia</a>.
+            <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-stroke-recovery" class="underline hover:text-white">TMS for Stroke Recovery</a> and <a href="/neurology/tms-for-fibromyalgia" class="underline hover:text-white">TMS for Fibromyalgia</a>.
         </div>
     </section>
 

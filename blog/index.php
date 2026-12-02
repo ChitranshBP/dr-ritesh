@@ -418,7 +418,7 @@ include dirname(__DIR__) . '/header.php';
         <!-- Subtitle -->
         <p class="text-lg md:text-xl max-w-2xl mx-auto leading-relaxed" style="color:rgba(255,255,255,0.85);">
             Evidence-based articles on brain stimulation therapy, psychiatric care, and mental wellness — written by <a
-                href="/dr-ritesh-amin.php" style="color:var(--color-gold-light);text-decoration:underline;text-underline-offset:3px;font-weight:600;" class="hover:text-white transition-colors">Dr. Ritesh Amin</a> and his clinical team.
+                href="/dr-ritesh-amin" style="color:var(--color-gold-light);text-decoration:underline;text-underline-offset:3px;font-weight:600;" class="hover:text-white transition-colors">Dr. Ritesh Amin</a> and his clinical team.
         </p>
     </div>
 </section>
@@ -505,7 +505,7 @@ include dirname(__DIR__) . '/header.php';
                     <button onclick="goToPage(1)" class="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-white transition-all hover:shadow-md cursor-pointer" style="background:var(--color-gold);">
                         ← Return to Page 1
                     </button>
-                    <a href="/faq.php" class="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all border hover:border-gold" style="color:var(--color-midnight);border-color:rgba(37,111,168,0.3);">
+                    <a href="/faq" class="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all border hover:border-gold" style="color:var(--color-midnight);border-color:rgba(37,111,168,0.3);">
                         View Common FAQs
                     </a>
                 </div>

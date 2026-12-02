@@ -111,22 +111,22 @@ include 'header.php';
                 <h1 class="hero-title">
                     Dr. Ritesh Amin: <br>Advanced TMS
                     Therapy in Edison, NJ for
-                    <a href="/psychiatry/tms-for-major-depression.php" id="hero-condition"
+                    <a href="/psychiatry/tms-for-major-depression" id="hero-condition"
                         class="text-[#5dadee] not-italic hero-condition-link">Depression</a>
                 </h1>
                 <script>
                     (function () {
                         var conditions = [
-                            { label: 'Depression.', url: '/psychiatry/tms-for-major-depression.php' },
-                            { label: 'Anxiety.', url: '/psychiatry/tms-for-generalized-anxiety.php' },
-                            { label: 'OCD.', url: '/psychiatry/tms-for-ocd.php' },
-                            { label: 'PTSD.', url: '/psychiatry/tms-for-ptsd.php' },
-                            { label: 'Bipolar Depression.', url: '/psychiatry/tms-for-bipolar-depression.php' },
-                            { label: 'ADHD.', url: '/psychiatry/tms-for-adhd.php' },
-                            { label: 'Panic Disorder.', url: '/psychiatry/tms-for-panic-disorder.php' },
-                                                        { label: 'Chronic Migraine.', url: '/neurology/tms-for-migraine.php' },
-                            { label: 'Neuropathic Pain.', url: '/neurology/tms-for-neuropathic-pain.php' },
-                            { label: 'Stroke Recovery.', url: '/neurology/tms-for-stroke-recovery.php' },
+                            { label: 'Depression.', url: '/psychiatry/tms-for-major-depression' },
+                            { label: 'Anxiety.', url: '/psychiatry/tms-for-generalized-anxiety' },
+                            { label: 'OCD.', url: '/psychiatry/tms-for-ocd' },
+                            { label: 'PTSD.', url: '/psychiatry/tms-for-ptsd' },
+                            { label: 'Bipolar Depression.', url: '/psychiatry/tms-for-bipolar-depression' },
+                            { label: 'ADHD.', url: '/psychiatry/tms-for-adhd' },
+                            { label: 'Panic Disorder.', url: '/psychiatry/tms-for-panic-disorder' },
+                                                        { label: 'Chronic Migraine.', url: '/neurology/tms-for-migraine' },
+                            { label: 'Neuropathic Pain.', url: '/neurology/tms-for-neuropathic-pain' },
+                            { label: 'Stroke Recovery.', url: '/neurology/tms-for-stroke-recovery' },
                         ];
                         var el = document.getElementById('hero-condition');
                         var idx = 0;
@@ -197,7 +197,7 @@ include 'header.php';
         <div class="hero-right reveal delay-1">
 
             <!-- Vertical name — editorial detail -->
-            <p class="hero-name-vert"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> &middot; MD &middot; Psychiatrist</p>
+            <p class="hero-name-vert"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> &middot; MD &middot; Psychiatrist</p>
         </div>
 
     </div>
@@ -256,7 +256,7 @@ include 'header.php';
                             <h3>Psychiatry TMS</h3>
                             <p class="service-desc">FDA-approved for depression, OCD & anxiety</p>
                         </div>
-                        <a href="/psychiatry-tms-therapy.php" class="service-link-btn" aria-label="Learn more"><svg
+                        <a href="/psychiatry-tms-therapy" class="service-link-btn" aria-label="Learn more"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <path d="M5 12h14M12 5l7 7-7 7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -275,7 +275,7 @@ include 'header.php';
                             <h3>Neurology TMS</h3>
                             <p class="service-desc">Brain stimulation for neurological recovery</p>
                         </div>
-                        <a href="/neurology-tms-therapy.php" class="service-link-btn" aria-label="Learn more"><svg
+                        <a href="/neurology-tms-therapy" class="service-link-btn" aria-label="Learn more"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <path d="M5 12h14M12 5l7 7-7 7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -294,7 +294,7 @@ include 'header.php';
                             <h3>Spravato</h3>
                             <p class="service-desc">Fast-acting esketamine nasal spray treatment</p>
                         </div>
-                        <a href="/what-is-spravato.php" class="service-link-btn" aria-label="Learn more"><svg
+                        <a href="/what-is-spravato" class="service-link-btn" aria-label="Learn more"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <path d="M5 12h14M12 5l7 7-7 7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -313,7 +313,7 @@ include 'header.php';
                             <h3>Ketamine Therapy</h3>
                             <p class="service-desc">Rapid relief for treatment-resistant depression</p>
                         </div>
-                        <a href="/what-is-ketamine-therapy.php" class="service-link-btn" aria-label="Learn more"><svg
+                        <a href="/what-is-ketamine-therapy" class="service-link-btn" aria-label="Learn more"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <path d="M5 12h14M12 5l7 7-7 7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -353,7 +353,7 @@ include 'header.php';
                 </div>
                 <div class="silo-chips">
                     <!-- Rain cloud — represents persistent low mood / emotional heaviness -->
-                    <a href="/psychiatry/tms-for-major-depression.php" class="condition-chip"><span
+                    <a href="/psychiatry/tms-for-major-depression" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 15.25" />
@@ -369,7 +369,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Shield — represents resisting standard treatments, protection via TMS -->
-                    <a href="/psychiatry/tms-for-treatment-resistant-depression.php" class="condition-chip"><span
+                    <a href="/psychiatry/tms-for-treatment-resistant-depression" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -379,7 +379,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Wind — represents uncontrollable, swirling anxious thoughts -->
-                    <a href="/psychiatry/tms-for-generalized-anxiety.php" class="condition-chip"><span
+                    <a href="/psychiatry/tms-for-generalized-anxiety" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path
@@ -390,7 +390,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Alert triangle — represents hypervigilance & trauma response -->
-                    <a href="/psychiatry/tms-for-ptsd.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/psychiatry/tms-for-ptsd" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <path
@@ -404,7 +404,7 @@ include 'header.php';
                         </svg></a>
                     <div class="basis-full h-0"></div>
                     <!-- Repeat loop arrows — represents compulsive, repetitive cycles -->
-                    <a href="/psychiatry/tms-for-ocd.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/psychiatry/tms-for-ocd" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="17 1 21 5 17 9" />
@@ -417,7 +417,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Heart — represents overwhelming fear & racing heart during attacks -->
-                    <a href="/psychiatry/tms-for-panic-disorder.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/psychiatry/tms-for-panic-disorder" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <path
@@ -428,7 +428,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Target / crosshair — represents attention focus deficit -->
-                    <a href="/psychiatry/tms-for-adhd.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/psychiatry/tms-for-adhd" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <circle cx="12" cy="12" r="10" />
@@ -440,7 +440,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Moon — represents mood cycling between highs and lows -->
-                    <a href="/psychiatry/tms-for-bipolar-depression.php" class="condition-chip"><span
+                    <a href="/psychiatry/tms-for-bipolar-depression" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
@@ -469,7 +469,7 @@ include 'header.php';
                 </div>
                 <div class="silo-chips">
                     <!-- Brain wave / ECG — represents neural activity disruption from TBI -->
-                    <a href="/neurology/tms-for-brain-injury-trauma.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-brain-injury-trauma" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
@@ -479,7 +479,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- 4-way move arrows — represents motor/movement dysfunction -->
-                    <a href="/neurology/tms-for-movement-disorders.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-movement-disorders" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="5 9 2 12 5 15" />
@@ -494,7 +494,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Refresh / recovery arrows — represents rehabilitation & regaining function -->
-                    <a href="/neurology/tms-for-stroke-recovery.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/neurology/tms-for-stroke-recovery" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="23 4 23 10 17 10" />
@@ -506,7 +506,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Open hand — represents tremor & motor control loss -->
-                    <a href="/neurology/tms-for-parkinsons-symptoms.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-parkinsons-symptoms" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
@@ -519,7 +519,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- CPU chip — represents cognitive/memory processing decline -->
-                    <a href="/neurology/tms-for-alzheimers-dementia.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-alzheimers-dementia" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="9" y="9" width="6" height="6" />
@@ -539,7 +539,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Lightning bolt — represents sudden, intense head pain -->
-                    <a href="/neurology/tms-for-migraine.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/neurology/tms-for-migraine" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
@@ -549,7 +549,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Signal/wifi arcs — represents nerve signal disruption -->
-                    <a href="/neurology/tms-for-neuropathic-pain.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-neuropathic-pain" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M5 12.55a11 11 0 0 1 14.08 0" />
@@ -562,7 +562,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Fibromyalgia — represents widespread pain amplification -->
-                    <a href="/neurology/tms-for-fibromyalgia.php" class="condition-chip"><span class="chip-icon"><svg
+                    <a href="/neurology/tms-for-fibromyalgia" class="condition-chip"><span class="chip-icon"><svg
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
@@ -572,7 +572,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- DNA helix — represents genetic/hereditary neurodegenerative condition -->
-                    <a href="/neurology/tms-for-huntingtons-disease.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-huntingtons-disease" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M2 15c6.667-6 13.333 0 20-6" />
@@ -588,7 +588,7 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Heart pulse — represents vascular/arterial condition -->
-                    <a href="/neurology/tms-for-fibromuscular-dysplasia.php" class="condition-chip"><span
+                    <a href="/neurology/tms-for-fibromuscular-dysplasia" class="condition-chip"><span
                             class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path
@@ -704,7 +704,7 @@ include 'header.php';
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                         </svg> Specialized expertise in Neuromodulation</li>
                 </ul>
-                <a href="contact.php" class="btn btn-primary mt-6">Book a Consultation</a>
+                <a href="/contact" class="btn btn-primary mt-6">Book a Consultation</a>
             </div>
         </div>
     </div>
@@ -783,7 +783,7 @@ include 'header.php';
                     </div>
                 </div>
 
-                <a href="contact.php" class="btn btn-primary mt-12">Book Your Consultation</a>
+                <a href="/contact" class="btn btn-primary mt-12">Book Your Consultation</a>
             </div>
 
             <!-- Right: Large Clean Image -->

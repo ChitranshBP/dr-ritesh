@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Monmouth Junction, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Parkinson\'s Symptoms near Monmouth Junction, NJ';
-$ai_summary_answer = 'Patients in <strong>Monmouth Junction, NJ</strong> can receive <strong>TMS for Parkinson\'s Symptoms near Monmouth Junction, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Parkinson\\';
+$ai_summary_answer = 'Patients in <strong>Monmouth Junction, NJ</strong> can receive <strong>TMS for Parkinson\'s Symptoms near Monmouth Junction, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Parkinson\\';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Parkinson\'s Symptoms near Monmouth Junction, NJ',
     'Service Area' => 'Monmouth Junction, New Jersey',

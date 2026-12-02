@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Yes, TMS therapy works effectively for bipolar disorder</strong>, specifically for relieving the debilitating depressive phase (bipolar depression). Peer-reviewed clinical trials and international registries confirm that between <strong>50% and 60% of patients with bipolar depression</strong> achieve clinically meaningful symptom reduction with Transcranial Magnetic Stimulation, and approximately <strong>30% to 45% achieve full clinical remission</strong>.
 </p>
 <p>
-    Unlike oral antidepressants (SSRIs/SNRIs) that circulate throughout the body and carry an elevated risk of triggering manic or hypomanic switching, TMS is a targeted, non-pharmacological neuromodulation therapy. When delivered alongside ongoing mood stabilizers under the direction of an experienced physician like <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Central New Jersey, the rate of treatment-emergent manic switching is remarkably low (less than 1.5%), making TMS one of the safest and most effective alternatives for treatment-resistant bipolar depression.
+    Unlike oral antidepressants (SSRIs/SNRIs) that circulate throughout the body and carry an elevated risk of triggering manic or hypomanic switching, TMS is a targeted, non-pharmacological neuromodulation therapy. When delivered alongside ongoing mood stabilizers under the direction of an experienced physician like <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Central New Jersey, the rate of treatment-emergent manic switching is remarkably low (less than 1.5%), making TMS one of the safest and most effective alternatives for treatment-resistant bipolar depression.
 </p>
 
 <h2 id="understanding-bipolar-depression">The Unique Clinical Challenge of Bipolar Depression</h2>
@@ -35,7 +35,7 @@ $content = <<<'HTML'
     <li><strong>Intolerable Atypical Antipsychotic Side Effects:</strong> While drugs like quetiapine or lurasidone are approved for bipolar depression, they frequently cause sedation, metabolic syndrome, and significant weight gain that limit patient tolerance.</li>
 </ul>
 <p>
-    Because of these pharmacological trade-offs, targeted non-drug neuromodulation like <a href="/psychiatry/tms-for-bipolar-depression.php">TMS for bipolar depression</a> offers a safer path to recovery.
+    Because of these pharmacological trade-offs, targeted non-drug neuromodulation like <a href="/psychiatry/tms-for-bipolar-depression">TMS for bipolar depression</a> offers a safer path to recovery.
 </p>
 
 <h2 id="how-tms-works-bipolar">How TMS Therapy Works in the Bipolar Brain</h2>
@@ -49,7 +49,7 @@ $content = <<<'HTML'
     <li><strong>Prefrontal Re-Activation:</strong> Applying high-frequency (10 Hz) or intermittent theta-burst stimulation (iTBS) to the left dlPFC stimulates dormant neurons, restoring balanced cortical firing.</li>
     <li><strong>Calming Limbic Hyperactivity:</strong> Strengthening prefrontal regulatory pathways dampens overactive emotional circuits in the amygdala, reducing persistent despair and guilt.</li>
     <li><strong>Promoting Neuroplasticity:</strong> Magnetic pulses trigger the sustained release of Brain-Derived Neurotrophic Factor (BDNF), repairing damaged synaptic connections without systemic medication toxicity.</li>
-    <li><strong>Addressing Comorbid Anxiety:</strong> When severe agitation or insomnia co-occurs, clinicians can deliver low-frequency (1 Hz) inhibitory pulses to the right dlPFC to quiet hyperarousal, as detailed in our guide on <a href="/blog/does-tms-therapy-work-for-anxiety.php">TMS therapy for anxiety</a>.</li>
+    <li><strong>Addressing Comorbid Anxiety:</strong> When severe agitation or insomnia co-occurs, clinicians can deliver low-frequency (1 Hz) inhibitory pulses to the right dlPFC to quiet hyperarousal, as detailed in our guide on <a href="/blog/does-tms-therapy-work-for-anxiety">TMS therapy for anxiety</a>.</li>
 </ul>
 
 <h2 id="clinical-evidence-efficacy">Clinical Evidence: What Studies Show About TMS Efficacy</h2>
@@ -63,7 +63,7 @@ $content = <<<'HTML'
     <li><strong>Durable Mood Recovery:</strong> Most responders maintain their improvements for 6 to 12 months post-treatment. Periodic maintenance booster sessions can quickly re-establish stability if life stressors emerge.</li>
 </ul>
 <p>
-    Review additional benchmarks in our guide on <a href="/blog/what-causes-treatment-resistant-depression.php">what causes treatment-resistant depression</a>.
+    Review additional benchmarks in our guide on <a href="/blog/what-causes-treatment-resistant-depression">what causes treatment-resistant depression</a>.
 </p>
 
 <h2 id="manic-switch-safety">Safety Profile: Can TMS Trigger Mania or Hypomania?</h2>
@@ -79,7 +79,7 @@ $content = <<<'HTML'
     <li><strong>Continuous Clinical Monitoring:</strong> At each visit, clinicians screen for early signs of hypomania (decreased sleep need, rapid speech, heightened agitation), allowing prompt protocol adjustments.</li>
 </ul>
 <p>
-    For safety data across psychiatric conditions, explore our guide on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for the brain</a>.
+    For safety data across psychiatric conditions, explore our guide on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for the brain</a>.
 </p>
 
 <h2 id="comparison-table">Comparing Bipolar Depression Treatments</h2>
@@ -184,7 +184,7 @@ $content = <<<'HTML'
     </div>
 </div>
 <p>
-    Learn more in our guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a> and explore <a href="/blog/who-is-a-good-candidate-for-ketamine-therapy.php">ketamine therapy for mood disorders</a>.
+    Learn more in our guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a> and explore <a href="/blog/who-is-a-good-candidate-for-ketamine-therapy">ketamine therapy for mood disorders</a>.
 </p>
 
 <h2 id="what-to-expect">What to Expect During a Bipolar TMS Treatment Course</h2>
@@ -207,7 +207,7 @@ $content = <<<'HTML'
     <li><strong>Insurance Authorizations:</strong> Commercial insurers, Medicare, and NJ Medicaid frequently approve coverage when bipolar patients demonstrate treatment-resistant depression that has failed multiple medication trials. Our clinic manages the complete prior authorization process.</li>
 </ul>
 <p>
-    Review our guide on <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much TMS costs with insurance</a> and check our <a href="/insurance.php">accepted insurance plans</a>.
+    Review our guide on <a href="/blog/how-much-does-tms-cost-with-insurance">how much TMS costs with insurance</a> and check our <a href="/insurance">accepted insurance plans</a>.
 </p>
 
 <h2 id="when-to-consult-specialist">When to Consult a Specialist for Bipolar Mood Support</h2>
@@ -222,7 +222,7 @@ $content = <<<'HTML'
     <li>You want a physician-directed treatment plan that treats root brain circuitry rather than masking symptoms with more daily pills.</li>
 </ul>
 <p>
-    Explore our dedicated clinical service page on <a href="/psychiatry/tms-for-bipolar-depression.php">TMS therapy for bipolar depression in Edison, NJ</a> and our statewide <a href="/tms-therapy-for-bipolar-disorder.php">New Jersey Bipolar TMS treatment center</a>.
+    Explore our dedicated clinical service page on <a href="/psychiatry/tms-for-bipolar-depression">TMS therapy for bipolar depression in Edison, NJ</a> and our statewide <a href="/tms-therapy-for-bipolar-disorder">New Jersey Bipolar TMS treatment center</a>.
 </p>
 
 <!-- ── In-Content Bipolar Consultation Callout Card ── -->
@@ -248,7 +248,7 @@ $content = <<<'HTML'
     </p>
     
     <div class="flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0b192c; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-break: break-word;">
             SCHEDULE YOUR BIPOLAR TMS EVALUATION
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;flex-shrink:0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -261,10 +261,10 @@ $content = <<<'HTML'
     Living with bipolar depression often feels like being caught in an unyielding battle between crushing lows and the constant anxiety that treatment might trigger a manic high. When oral medications prove ineffective or produce debilitating physical side effects, you do not have to accept persistent depression as your unavoidable reality.
 </p>
 <p>
-    <a href="/psychiatry/tms-for-bipolar-depression.php">Transcranial Magnetic Stimulation (TMS)</a> represents a scientifically substantiated breakthrough that safely targets underactive emotional circuits without circulating chemicals through your bloodstream. With clinical response rates between 50% and 60% and a switch risk under 1.5% when maintained alongside mood stabilizers, TMS offers a transformative option for long-term affective recovery.
+    <a href="/psychiatry/tms-for-bipolar-depression">Transcranial Magnetic Stimulation (TMS)</a> represents a scientifically substantiated breakthrough that safely targets underactive emotional circuits without circulating chemicals through your bloodstream. With clinical response rates between 50% and 60% and a switch risk under 1.5% when maintained alongside mood stabilizers, TMS offers a transformative option for long-term affective recovery.
 </p>
 <p>
-    If you or a loved one in Central New Jersey are seeking expert, compassionate care for bipolar depression, contact <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> today to schedule your comprehensive consultation.
+    If you or a loved one in Central New Jersey are seeking expert, compassionate care for bipolar depression, contact <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> today to schedule your comprehensive consultation.
 </p>
 
 <div class="post-faqs my-10">
@@ -364,7 +364,7 @@ $content = <<<'HTML'
     </div>
     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
         Have questions about TMS therapy for bipolar disorder in Central New Jersey?
-        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
     </p>
 </div>
 HTML;
@@ -377,7 +377,7 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/does-tms-therapy-work-for-bipolar-disorder.php"
+        "@id" => "https://drriteshamin.com/blog/does-tms-therapy-work-for-bipolar-disorder"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -386,7 +386,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist & Neuromodulation Specialist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -851,11 +851,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, bipolar mood disorders, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, bipolar mood disorders, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -871,7 +871,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your Bipolar TMS Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak directly with Dr. Ritesh Amin to determine if non-drug Transcranial Magnetic Stimulation can lift your bipolar depression and restore emotional balance at our Central NJ practice.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

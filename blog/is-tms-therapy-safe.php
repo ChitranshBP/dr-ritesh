@@ -43,10 +43,10 @@ $content = <<<'HTML'
     When evaluating any new medical procedure for clinical depression or anxiety, safety is naturally a top concern. Patients often ask: <strong>is TMS therapy safe? Does magnetic brain stimulation carry long-term risks or alter brain tissue negatively?</strong>
 </p>
 <p>
-    The short answer from medical research is an overwhelming yes—TMS therapy is widely recognized as one of the safest medical treatments available in modern psychiatry. Cleared by the U.S. Food and Drug Administration (FDA) in 2008 for treatment-resistant Major Depressive Disorder (MDD), <a href="/psychiatry/tms-tms-therapy.php">Transcranial Magnetic Stimulation (TMS)</a> has a clinical safety record spanning more than two decades and millions of treatment sessions worldwide.
+    The short answer from medical research is an overwhelming yes—TMS therapy is widely recognized as one of the safest medical treatments available in modern psychiatry. Cleared by the U.S. Food and Drug Administration (FDA) in 2008 for treatment-resistant Major Depressive Disorder (MDD), <a href="/psychiatry-tms-therapy">Transcranial Magnetic Stimulation (TMS)</a> has a clinical safety record spanning more than two decades and millions of treatment sessions worldwide.
 </p>
 <p>
-    Unlike oral psychiatric medications that affect organs throughout the body, or invasive procedures like Electroconvulsive Therapy (ECT), TMS is a localized physical intervention. It does not require anesthesia, sedation, surgical incisions, or systemic chemical alterations. At our practice led by <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ, safety screening and individualized motor-threshold calibration ensure every patient receives treatment optimized for maximum efficacy and comfort.
+    Unlike oral psychiatric medications that affect organs throughout the body, or invasive procedures like Electroconvulsive Therapy (ECT), TMS is a localized physical intervention. It does not require anesthesia, sedation, surgical incisions, or systemic chemical alterations. At our practice led by <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, safety screening and individualized motor-threshold calibration ensure every patient receives treatment optimized for maximum efficacy and comfort.
 </p>
 
 <h2 id="how-tms-works">How TMS Therapy Works Safely in the Brain</h2>
@@ -88,7 +88,7 @@ $content = <<<'HTML'
     <li><strong>Hearing Discomfort:</strong> The magnetic coil produces a rhythmic clicking sound during pulse delivery. Patients wear comfortable earplugs during every session to protect hearing completely.</li>
 </ul>
 <p>
-    For a deeper clinical analysis of how side effects are managed, read our detailed guide on <a href="/tms-therapy-side-effects-safety.php">TMS Therapy Side Effects & Safety Profile</a>.
+    For a deeper clinical analysis of how side effects are managed, read our detailed guide on <a href="/tms-therapy-side-effects-safety">TMS Therapy Side Effects & Safety Profile</a>.
 </p>
 
 <h2 id="long-term-safety">Long-Term Safety: Does TMS Cause Brain Damage or Memory Loss?</h2>
@@ -273,12 +273,12 @@ $content = <<<'HTML'
     <li><strong>2021+:</strong> Expanded FDA clearance for treating depressive symptoms in patients with co-occurring anxiety (anxious depression).</li>
 </ul>
 <p>
-    Because of these regulatory approvals and clinical trial outcomes, major medical bodies—including the American Psychiatric Association (APA) and the National Institute for Health and Care Excellence (NICE)—include TMS in their standard clinical guidelines. Furthermore, almost all commercial health insurers, Medicare, and Medicaid cover TMS when clinical criteria are met. To learn more about insurance approval guidelines, read our guide on <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much does TMS cost with insurance</a>.
+    Because of these regulatory approvals and clinical trial outcomes, major medical bodies—including the American Psychiatric Association (APA) and the National Institute for Health and Care Excellence (NICE)—include TMS in their standard clinical guidelines. Furthermore, almost all commercial health insurers, Medicare, and Medicaid cover TMS when clinical criteria are met. To learn more about insurance approval guidelines, read our guide on <a href="/blog/how-much-does-tms-cost-with-insurance">how much does TMS cost with insurance</a>.
 </p>
 
 <h2 id="contraindications">Who Should NOT Get TMS? (Safety Screening & Contraindications)</h2>
 <p>
-    Although TMS is extraordinarily safe for most people, specific safety contraindications exist. During your initial psychiatric evaluation with <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ, we conduct a thorough screening to ensure complete treatment safety.
+    Although TMS is extraordinarily safe for most people, specific safety contraindications exist. During your initial psychiatric evaluation with <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, we conduct a thorough screening to ensure complete treatment safety.
 </p>
 
 <h3 id="strict-contraindications">Strict Contraindications (Ineligible for TMS)</h3>
@@ -303,7 +303,7 @@ $content = <<<'HTML'
     <li>Severe active substance abuse or acute withdrawal states that lower seizure thresholds</li>
 </ul>
 <p>
-    To verify if your clinical history makes you a candidate, consult our guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.
+    To verify if your clinical history makes you a candidate, consult our guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.
 </p>
 
 <h2 id="session-experience">What to Expect During a Safe TMS Treatment Session</h2>
@@ -323,12 +323,12 @@ $content = <<<'HTML'
     TMS therapy is a specialized medical procedure that requires precise clinical oversight to ensure both maximum safety and optimal therapeutic outcome. 
 </p>
 <p>
-    At our state-of-the-art mental health facility in Edison, NJ, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> brings extensive board-certified psychiatric expertise and individualized care to every patient:
+    At our state-of-the-art mental health facility in Edison, NJ, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> brings extensive board-certified psychiatric expertise and individualized care to every patient:
 </p>
 <ul>
     <li><strong>Direct Board-Certified Oversight:</strong> Every treatment plan is designed, calibrated, and monitored directly by Dr. Amin.</li>
     <li><strong>State-of-the-Art Neuromodulation Technology:</strong> We utilize advanced, FDA-cleared TMS systems equipped with precision positioning to guarantee consistent, safe pulse delivery.</li>
-    <li><strong>Integrated Mental Healthcare:</strong> We seamlessly coordinate TMS with your existing medication regimen, psychotherapy, or complementary treatments like <a href="/what-is-spravato.php">Spravato</a>.</li>
+    <li><strong>Integrated Mental Healthcare:</strong> We seamlessly coordinate TMS with your existing medication regimen, psychotherapy, or complementary treatments like <a href="/what-is-spravato">Spravato</a>.</li>
     <li><strong>Comprehensive Insurance Assistance:</strong> Our dedicated administrative team handles all prior authorizations and insurance coverage navigation on your behalf.</li>
 </ul>
 
@@ -341,7 +341,7 @@ $content = <<<'HTML'
         Struggling with depression or anxiety that hasn't responded to medications? Schedule a confidential safety consultation with Dr. Ritesh Amin in Edison, NJ.
     </p>
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
-        <a href="/contact.php" style="background: var(--color-gold); color: #ffffff; font-weight: 600; padding: 0.75rem 1.75rem; border-radius: 100px; text-decoration: none; font-size: 0.9rem; transition: all 0.2s;">
+        <a href="/contact" style="background: var(--color-gold); color: #ffffff; font-weight: 600; padding: 0.75rem 1.75rem; border-radius: 100px; text-decoration: none; font-size: 0.9rem; transition: all 0.2s;">
             Schedule Your Consultation →
         </a>
         <a href="tel:+17323791797" style="background: transparent; color: #ffffff; border: 1px solid rgba(255,255,255,0.3); font-weight: 600; padding: 0.75rem 1.5rem; border-radius: 100px; text-decoration: none; font-size: 0.9rem;">
@@ -355,10 +355,10 @@ $content = <<<'HTML'
     If traditional antidepressants have caused intolerable side effects or failed to alleviate your depression, you do not have to remain stuck. Transcranial Magnetic Stimulation represents a proven, FDA-cleared, non-invasive therapeutic path with one of the cleanest safety profiles in modern medicine.
 </p>
 <p>
-    With zero systemic side effects, no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate.php">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-help-with-anxiety.php">Does TMS Help with Anxiety?</a> to learn more.
+    With zero systemic side effects, no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-help-with-anxiety">Does TMS Help with Anxiety?</a> to learn more.
 </p>
 <p>
-    Contact our team at <a href="/tms-therapy-near-me.php">Dr. Ritesh Amin's TMS Center in Edison, NJ</a> today to discuss your treatment goals and schedule your comprehensive safety assessment.
+    Contact our team at <a href="/tms-therapy-near-me">Dr. Ritesh Amin's TMS Center in Edison, NJ</a> today to discuss your treatment goals and schedule your comprehensive safety assessment.
 </p>
 HTML;
 
@@ -934,11 +934,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -1018,7 +1018,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more safety questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -1033,7 +1033,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -1133,7 +1133,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

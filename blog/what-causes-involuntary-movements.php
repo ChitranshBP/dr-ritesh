@@ -17,7 +17,7 @@ $content = <<<'HTML'
     <strong>Involuntary movements</strong> are uncontrollable muscle contractions, spasms, tremors, or twitches caused by disrupted communication within the brain's motor control circuits—specifically involving the <strong>basal ganglia</strong>, <strong>motor cortex</strong>, <strong>thalamus</strong>, and <strong>cerebellum</strong>. Common causes include neurodegenerative diseases (such as Parkinson’s and Huntington’s disease), delayed medication side effects (like tardive dyskinesia from long-term neuroleptic or antipsychotic therapy), traumatic brain injury, ischemic stroke, metabolic disturbances, and stress-induced functional neurological conditions.
 </p>
 <p>
-    For patients struggling with persistent movement disorders or medication-resistant motor symptoms, advanced non-invasive neuromodulation like <a href="/neurology-tms-therapy.php">Transcranial Magnetic Stimulation (TMS) therapy</a> offers a groundbreaking clinical approach. By restoring balanced motor cortex excitability, dampening hyperactive neural circuits, and encouraging long-term neuroplasticity under the expert care of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ, TMS helps retrain affected neural pathways to deliver lasting motor regulation.
+    For patients struggling with persistent movement disorders or medication-resistant motor symptoms, advanced non-invasive neuromodulation like <a href="/neurology-tms-therapy">Transcranial Magnetic Stimulation (TMS) therapy</a> offers a groundbreaking clinical approach. By restoring balanced motor cortex excitability, dampening hyperactive neural circuits, and encouraging long-term neuroplasticity under the expert care of <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, TMS helps retrain affected neural pathways to deliver lasting motor regulation.
 </p>
 
 <h2 id="understanding-involuntary-movements">What Are Involuntary Movements and How Does the Brain Control Motion?</h2>
@@ -95,7 +95,7 @@ $content = <<<'HTML'
     
     <!-- Centered White Pill Button -->
     <div class="mb-6 flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0d2847; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
             REQUEST CONSULTATION &amp; MOVEMENT EVALUATION
         </a>
@@ -171,7 +171,7 @@ $content = <<<'HTML'
     When traditional pharmacological treatments offer incomplete relief or trigger severe side effects like drowsiness, confusion, weight gain, or gastrointestinal distress, advanced non-invasive neuromodulation offers renewed hope.
 </p>
 <p>
-    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive treatment that utilizes precisely focused magnetic fields to pass harmlessly through the skull and modulate electrical activity in targeted cortical brain regions. While widely recognized for <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">treatment-resistant depression and anxiety</a>, growing clinical research confirms that TMS is a potent tool for modulating motor cortex excitability and treating <a href="/neurology-tms-therapy.php">neurological movement disorders</a>.
+    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive treatment that utilizes precisely focused magnetic fields to pass harmlessly through the skull and modulate electrical activity in targeted cortical brain regions. While widely recognized for <a href="/blog/who-is-a-good-candidate-for-tms-therapy">treatment-resistant depression and anxiety</a>, growing clinical research confirms that TMS is a potent tool for modulating motor cortex excitability and treating <a href="/neurology-tms-therapy">neurological movement disorders</a>.
 </p>
 
 <h3 id="tms-mechanism-movement">Neurological Mechanism: Modulating Motor Cortical Circuits</h3>
@@ -186,7 +186,7 @@ $content = <<<'HTML'
 </ul>
 
 <p>
-    Led by <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ, our clinical team designs personalized TMS treatment plans to help manage complex neuropsychiatric and motor conditions in a comfortable, outpatient setting with no anesthesia, downtime, or systemic medication risks. Learn more about our <a href="/blog/is-tms-therapy-safe.php">TMS therapy safety and clinical protocols</a>.
+    Led by <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, our clinical team designs personalized TMS treatment plans to help manage complex neuropsychiatric and motor conditions in a comfortable, outpatient setting with no anesthesia, downtime, or systemic medication risks. Learn more about our <a href="/blog/is-tms-therapy-safe">TMS therapy safety and clinical protocols</a>.
 </p>
 
 <h2 id="tms-vs-medication">TMS Therapy vs. Standard Medications for Movement Disorders</h2>
@@ -239,7 +239,7 @@ $content = <<<'HTML'
     <li>Movement abnormalities occur alongside cognitive changes, memory impairment, severe anxiety, or depression.</li>
 </ul>
 <p>
-    At our outpatient clinical facility in Edison, NJ—serving patients across Metuchen, Woodbridge, Piscataway, and Central Jersey—<a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> performs detailed evaluations to identify the cause of motor dysfunction and determine whether <a href="/tms-therapy-near-me.php">advanced TMS therapy</a> can help restore your functional independence.
+    At our outpatient clinical facility in Edison, NJ—serving patients across Metuchen, Woodbridge, Piscataway, and Central Jersey—<a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> performs detailed evaluations to identify the cause of motor dysfunction and determine whether <a href="/tms-therapy-near-me">advanced TMS therapy</a> can help restore your functional independence.
 </p>
 HTML;
 
@@ -552,11 +552,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/neurology-tms-therapy.php">neurological disorders</a>, and advanced neuromodulation in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/neurology-tms-therapy">neurological disorders</a>, and advanced neuromodulation in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -647,7 +647,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have questions about involuntary movements or TMS therapy in New Jersey?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
                     </p>
                 </div>
 
@@ -662,7 +662,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Schedule Your Neuromodulation Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak with Dr. Ritesh Amin in Edison, NJ to discover how precision TMS therapy can help relieve involuntary movements and restore quality of life.</p>
-        <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+        <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
             Book Your Consultation
         </a>
     </div>
@@ -753,7 +753,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "@type": "BlogPosting",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://drriteshamin.com/blog/what-causes-involuntary-movements.php"
+    "@id": "https://drriteshamin.com/blog/what-causes-involuntary-movements"
   },
   "headline": <?= json_encode($title) ?>,
   "description": <?= json_encode($excerpt) ?>,
@@ -761,7 +761,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

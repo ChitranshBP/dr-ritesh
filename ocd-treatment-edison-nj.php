@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Targeted OCD Treatment in Edison, NJ';
-$ai_summary_answer = '<strong>Targeted OCD Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break the cycle of intrusive thoughts with specialized OCD treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared Deep TMS for Obsessive-Compulsive Disorder.';
+$ai_summary_answer = '<strong>Targeted OCD Treatment in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Break the cycle of intrusive thoughts with specialized OCD treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared Deep TMS for Obsessive-Compulsive Disorder.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Targeted OCD Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

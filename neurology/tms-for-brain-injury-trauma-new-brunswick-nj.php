@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Injury & Trauma near New Brunswick, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Brain Injury & Trauma near New Brunswick, NJ';
-$ai_summary_answer = 'Patients in <strong>Injury & Trauma near New Brunswick, NJ</strong> can receive <strong>TMS for Brain Injury & Trauma near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Brain Injury & Trauma near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>Injury & Trauma near New Brunswick, NJ</strong> can receive <strong>TMS for Brain Injury & Trauma near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Brain Injury & Trauma near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Brain Injury & Trauma near New Brunswick, NJ',
     'Service Area' => 'Injury & Trauma near New Brunswick, New Jersey',

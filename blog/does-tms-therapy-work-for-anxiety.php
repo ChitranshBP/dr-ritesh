@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Yes, TMS therapy works effectively for anxiety disorders.</strong> Clinical trials and psychiatric registry data confirm that between <strong>50% and 70% of patients</strong> achieve clinically significant anxiety reduction with Transcranial Magnetic Stimulation. Instead of circulating pharmaceuticals throughout the entire body, TMS uses focused, non-invasive magnetic pulses to rebalance hyperactive emotional circuits—specifically down-regulating an overstimulated right dorsolateral prefrontal cortex and calming an agitated amygdala.
 </p>
 <p>
-    TMS is particularly effective for individuals with <em>anxious depression</em> (Major Depressive Disorder with comorbid generalized anxiety) as well as treatment-resistant Generalized Anxiety Disorder (GAD), panic disorder, and PTSD. Because TMS requires no anesthesia, causes no systemic drug side effects, and produces zero cognitive fog, it offers a proven non-pharmacological solution. At the Central New Jersey psychiatric practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ, patients receive personalized neuromodulation protocols engineered to quiet persistent worry and restore emotional resilience.
+    TMS is particularly effective for individuals with <em>anxious depression</em> (Major Depressive Disorder with comorbid generalized anxiety) as well as treatment-resistant Generalized Anxiety Disorder (GAD), panic disorder, and PTSD. Because TMS requires no anesthesia, causes no systemic drug side effects, and produces zero cognitive fog, it offers a proven non-pharmacological solution. At the Central New Jersey psychiatric practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, patients receive personalized neuromodulation protocols engineered to quiet persistent worry and restore emotional resilience.
 </p>
 
 <!-- ── Anxiety Self-Screening Callout Card ── -->
@@ -45,7 +45,7 @@ $content = <<<'HTML'
     </p>
     
     <div class="flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0b192c; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-break: break-word;">
             SCHEDULE YOUR ANXIETY CONSULTATION
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;flex-shrink:0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -94,7 +94,7 @@ $content = <<<'HTML'
     <li><strong>Long-Term Durability:</strong> Over 60% of responders retain their anxiety improvements at 12-month follow-ups. Periodic maintenance sessions can quickly re-establish stability if life stressors re-emerge.</li>
 </ul>
 <p>
-    Review verified clinical benchmarks in our comprehensive <a href="/tms-therapy-success-rate.php">TMS therapy success rates guide</a>.
+    Review verified clinical benchmarks in our comprehensive <a href="/tms-therapy-success-rate">TMS therapy success rates guide</a>.
 </p>
 
 <h2 id="is-tms-fda-approved">Is TMS FDA-Approved for Anxiety?</h2>
@@ -158,7 +158,7 @@ $content = <<<'HTML'
 </div>
 
 <p>
-    Review our clinical comparison of <a href="/tms-therapy-vs-antidepressants.php">TMS therapy vs. antidepressants</a> and verify safety data on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for your brain?</a>.
+    Review our clinical comparison of <a href="/tms-therapy-vs-antidepressants">TMS therapy vs. antidepressants</a> and verify safety data on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for your brain?</a>.
 </p>
 
 <h2 id="who-is-a-good-candidate">Who Is a Good Candidate for TMS Therapy for Anxiety?</h2>
@@ -209,7 +209,7 @@ $content = <<<'HTML'
 </div>
 
 <p>
-    Learn more in our detailed resource on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.
+    Learn more in our detailed resource on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.
 </p>
 
 <h2 id="what-to-expect">What to Expect During a TMS Treatment Course for Anxiety</h2>
@@ -220,7 +220,7 @@ $content = <<<'HTML'
     <li><strong>Mapping Session:</strong> Dr. Amin determines your motor threshold with brief test pulses to pinpoint exact anatomical coordinates for anxiety modulation.</li>
     <li><strong>Daily Treatment Sessions:</strong> You relax in an ergonomic recliner while the coil rests gently on your scalp, delivering rhythmic tapping sensations. Sessions last just <strong>19 to 30 minutes</strong>.</li>
     <li><strong>Zero Downtime:</strong> With no sedation, you can drive yourself immediately back to work or routine activities.</li>
-    <li><strong>Relief Timeline:</strong> Reductions in muscle tension and racing thoughts typically appear by <strong>weeks 2 and 3</strong>, with deep emotional stabilization achieved over <strong>weeks 4 to 6</strong>. For immediate coping mechanisms, read <a href="/blog/how-to-deal-with-panic-attacks.php">how to deal with panic attacks</a>.</li>
+    <li><strong>Relief Timeline:</strong> Reductions in muscle tension and racing thoughts typically appear by <strong>weeks 2 and 3</strong>, with deep emotional stabilization achieved over <strong>weeks 4 to 6</strong>. For immediate coping mechanisms, read <a href="/blog/how-to-deal-with-panic-attacks">how to deal with panic attacks</a>.</li>
 </ul>
 
 <h2 id="can-tms-treat-both">Can TMS Treat Both Depression and Anxiety at the Same Time?</h2>
@@ -235,7 +235,7 @@ $content = <<<'HTML'
     <li><strong>Right DLPFC Inhibitory Pulses (1 Hz):</strong> Simultaneously quiets hyperactive fear pathways to calm physical agitation and racing thoughts.</li>
 </ul>
 <p>
-    Explore our integrated approach to <a href="/tms-for-depression.php">TMS therapy for depression and anxiety</a> and <a href="/tms-for-severe-anxiety.php">TMS for severe anxiety</a>.
+    Explore our integrated approach to <a href="/tms-for-depression">TMS therapy for depression and anxiety</a> and <a href="/tms-for-severe-anxiety">TMS for severe anxiety</a>.
 </p>
 
 <h2 id="next-step-consultation">Next Steps: Scheduling Your Clinical TMS Consultation</h2>
@@ -245,8 +245,8 @@ $content = <<<'HTML'
 <ul>
     <li><strong>Board-Certified Leadership:</strong> Dr. Ritesh Amin is a respected board-certified psychiatrist with specialized expertise in clinical neuromodulation, neuropsychiatry, and interventional mental health treatments.</li>
     <li><strong>State-of-the-Art Technology:</strong> Our clinic utilizes FDA-cleared Magstim® TMS devices calibrated for patient comfort and precision.</li>
-    <li><strong>Integrative Treatment Options:</strong> Alongside TMS, Dr. Amin provides medical medication management, <a href="/what-is-spravato.php">Spravato® (esketamine)</a>, and <a href="/what-is-ketamine-therapy.php">ketamine therapy</a> when clinically indicated.</li>
-    <li><strong>Insurance &amp; Coverage Support:</strong> Medicare, NJ Medicaid, and major commercial plans (Horizon BCBS, Aetna, Cigna, UnitedHealthcare) frequently cover TMS when clinical criteria are met. Our staff manages the full prior authorization process. Review our <a href="/blog/how-much-does-tms-cost-with-insurance.php">TMS insurance guide</a> and find our <a href="/tms-therapy-central-jersey.php">Central Jersey TMS clinic</a>.</li>
+    <li><strong>Integrative Treatment Options:</strong> Alongside TMS, Dr. Amin provides medical medication management, <a href="/what-is-spravato">Spravato® (esketamine)</a>, and <a href="/what-is-ketamine-therapy">ketamine therapy</a> when clinically indicated.</li>
+    <li><strong>Insurance &amp; Coverage Support:</strong> Medicare, NJ Medicaid, and major commercial plans (Horizon BCBS, Aetna, Cigna, UnitedHealthcare) frequently cover TMS when clinical criteria are met. Our staff manages the full prior authorization process. Review our <a href="/blog/how-much-does-tms-cost-with-insurance">TMS insurance guide</a> and find our <a href="/tms-therapy-central-jersey">Central Jersey TMS clinic</a>.</li>
 </ul>
 
 <h2 id="conclusion">Conclusion: Taking the First Step Toward Anxiety Relief</h2>
@@ -257,7 +257,7 @@ $content = <<<'HTML'
     <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Transcranial Magnetic Stimulation (TMS)</a> represents a scientifically validated breakthrough that directly targets the root neurological drivers of anxiety. By safely neuromodulating overactive cortical circuits and dampening amygdala hyperreactivity, TMS achieves significant, lasting relief without systemic drug toxicity, sedation, or cognitive downtime. With clinical response rates between 50% and 70%, this non-invasive therapy offers a transformative alternative for individuals seeking long-term emotional calm.
 </p>
 <p>
-    If debilitating worry, panic, or anxious depression is holding you back, compassionate, physician-led care is available in Central New Jersey. Reach out to <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ today to schedule your comprehensive evaluation and take the first step toward lasting peace of mind.
+    If debilitating worry, panic, or anxious depression is holding you back, compassionate, physician-led care is available in Central New Jersey. Reach out to <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ today to schedule your comprehensive evaluation and take the first step toward lasting peace of mind.
 </p>
 
 <div class="post-faqs my-10">
@@ -357,7 +357,7 @@ $content = <<<'HTML'
     </div>
     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
         Have more questions about TMS therapy for anxiety in Edison, NJ?
-        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
     </p>
 </div>
 HTML;
@@ -370,7 +370,7 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/does-tms-therapy-work-for-anxiety.php"
+        "@id" => "https://drriteshamin.com/blog/does-tms-therapy-work-for-anxiety"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -379,7 +379,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -844,11 +844,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, interventional neuropsychiatry, anxiety disorders, and treatment-resistant mood conditions in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, interventional neuropsychiatry, anxiety disorders, and treatment-resistant mood conditions in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -864,7 +864,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your Anxiety TMS Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak directly with Dr. Ritesh Amin to determine if non-drug Transcranial Magnetic Stimulation can quiet your racing thoughts and restore emotional calm at our Edison, NJ clinic.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

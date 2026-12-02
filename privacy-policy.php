@@ -252,7 +252,7 @@ include 'header.php';
                     </ol>
                 </div>
 
-                <p><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>, MD ("we," "our," or "us") is committed to protecting the privacy and security of your personal and health information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, use our services, or interact with our practice.</p>
+                <p><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>, MD ("we," "our," or "us") is committed to protecting the privacy and security of your personal and health information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, use our services, or interact with our practice.</p>
 
                 <!-- Section 1 -->
                 <div class="legal-section" id="pp-1">
@@ -386,7 +386,7 @@ include 'header.php';
                     <h2>Contact Us</h2>
                     <p>If you have any questions about this Privacy Policy, your personal information, or wish to exercise your rights, please contact us:</p>
                     <div class="legal-highlight">
-                        <p><strong><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>, MD</strong><br>
+                        <p><strong><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>, MD</strong><br>
                         Edison, New Jersey<br>
                         Phone: <a href="tel:+17323791797">(732) 379-1797</a><br>
                         Email: <a href="mailto:psychiatrycare@gmail.com">psychiatrycare@gmail.com</a></p>
@@ -404,7 +404,7 @@ include 'header.php';
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Have Questions?</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">We're Here to Help</h2>
             <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">If you have questions about our privacy practices or your rights, don't hesitate to reach out.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Contact Us</a>
+            <a href="/contact" class="btn btn-primary py-5 px-12 text-lg mt-2">Contact Us</a>
         </div>
     </section>
 

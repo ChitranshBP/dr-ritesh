@@ -698,7 +698,7 @@ include 'header.php';
                             <td>FDA-approved for depression; we handle PA</td>
                         </tr>
                         <tr>
-                            <td><a href="/what-is-spravato.php">Spravato</a> (Esketamine)</td>
+                            <td><a href="/what-is-spravato">Spravato</a> (Esketamine)</td>
                             <td><span class="ins-badge covered"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 12l2 2 4-4"/></svg> Covered</span></td>
                             <td>Yes</td>
                             <td>FDA-approved; REMS certification required</td>
@@ -828,7 +828,7 @@ include 'header.php';
                     </div>
                     <div class="ins-faq-answer">
                         <div class="ins-faq-answer-inner">
-                            Most major insurance plans cover <a href="/psychiatry-tms-therapy.php" class="text-gold underline">TMS therapy for treatment-resistant depression</a>. Our billing team will verify your specific coverage, including co-pays, deductibles, and prior authorization requirements, before treatment begins. Just provide your insurance details when you contact us.
+                            Most major insurance plans cover <a href="/psychiatry-tms-therapy" class="text-gold underline">TMS therapy for treatment-resistant depression</a>. Our billing team will verify your specific coverage, including co-pays, deductibles, and prior authorization requirements, before treatment begins. Just provide your insurance details when you contact us.
                         </div>
                     </div>
                 </div>
@@ -861,7 +861,7 @@ include 'header.php';
                     </div>
                     <div class="ins-faq-answer">
                         <div class="ins-faq-answer-inner">
-                            Yes! Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA) can be used to pay for our services, including TMS therapy, <a href="/what-is-spravato.php">Spravato</a> treatments, Ketamine infusions, and standard psychiatric consultations. These are tax-advantaged ways to cover your mental health treatment costs.
+                            Yes! Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA) can be used to pay for our services, including TMS therapy, <a href="/what-is-spravato">Spravato</a> treatments, Ketamine infusions, and standard psychiatric consultations. These are tax-advantaged ways to cover your mental health treatment costs.
                         </div>
                     </div>
                 </div>
@@ -890,7 +890,7 @@ include 'header.php';
                     <p class="text-white/60 text-sm leading-relaxed max-w-md mb-0">Our team will check your insurance benefits and provide a clear cost breakdown — completely free and with no obligation.</p>
                 </div>
                 <div class="relative z-10 flex flex-col items-center gap-4">
-                    <a href="/contact.php" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
+                    <a href="/contact" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
                         Check My Coverage
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-5 h-5 ml-2 inline-block" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>

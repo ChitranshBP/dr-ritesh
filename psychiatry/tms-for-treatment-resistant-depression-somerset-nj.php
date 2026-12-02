@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Somerset, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Treatment-Resistant Depression near Somerset, NJ';
-$ai_summary_answer = 'Patients in <strong>Somerset, NJ</strong> can receive <strong>TMS for Treatment-Resistant Depression near Somerset, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Treatment-Resistant Depression near Somerset, NJ (Somerset County). Convenient care for Somerset residents at our nearby Kendall Park clinic (Approx. 5-7 miles (10-12 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>Somerset, NJ</strong> can receive <strong>TMS for Treatment-Resistant Depression near Somerset, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Treatment-Resistant Depression near Somerset, NJ (Somerset County). Convenient care for Somerset residents at our nearby Kendall Park clinic (Approx. 5-7 miles (10-12 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Treatment-Resistant Depression near Somerset, NJ',
     'Service Area' => 'Somerset, New Jersey',

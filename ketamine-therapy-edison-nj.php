@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Physician-Supervised Ketamine Therapy in Edison, NJ';
-$ai_summary_answer = '<strong>Physician-Supervised Ketamine Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Rapid relief with physician-supervised Ketamine therapy in Edison, NJ. Dr. Ritesh Amin offers customized protocols for severe depression, anxiety & chronic pain.';
+$ai_summary_answer = '<strong>Physician-Supervised Ketamine Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Rapid relief with physician-supervised Ketamine therapy in Edison, NJ. Dr. Ritesh Amin offers customized protocols for severe depression, anxiety & chronic pain.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'Physician-Supervised Ketamine Therapy in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

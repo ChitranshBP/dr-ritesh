@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Yes, chronic migraines have a proven genetic basis.</strong> Twin analyses and clinical pedigree studies demonstrate that migraine heritability ranges between <strong>40% and 60%</strong>. If one biological parent suffers from migraines, a child has a roughly <strong>50% chance</strong> of developing them. When both parents are affected, that risk increases to nearly <strong>75%</strong>.
 </p>
 <p>
-    Rather than a single "migraine gene," most chronic migraines are <strong>polygenic</strong>—stemming from multiple inherited DNA variations that make sensory networks, ion channels, and cranial blood vessels hyperexcitable. When inherited sensitivity meets triggers like chronic stress, hormonal shifts, or sleep disruptions, episodic attacks can transform into chronic migraines. In Central New Jersey, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> offers comprehensive neurological evaluations and non-drug neuromodulation to calm these hyperactive circuits.
+    Rather than a single "migraine gene," most chronic migraines are <strong>polygenic</strong>—stemming from multiple inherited DNA variations that make sensory networks, ion channels, and cranial blood vessels hyperexcitable. When inherited sensitivity meets triggers like chronic stress, hormonal shifts, or sleep disruptions, episodic attacks can transform into chronic migraines. In Central New Jersey, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> offers comprehensive neurological evaluations and non-drug neuromodulation to calm these hyperactive circuits.
 </p>
 
 <h2 id="chronic-vs-episodic">Understanding Chronic Migraine vs. Episodic Migraine</h2>
@@ -125,7 +125,7 @@ $content = <<<'HTML'
             <h4 class="font-bold text-base mb-0" style="color:var(--color-midnight);font-family:var(--font-sans);">Psychiatric Comorbidities</h4>
         </div>
         <p class="text-xs sm:text-sm text-slate-600 mb-0 leading-relaxed">
-            Severe anxiety and <a href="/blog/what-causes-treatment-resistant-depression.php">treatment-resistant depression</a> activate stress axes and deplete serotonin, worsening central pain sensitization.
+            Severe anxiety and <a href="/blog/what-causes-treatment-resistant-depression">treatment-resistant depression</a> activate stress axes and deplete serotonin, worsening central pain sensitization.
         </p>
     </div>
 
@@ -141,7 +141,7 @@ $content = <<<'HTML'
 </div>
 
 <p>
-    Additional triggers include weather changes, excessive caffeine, and neck strain. Learn how calming the nervous system relieves symptoms in our guides on <a href="/blog/does-tms-therapy-work-for-anxiety.php">TMS therapy for anxiety</a> and <a href="/tms-for-severe-anxiety.php">TMS for severe anxiety relief</a>.
+    Additional triggers include weather changes, excessive caffeine, and neck strain. Learn how calming the nervous system relieves symptoms in our guides on <a href="/blog/does-tms-therapy-work-for-anxiety">TMS therapy for anxiety</a> and <a href="/tms-for-severe-anxiety">TMS for severe anxiety relief</a>.
 </p>
 
 <h2 id="genetics-vs-environment-table">Comparing Genetic vs. Modifiable Migraine Risk Factors</h2>
@@ -196,16 +196,16 @@ $content = <<<'HTML'
 
 <h2 id="neurological-diagnosis">Clinical Diagnosis: How Neurologists Evaluate Genetic Migraines</h2>
 <p>
-    Because chronic migraines share symptoms with other neurological disorders, an accurate clinical diagnosis is crucial. At our clinic in Edison and Kendall Park, NJ, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> performs structured neurological assessments:
+    Because chronic migraines share symptoms with other neurological disorders, an accurate clinical diagnosis is crucial. At our clinic in Edison and Kendall Park, NJ, <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> performs structured neurological assessments:
 </p>
 <ul>
     <li><strong>Family Pedigree Analysis:</strong> Tracing headache patterns across first-degree relatives to establish genetic risk.</li>
-    <li><strong>Exclusion of Secondary Headaches:</strong> Utilizing MRI or CT neuroimaging to rule out structural anomalies, aneurysms, or vascular events. For patients with cerebrovascular concerns, see our guide on <a href="/blog/can-you-make-a-full-recovery-from-a-stroke.php">stroke recovery facts</a>.</li>
+    <li><strong>Exclusion of Secondary Headaches:</strong> Utilizing MRI or CT neuroimaging to rule out structural anomalies, aneurysms, or vascular events. For patients with cerebrovascular concerns, see our guide on <a href="/blog/can-you-make-a-full-recovery-from-a-stroke">stroke recovery facts</a>.</li>
     <li><strong>Headache Diary Review:</strong> Tracking monthly headache days, pain intensity, triggers, and acute medication use.</li>
     <li><strong>Psychiatric Screening:</strong> Evaluating comorbid depression and anxiety that frequently share neural pathways with chronic pain.</li>
 </ul>
 <p>
-    For specialized neurological care in Central Jersey, visit our <a href="/neurologist-kendall-park-nj/">Kendall Park neurology office</a> and explore our <a href="/neurology-tms-therapy.php">Neurology TMS Therapy services</a>.
+    For specialized neurological care in Central Jersey, visit our <a href="/neurologist-kendall-park-nj/">Kendall Park neurology office</a> and explore our <a href="/neurology-tms-therapy">Neurology TMS Therapy services</a>.
 </p>
 
 <h2 id="modern-treatments">Modern Treatment Options for Genetically Driven Chronic Migraines</h2>
@@ -235,11 +235,11 @@ $content = <<<'HTML'
 <ul>
     <li><strong>Halting Cortical Spreading Depression:</strong> Single-pulse TMS applied during aura disrupts the electrical wave before pain develops.</li>
     <li><strong>Preventative Cortical Regulation:</strong> Repetitive TMS (rTMS) protocols applied to the prefrontal or motor cortex restore healthy pain inhibition and reduce monthly migraine days.</li>
-    <li><strong>Zero Systemic Drug Side Effects:</strong> TMS is localized, causing no gastrointestinal distress, weight gain, or sedation. Read our overview on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for the brain</a>.</li>
-    <li><strong>Treating Co-Occurring Depression:</strong> For patients battling chronic pain alongside mood disorders, TMS treats both conditions simultaneously. Learn more in <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.</li>
+    <li><strong>Zero Systemic Drug Side Effects:</strong> TMS is localized, causing no gastrointestinal distress, weight gain, or sedation. Read our overview on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for the brain</a>.</li>
+    <li><strong>Treating Co-Occurring Depression:</strong> For patients battling chronic pain alongside mood disorders, TMS treats both conditions simultaneously. Learn more in <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.</li>
 </ul>
 <p>
-    Learn more about our dedicated protocols for <a href="/neurology/tms-for-migraine.php">TMS for chronic migraines in Edison, NJ</a>.
+    Learn more about our dedicated protocols for <a href="/neurology/tms-for-migraine">TMS for chronic migraines in Edison, NJ</a>.
 </p>
 
 <h2 id="when-to-see-neurologist">When to Consult a Neurologist for Chronic Migraines</h2>
@@ -276,11 +276,11 @@ $content = <<<'HTML'
     
     <p class="text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed mb-6"
        style="color: rgba(255,255,255,.88) !important; font-family: var(--font-sans);">
-        If daily medications cause unwanted side effects or fail to stop recurring headaches, explore FDA-cleared, non-drug <a href="/neurology/tms-for-migraine.php" style="color:#7ec7f8;text-decoration:underline;">TMS therapy for chronic migraines</a> with Dr. Ritesh Amin in Edison and Kendall Park, NJ.
+        If daily medications cause unwanted side effects or fail to stop recurring headaches, explore FDA-cleared, non-drug <a href="/neurology/tms-for-migraine" style="color:#7ec7f8;text-decoration:underline;">TMS therapy for chronic migraines</a> with Dr. Ritesh Amin in Edison and Kendall Park, NJ.
     </p>
     
     <div class="flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0b192c; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-break: break-word;">
             SCHEDULE YOUR MIGRAINE EVALUATION
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;flex-shrink:0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -293,10 +293,10 @@ $content = <<<'HTML'
     So, <em>are chronic migraines genetic</em>? The science confirms that inherited genes shape brain excitability, but genetics alone do not dictate your daily life.
 </p>
 <p>
-    By identifying modifiable triggers, preventing medication overuse, and utilizing advanced neuromodulation like <a href="/neurology/tms-for-migraine.php">TMS therapy</a>, patients can significantly reduce migraine frequency and regain control.
+    By identifying modifiable triggers, preventing medication overuse, and utilizing advanced neuromodulation like <a href="/neurology/tms-for-migraine">TMS therapy</a>, patients can significantly reduce migraine frequency and regain control.
 </p>
 <p>
-    If chronic migraines disrupt your life in Central New Jersey, reach out to <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> today to schedule your comprehensive evaluation.
+    If chronic migraines disrupt your life in Central New Jersey, reach out to <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> today to schedule your comprehensive evaluation.
 </p>
 
 <div class="post-faqs my-10">
@@ -396,7 +396,7 @@ $content = <<<'HTML'
     </div>
     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
         Have questions about genetic migraines and treatment options in Edison or Kendall Park, NJ?
-        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
     </p>
 </div>
 HTML;
@@ -409,7 +409,7 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/are-chronic-migraines-genetic.php"
+        "@id" => "https://drriteshamin.com/blog/are-chronic-migraines-genetic"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -418,7 +418,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist & Neuromodulation Specialist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -883,11 +883,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Physician specializing in interventional neuromodulation, chronic migraine protocols, neuropsychiatry, and treatment-resistant brain disorders in Edison and Kendall Park, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Physician specializing in interventional neuromodulation, chronic migraine protocols, neuropsychiatry, and treatment-resistant brain disorders in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -903,7 +903,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your Chronic Migraine Evaluation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Consult directly with Dr. Ritesh Amin to discover if FDA-cleared neuromodulation and personalized neurological care can quiet your migraine pathways and restore your daily life in Central NJ.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

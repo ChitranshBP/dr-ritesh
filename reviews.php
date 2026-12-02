@@ -490,10 +490,10 @@ include 'header.php';
                 </h1>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed mb-8">
-                    Hear from patients who have transformed their lives through TMS therapy, <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a>, and compassionate psychiatric care with Dr. Amin.
+                    Hear from patients who have transformed their lives through TMS therapy, <a href="/what-is-spravato" class="text-white underline font-semibold hover:text-gold-light">Spravato</a>, and compassionate psychiatric care with Dr. Amin.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="/contact.php" class="btn btn-primary py-4 px-8">Verify Insurance &amp; Book TMS</a>
+                    <a href="/contact" class="btn btn-primary py-4 px-8">Verify Insurance &amp; Book TMS</a>
                     <a href="tel:+17323791797" class="btn-call-solid py-4 px-8">
                         <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                         <span>Call (732) 379-1797</span>
@@ -821,9 +821,9 @@ include 'header.php';
                 <div class="relative z-10">
                     <span class="block font-sans text-sm font-semibold uppercase tracking-[2px] text-gold-light mb-3">Your Story Matters</span>
                     <h2 class="text-3xl md:text-4xl font-serif text-white mb-4 leading-tight">Ready to Start Your Journey?</h2>
-                    <p class="text-white/75 text-base leading-relaxed max-w-lg mx-auto mb-8">If you're ready to explore TMS therapy, <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a>, or Ketamine treatments, we'd love to hear from you. Every patient's path to wellness begins with a single step.</p>
+                    <p class="text-white/75 text-base leading-relaxed max-w-lg mx-auto mb-8">If you're ready to explore TMS therapy, <a href="/what-is-spravato" class="text-white underline font-semibold hover:text-gold-light">Spravato</a>, or Ketamine treatments, we'd love to hear from you. Every patient's path to wellness begins with a single step.</p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="/contact.php" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
+                        <a href="/contact" class="btn btn-primary py-4 px-8 text-base shadow-[0_8px_24px_rgba(37,111,168,0.4)]">
                             Verify Insurance &amp; Book TMS
                         </a>
                         <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base">
@@ -848,7 +848,7 @@ include 'header.php';
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Take the First Step</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Your Wellness Journey Starts Here</h2>
             <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">Join hundreds of patients who have found lasting relief through our advanced treatments and compassionate care.</p>
-            <a href="/contact.php" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
+            <a href="/contact" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
         </div>
     </section>
 

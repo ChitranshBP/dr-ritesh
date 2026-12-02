@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Treatment-resistant depression is caused by complex biological, genetic, neurostructural, and diagnostic factors</strong> that prevent standard oral antidepressant medications from working effectively. While traditional antidepressants target monoamine neurotransmitters (like serotonin and norepinephrine) at the chemical level, treatment-resistant depression is primarily driven by <strong>disrupted neural circuits in the prefrontal cortex</strong>, dysregulated glutamate signaling, chronic low-grade neuroinflammation, overactivity of the body’s stress-response system (the HPA axis), genetic variations in drug metabolism, or co-occurring medical conditions.
 </p>
 <p>
-    When two or more first-line antidepressant trials at adequate dosages fail to yield clinical remission, patients are classified as having treatment-resistant depression. Fortunately, advanced non-invasive brain stimulation modalities—most notably <a href="/tms-for-depression.php">Transcranial Magnetic Stimulation (TMS) therapy</a>—directly address the root neurobiological causes of treatment-resistant depression by reactivating dormant neural pathways under the expert care of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> in Edison, NJ.
+    When two or more first-line antidepressant trials at adequate dosages fail to yield clinical remission, patients are classified as having treatment-resistant depression. Fortunately, advanced non-invasive brain stimulation modalities—most notably <a href="/tms-for-depression">Transcranial Magnetic Stimulation (TMS) therapy</a>—directly address the root neurobiological causes of treatment-resistant depression by reactivating dormant neural pathways under the expert care of <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ.
 </p>
 
 <h2 id="defining-treatment-resistant-depression">What Is Treatment-Resistant Depression and Why Does It Happen?</h2>
@@ -45,7 +45,7 @@ $content = <<<'HTML'
 
 <h3 id="glutamate-gaba"><span class="step-num">2.</span> Glutamate &amp; GABA Dysregulation</h3>
 <p>
-    While traditional medications focus on serotonin, treatment-resistant depression is heavily linked to dysfunction in <strong>glutamate</strong>—the brain's primary excitatory neurotransmitter—and <strong>GABA</strong> (gamma-aminobutyric acid). Glutamatergic synaptic deficits lead to lost dendritic spines and reduced synaptic density in mood-regulating regions. Novel interventions like <a href="/spravato-provider-near-me.php">Spravato® (esketamine)</a> and <a href="/ketamine-infusion-near-me.php">ketamine therapy</a> target NMDA glutamate receptors to trigger rapid synaptogenesis.
+    While traditional medications focus on serotonin, treatment-resistant depression is heavily linked to dysfunction in <strong>glutamate</strong>—the brain's primary excitatory neurotransmitter—and <strong>GABA</strong> (gamma-aminobutyric acid). Glutamatergic synaptic deficits lead to lost dendritic spines and reduced synaptic density in mood-regulating regions. Novel interventions like <a href="/spravato-provider-near-me">Spravato® (esketamine)</a> and <a href="/ketamine-infusion-near-me">ketamine therapy</a> target NMDA glutamate receptors to trigger rapid synaptogenesis.
 </p>
 
 <h3 id="neuroplasticity-bdnf"><span class="step-num">3.</span> Impaired Brain Neuroplasticity</h3>
@@ -86,7 +86,7 @@ $content = <<<'HTML'
     
     <!-- Centered White Pill Button -->
     <div class="mb-6 flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
+        <a href="/contact" class="inline-flex items-center justify-center px-4 sm:px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
            style="background: #ffffff; color: #0d2847; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
             SCHEDULE DEPRESSION &amp; TMS CONSULTATION
         </a>
@@ -108,7 +108,7 @@ $content = <<<'HTML'
 
 <h2 id="how-to-recover-using-tms-therapy">How TMS Therapy Helps with Treatment-Resistant Depression</h2>
 <p>
-    When standard medications fail to deliver results, understanding <strong>how to recover from severe depression using TMS therapy</strong> offers a powerful pathway to long-term wellness. Unlike oral antidepressants that travel through the digestive system and bloodstream, <a href="/tms-for-depression.php">TMS therapy</a> works directly on the brain's electrical circuits.
+    When standard medications fail to deliver results, understanding <strong>how to recover from severe depression using TMS therapy</strong> offers a powerful pathway to long-term wellness. Unlike oral antidepressants that travel through the digestive system and bloodstream, <a href="/tms-for-depression">TMS therapy</a> works directly on the brain's electrical circuits.
 </p>
 <p>
     By placing a targeted electromagnetic coil over the left prefrontal cortex, TMS therapy delivers gentle magnetic pulses that stimulate dormant neurons. Over a series of short daily sessions, this targeted stimulation restores healthy metabolic activity in the brain, promoting natural synaptic growth and bringing relief to individuals who felt stuck in persistent depressive episodes.
@@ -137,7 +137,7 @@ $content = <<<'HTML'
 
 <h3 id="misdiagnosis"><span class="step-num">2.</span> Diagnostic Misclassification</h3>
 <p>
-    One of the most frequent causes of apparent treatment resistance is <strong>bipolar depression</strong> misdiagnosed as unipolar major depressive disorder. Standard antidepressant monotherapy in bipolar patients can trigger rapid cycling, mixed states, or worsening depressive episodes. Comprehensive evaluation by an experienced <a href="/dr-ritesh-amin.php">board-certified psychiatrist</a> is essential to ensure diagnostic accuracy.
+    One of the most frequent causes of apparent treatment resistance is <strong>bipolar depression</strong> misdiagnosed as unipolar major depressive disorder. Standard antidepressant monotherapy in bipolar patients can trigger rapid cycling, mixed states, or worsening depressive episodes. Comprehensive evaluation by an experienced <a href="/dr-ritesh-amin">board-certified psychiatrist</a> is essential to ensure diagnostic accuracy.
 </p>
 
 <h3 id="medical-comorbidities"><span class="step-num">3.</span> Underlying Medical Disorders</h3>
@@ -171,7 +171,7 @@ $content = <<<'HTML'
 
 <h3 id="tms-therapy">1. Transcranial Magnetic Stimulation (TMS)</h3>
 <p>
-    <a href="/tms-for-depression.php">TMS therapy</a> is an FDA-cleared, drug-free medical treatment specifically engineered for patients with treatment-resistant depression. By placing a specialized magnetic coil against the head, TMS therapy delivers focused pulses to re-awaken dormant neurons in the dorsolateral prefrontal cortex.
+    <a href="/tms-for-depression">TMS therapy</a> is an FDA-cleared, drug-free medical treatment specifically engineered for patients with treatment-resistant depression. By placing a specialized magnetic coil against the head, TMS therapy delivers focused pulses to re-awaken dormant neurons in the dorsolateral prefrontal cortex.
 </p>
 <p>
     Key benefits of TMS therapy for treatment-resistant depression include:
@@ -180,20 +180,20 @@ $content = <<<'HTML'
     <li><strong>High Clinical Success Rates:</strong> Over 60% of patients with treatment-resistant depression experience significant clinical improvement, with over 30% achieving complete disease remission.</li>
     <li><strong>Zero Systemic Side Effects:</strong> Unlike oral medications, TMS therapy causes no weight gain, sexual dysfunction, insomnia, nausea, or emotional blunting.</li>
     <li><strong>Non-Invasive &amp; Non-Sedating:</strong> Sessions take under 20 minutes. You remain fully awake during treatment and can immediately drive back to work or daily activities.</li>
-    <li><strong>High Insurance Coverage:</strong> TMS therapy is covered by major health insurance plans, Medicare, and Medicaid when prior antidepressant trials have failed. Learn more about financial coverage in our guide to <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much TMS costs with insurance</a>.</li>
+    <li><strong>High Insurance Coverage:</strong> TMS therapy is covered by major health insurance plans, Medicare, and Medicaid when prior antidepressant trials have failed. Learn more about financial coverage in our guide to <a href="/blog/how-much-does-tms-cost-with-insurance">how much TMS costs with insurance</a>.</li>
 </ul>
 <p>
-    Read more about safety and candidate criteria in our guides on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.
+    Read more about safety and candidate criteria in our guides on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.
 </p>
 
 <h3 id="spravato-esketamine">2. Spravato® Nasal Spray</h3>
 <p>
-    <a href="/spravato-provider-near-me.php">Spravato®</a> is an FDA-approved prescription nasal spray administered under medical supervision for adults with treatment-resistant depression. Unlike traditional antidepressants, Spravato® targets glutamate receptors (NMDA receptors) to rapidly restore synaptic connections and relieve depressive symptoms within hours to days.
+    <a href="/spravato-provider-near-me">Spravato®</a> is an FDA-approved prescription nasal spray administered under medical supervision for adults with treatment-resistant depression. Unlike traditional antidepressants, Spravato® targets glutamate receptors (NMDA receptors) to rapidly restore synaptic connections and relieve depressive symptoms within hours to days.
 </p>
 
 <h3 id="ketamine-medication-management">3. Ketamine Therapy &amp; Medication Care</h3>
 <p>
-    For complex cases, <a href="/ketamine-infusion-near-me.php">ketamine infusion therapy</a> paired with personalized medication adjustment offers rapid relief from severe depressive episodes and suicidal ideation under expert psychiatric care.
+    For complex cases, <a href="/ketamine-infusion-near-me">ketamine infusion therapy</a> paired with personalized medication adjustment offers rapid relief from severe depressive episodes and suicidal ideation under expert psychiatric care.
 </p>
 
 <h2 id="why-choose-dr-amin">Expert Psychiatric Evaluation &amp; Treatment for Depression in Edison, NJ</h2>
@@ -201,21 +201,21 @@ $content = <<<'HTML'
     Managing treatment-resistant depression requires a compassionate, highly skilled medical team that understands both the neurobiological and personal dimensions of mental health care.
 </p>
 <p>
-    At the practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a>, we provide state-of-the-art mental health care tailored to your unique needs. Located in Edison, NJ, our clinic offers:
+    At the practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, we provide state-of-the-art mental health care tailored to your unique needs. Located in Edison, NJ, our clinic offers:
 </p>
 <ul>
     <li><strong>Expert Psychiatric Evaluation:</strong> Comprehensive diagnostic workups by a board-certified psychiatrist to identify root causes and co-occurring conditions.</li>
-    <li><strong>Advanced Neuromodulation:</strong> Cutting-edge TMS technology and Spravato® esketamine therapy for treatment-resistant depression. Learn more about <a href="/blog/is-tms-therapy-safe.php">TMS safety and efficacy</a>.</li>
-    <li><strong>Insurance &amp; Financial Guidance:</strong> Complete support navigating insurance authorization and coverage options. Review our guide on <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much TMS costs with insurance</a>.</li>
-    <li><strong>Convenient Local Access:</strong> Conveniently located for patients across Middlesex County, Central New Jersey, and surrounding areas. Check our <a href="/locations.php">locations page</a> or find a <a href="/psychiatrist-near-me-edison-nj.php">psychiatrist near you in Edison, NJ</a>.</li>
+    <li><strong>Advanced Neuromodulation:</strong> Cutting-edge TMS technology and Spravato® esketamine therapy for treatment-resistant depression. Learn more about <a href="/blog/is-tms-therapy-safe">TMS safety and efficacy</a>.</li>
+    <li><strong>Insurance &amp; Financial Guidance:</strong> Complete support navigating insurance authorization and coverage options. Review our guide on <a href="/blog/how-much-does-tms-cost-with-insurance">how much TMS costs with insurance</a>.</li>
+    <li><strong>Convenient Local Access:</strong> Conveniently located for patients across Middlesex County, Central New Jersey, and surrounding areas. Check our <a href="/locations">locations page</a> or find a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near you in Edison, NJ</a>.</li>
 </ul>
 
 <h2 id="conclusion">Conclusion: Taking the Next Step Toward Relief</h2>
 <p>
-    Treatment-resistant depression is a complex neurobiological condition, but struggling through multiple failed antidepressant trials does not mean your depression is permanent. By understanding the underlying biological, neural circuit, and genetic causes—and utilizing targeted non-invasive treatments like <a href="/tms-for-depression.php">TMS therapy</a>—you can reactivate dormant brain pathways and achieve long-term recovery.
+    Treatment-resistant depression is a complex neurobiological condition, but struggling through multiple failed antidepressant trials does not mean your depression is permanent. By understanding the underlying biological, neural circuit, and genetic causes—and utilizing targeted non-invasive treatments like <a href="/tms-for-depression">TMS therapy</a>—you can reactivate dormant brain pathways and achieve long-term recovery.
 </p>
 <p>
-    If you or a loved one in Central New Jersey are seeking expert care, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> offers comprehensive psychiatric evaluations, FDA-cleared TMS therapy, and personalized treatment plans in Edison, NJ.
+    If you or a loved one in Central New Jersey are seeking expert care, <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> offers comprehensive psychiatric evaluations, FDA-cleared TMS therapy, and personalized treatment plans in Edison, NJ.
 </p>
 HTML;
 
@@ -227,7 +227,7 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/what-causes-treatment-resistant-depression.php"
+        "@id" => "https://drriteshamin.com/blog/what-causes-treatment-resistant-depression"
     ],
     "headline" => $title,
     "description" => $excerpt,
@@ -236,7 +236,7 @@ $article_schema = [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -723,7 +723,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
                         Have questions about treatment-resistant depression, TMS therapy, or Spravato® in Edison, NJ?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
                     </p>
                 </div>
             </div>
@@ -750,11 +750,11 @@ include dirname(__DIR__) . '/header.php';
                     <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                 </div>
                 <div>
-                    <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                    <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                     <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                        <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, Spravato® esketamine, treatment-resistant depression, and advanced clinical neuromodulation in Edison, NJ.
+                        <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, Spravato® esketamine, treatment-resistant depression, and advanced clinical neuromodulation in Edison, NJ.
                     </p>
-                    <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                    <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                 </div>
             </div>
         </div>
@@ -767,7 +767,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Schedule Your Treatment-Resistant Depression Consultation in Edison, NJ</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak with Dr. Ritesh Amin to discover how precision TMS therapy, Spravato® esketamine, and personalized psychiatric care can help you break through depression resistance.</p>
-        <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+        <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
             Book Your Consultation
         </a>
     </div>

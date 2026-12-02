@@ -98,7 +98,7 @@ $content = '
     If you have tried one or more antidepressants without adequate relief, or if the side effects have made medication impractical, TMS deserves serious consideration. It is one of the most scientifically validated non-pharmacological treatments in psychiatry — with decades of research, FDA clearances, and a safety record that spans millions of treatment sessions worldwide.
 </p>
 <p>
-    <a href="/contact">Schedule a consultation</a> with <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> to learn whether TMS is appropriate for your clinical situation. We will review your history, explain the options, and build a personalized treatment plan around your goals.
+    <a href="/contact">Schedule a consultation</a> with <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> to learn whether TMS is appropriate for your clinical situation. We will review your history, explain the options, and build a personalized treatment plan around your goals.
 </p>
 ';
 
@@ -434,7 +434,7 @@ include dirname(__DIR__) . '/header.php';
                     <div>
                         <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><?= htmlspecialchars($author) ?></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
                         <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
@@ -520,7 +520,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -620,7 +620,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

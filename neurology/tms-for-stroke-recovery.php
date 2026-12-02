@@ -162,7 +162,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Stroke Recovery in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Stroke Recovery in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Stroke Recovery in Edison, NJ. Treating motor weakness, paralysis, aphasia, and post-stroke depression with precision neuromodulation.';
+$ai_summary_answer = '<strong>TMS for Stroke Recovery in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Stroke Recovery in Edison, NJ. Treating motor weakness, paralysis, aphasia, and post-stroke depression with precision neuromodulation.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Stroke Recovery in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
@@ -205,7 +205,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <div class="bi-card">
                     <div class="bi-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
                     <h4>Post-Stroke Depression</h4>
-                    <p>Up to 33% of stroke survivors develop major depression. <a href="/psychiatry/tms-for-major-depression.php" class="text-gold underline">TMS is FDA-cleared for depression</a> and highly effective here.</p>
+                    <p>Up to 33% of stroke survivors develop major depression. <a href="/psychiatry/tms-for-major-depression" class="text-gold underline">TMS is FDA-cleared for depression</a> and highly effective here.</p>
                 </div>
             </div>
         </div>
@@ -341,7 +341,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <h2 class="text-[2rem] md:text-[2.5rem] leading-tight font-serif font-bold mb-6 text-white">Meet Dr. Ritesh Amin, MD</h2>
                 <h3 class="text-xl text-[#c1d9f8] mb-8 font-light border-b border-white/10 pb-6">Board Certified Psychiatrist &amp; TMS Specialist</h3>
                 <p class="text-lg text-white/80 leading-relaxed mb-6">With over 15 years of clinical excellence, Dr. Amin applies cutting-edge TMS protocols for stroke rehabilitation — addressing motor recovery, aphasia, and the depression and cognitive challenges that accompany stroke.</p>
-                <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
         </div>
     </div>
@@ -457,7 +457,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-brain-injury-trauma.php" class="underline hover:text-white">TMS for Brain Injury</a> and <a href="/neurology/tms-for-parkinsons-symptoms.php" class="underline hover:text-white">TMS for Parkinson's</a>.
+            <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-brain-injury-trauma" class="underline hover:text-white">TMS for Brain Injury</a> and <a href="/neurology/tms-for-parkinsons-symptoms" class="underline hover:text-white">TMS for Parkinson's</a>.
     </div>
 </section>
 

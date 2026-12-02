@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Schedule Your Comprehensive TMS Therapy Consultation';
-$ai_summary_answer = '<strong>Schedule Your Comprehensive TMS Therapy Consultation</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Schedule your comprehensive TMS therapy evaluation and brain mapping consultation with Dr. Ritesh Amin in Edison, NJ. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>Schedule Your Comprehensive TMS Therapy Consultation</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Schedule your comprehensive TMS therapy evaluation and brain mapping consultation with Dr. Ritesh Amin in Edison, NJ. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'Schedule Your Comprehensive TMS Therapy Consultation',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

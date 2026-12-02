@@ -14,7 +14,7 @@ $read_time  = 5;
 $content = <<<'HTML'
 <h2 id="understanding-tms-costs">Understanding the Cost of TMS Therapy</h2>
 <p>
-    When considering <a href="/psychiatry/tms-for-major-depression.php">Transcranial Magnetic Stimulation (TMS)</a> for depression or anxiety, one of the first questions patients ask is about the cost. Because it is an advanced, highly effective treatment, many wonder: "How much will this cost me out-of-pocket?"
+    When considering <a href="/psychiatry/tms-for-major-depression">Transcranial Magnetic Stimulation (TMS)</a> for depression or anxiety, one of the first questions patients ask is about the cost. Because it is an advanced, highly effective treatment, many wonder: "How much will this cost me out-of-pocket?"
 </p>
 <p>
     The good news is that most major insurance providers cover TMS for specific conditions, significantly reducing your out-of-pocket expenses.
@@ -58,7 +58,7 @@ $content = <<<'HTML'
     If you do not have insurance, or your insurance plan does not cover TMS for your specific condition (such as using it off-label for general anxiety or PTSD without a co-occurring MDD diagnosis), the out-of-pocket cost can vary significantly. 
 </p>
 <p>
-    For self-pay patients, a full course of TMS typically ranges from $6,000 to $12,000 nationwide. Most specialized clinics, including ours, offer discounted self-pay packages or per-session rates. Additionally, third-party financing options like CareCredit or flexible in-house payment plans are frequently available to break down the cost into manageable monthly payments. If you are comparing this with other therapies, you might also want to review our information on <a href="/what-is-spravato.php">Spravato treatment</a> or <a href="/what-is-ketamine-therapy.php">Ketamine therapy</a> to understand different out-of-pocket options.
+    For self-pay patients, a full course of TMS typically ranges from $6,000 to $12,000 nationwide. Most specialized clinics, including ours, offer discounted self-pay packages or per-session rates. Additionally, third-party financing options like CareCredit or flexible in-house payment plans are frequently available to break down the cost into manageable monthly payments. If you are comparing this with other therapies, you might also want to review our information on <a href="/what-is-spravato">Spravato treatment</a> or <a href="/what-is-ketamine-therapy">Ketamine therapy</a> to understand different out-of-pocket options.
 </p>
 
 <h2 id="roi-tms-vs-medication">The Long-Term Value: TMS vs. Lifetime Medication</h2>
@@ -94,7 +94,7 @@ $content = <<<'HTML'
 
 <h2 id="why-choose-dr-amin">Why Choose Dr. Ritesh Amin for TMS in Edison, NJ?</h2>
 <p>
-    At our Edison, NJ clinic, we believe that financial concerns should not stand in the way of life-changing mental health care. By exploring both TMS and <a href="/blog/does-tms-help-with-anxiety.php">whether TMS helps with anxiety</a>, we focus on a holistic approach to your brain health.
+    At our Edison, NJ clinic, we believe that financial concerns should not stand in the way of life-changing mental health care. By exploring both TMS and <a href="/blog/does-tms-help-with-anxiety">whether TMS helps with anxiety</a>, we focus on a holistic approach to your brain health.
 </p>
 <ul>
     <li>In-network with many major insurance providers.</li>
@@ -107,7 +107,7 @@ $content = <<<'HTML'
     Do not let the fear of high costs prevent you from exploring TMS therapy. Our team is here to review your benefits, walk you through our different services, and explain your coverage.
 </p>
 <p>
-    <a href="/contact.php">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ today</a> to see if TMS therapy is right for you.
+    <a href="/contact">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ today</a> to see if TMS therapy is right for you.
 </p>
 HTML;
 
@@ -441,11 +441,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -525,7 +525,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -540,7 +540,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>
@@ -640,7 +640,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",

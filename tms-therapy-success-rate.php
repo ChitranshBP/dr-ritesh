@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy Success Rates & Clinical Effectiveness';
-$ai_summary_answer = '<strong>TMS Therapy Success Rates & Clinical Effectiveness</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Discover the proven success rates and clinical efficacy of TMS therapy for depression and OCD. Real results with Dr. Ritesh Amin in Edison, NJ. (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy Success Rates & Clinical Effectiveness</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Discover the proven success rates and clinical efficacy of TMS therapy for depression and OCD. Real results with Dr. Ritesh Amin in Edison, NJ. (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy Success Rates & Clinical Effectiveness',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Kingston, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Huntington\'s Disease near Kingston, NJ';
-$ai_summary_answer = 'Patients in <strong>Kingston, NJ</strong> can receive <strong>TMS for Huntington\'s Disease near Kingston, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Huntington\\';
+$ai_summary_answer = 'Patients in <strong>Kingston, NJ</strong> can receive <strong>TMS for Huntington\'s Disease near Kingston, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Huntington\\';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Huntington\'s Disease near Kingston, NJ',
     'Service Area' => 'Kingston, New Jersey',

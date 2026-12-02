@@ -119,7 +119,7 @@ include dirname(__DIR__) . '/header.php';
         </p>
         <div class="flex flex-col sm:flex-row gap-6">
             <a href="#consultation-form" class="btn btn-primary text-center px-8 py-4 rounded-full text-lg font-semibold bg-white text-midnight hover:bg-gold hover:text-white transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">Schedule a Consultation</a>
-            <a href="/neurology-tms-therapy.php" class="btn btn-secondary text-center px-8 py-4 rounded-full text-lg font-semibold bg-transparent border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all">Explore Neurology Care</a>
+            <a href="/neurology-tms-therapy" class="btn btn-secondary text-center px-8 py-4 rounded-full text-lg font-semibold bg-transparent border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all">Explore Neurology Care</a>
         </div>
     </div>
 </section>
@@ -291,7 +291,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <p class="text-white/80 mb-8 leading-relaxed font-light text-lg">
                     While psychiatry and neurology are distinct medical specialties and are not interchangeable, they frequently overlap in clinical practice. Many neurological conditions carry psychiatric components, and vice versa. Patients with complex symptoms often benefit significantly from a physician who understands the interconnectedness of brain structure and mental health when clinically appropriate.
                 </p>
-                <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold hover:text-white font-semibold transition-colors group text-lg border-b-2 border-gold pb-1 hover:border-white">
+                <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold hover:text-white font-semibold transition-colors group text-lg border-b-2 border-gold pb-1 hover:border-white">
                     Learn more about Dr. Ritesh Amin
                     <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                 </a>
@@ -313,7 +313,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 TMS is primarily utilized within our practice for FDA-cleared psychiatric indications, such as Treatment-Resistant Depression and OCD. While neuromodulation is a rapidly advancing field, we ensure that TMS is prescribed responsibly and accurately, distinguishing it clearly from standard neurological interventions unless specifically indicated and approved by clinical guidelines.
             </p>
             <div class="text-center">
-                <a href="/psychiatry-tms-therapy.php" class="btn btn-primary px-10 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all text-lg inline-block">Learn more about TMS therapy</a>
+                <a href="/psychiatry-tms-therapy" class="btn btn-primary px-10 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all text-lg inline-block">Learn more about TMS therapy</a>
             </div>
         </div>
     </div>
@@ -426,49 +426,49 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
         </p>
         
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16 text-left">
-            <a href="/areas-we-serve/tms-therapy-kendall-park-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-kendall-park-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Kendall Park
             </a>
-            <a href="/areas-we-serve/tms-therapy-monmouth-junction-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-monmouth-junction-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Monmouth Junction
             </a>
-            <a href="/areas-we-serve/tms-therapy-franklin-park-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-franklin-park-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Franklin Park
             </a>
-            <a href="/areas-we-serve/tms-therapy-south-brunswick-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-south-brunswick-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> South Brunswick
             </a>
-            <a href="/areas-we-serve/tms-therapy-north-brunswick-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-north-brunswick-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> North Brunswick
             </a>
-            <a href="/areas-we-serve/tms-therapy-princeton-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-princeton-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Princeton
             </a>
-            <a href="/areas-we-serve/tms-therapy-princeton-junction-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-princeton-junction-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Princeton Junction
             </a>
-            <a href="/areas-we-serve/tms-therapy-plainsboro-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-plainsboro-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Plainsboro
             </a>
-            <a href="/areas-we-serve/tms-therapy-dayton-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-dayton-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Dayton
             </a>
-            <a href="/areas-we-serve/tms-therapy-kingston-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-kingston-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Kingston
             </a>
-            <a href="/areas-we-serve/tms-therapy-rocky-hill-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-rocky-hill-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Rocky Hill
             </a>
-            <a href="/areas-we-serve/tms-therapy-milltown-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-milltown-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Milltown
             </a>
-            <a href="/areas-we-serve/tms-therapy-east-brunswick-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-east-brunswick-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> East Brunswick
             </a>
-            <a href="/areas-we-serve/tms-therapy-somerset-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-somerset-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> Somerset
             </a>
-            <a href="/areas-we-serve/tms-therapy-new-brunswick-nj.php" class="flex items-center text-white/80 hover:text-gold transition-colors">
+            <a href="/areas-we-serve/tms-therapy-new-brunswick-nj" class="flex items-center text-white/80 hover:text-gold transition-colors">
                 <span class="text-gold mr-2">›</span> New Brunswick
             </a>
         </div>

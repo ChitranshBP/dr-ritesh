@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Milltown, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Stroke Recovery near Milltown, NJ';
-$ai_summary_answer = 'Patients in <strong>Milltown, NJ</strong> can receive <strong>TMS for Stroke Recovery near Milltown, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Stroke Recovery near Milltown, NJ (Middlesex County). Convenient care for Milltown residents at our nearby Kendall Park clinic (Approx. 7-8 miles (12-15 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>Milltown, NJ</strong> can receive <strong>TMS for Stroke Recovery near Milltown, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Stroke Recovery near Milltown, NJ (Middlesex County). Convenient care for Milltown residents at our nearby Kendall Park clinic (Approx. 7-8 miles (12-15 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Stroke Recovery near Milltown, NJ',
     'Service Area' => 'Milltown, New Jersey',

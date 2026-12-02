@@ -158,7 +158,7 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: FDA-Cleared TMS Therapy in Edison, NJ';
-$ai_summary_answer = '<strong>FDA-Cleared TMS Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Looking for TMS therapy in Edison, NJ? Dr. Ritesh Amin provides doctor-led, non-invasive TMS treatment for depression, OCD & anxiety in Edison. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>FDA-Cleared TMS Therapy in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Looking for TMS therapy in Edison, NJ? Dr. Ritesh Amin provides doctor-led, non-invasive TMS treatment for depression, OCD & anxiety in Edison. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Specialty & Focus' => 'FDA-Cleared TMS Therapy in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

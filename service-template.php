@@ -142,7 +142,7 @@ include 'header.php';
 $first_para = (!empty($intro_paragraphs) && is_array($intro_paragraphs)) ? trim(strip_tags($intro_paragraphs[0])) : $clean_desc_text;
 $ai_summary_eyebrow = 'Clinical Summary &amp; Key Facts';
 $ai_summary_title = 'Key Facts: ' . $clean_service_name;
-$ai_summary_answer = '<strong>' . htmlspecialchars($clean_service_name) . '</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) in Edison and Kendall Park, NJ. ' . htmlspecialchars($clean_desc_text ?: $first_para);
+$ai_summary_answer = '<strong>' . htmlspecialchars($clean_service_name) . '</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) in Edison and Kendall Park, NJ. ' . htmlspecialchars($clean_desc_text ?: $first_para);
 $ai_summary_facts = [
     'Treatment Modality' => $clean_service_name,
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
@@ -468,9 +468,9 @@ include __DIR__ . '/_consultation-form-partial.php';
                 <span>Call (732) 379-1797</span>
             </a>
         </div>
-        <p class="text-sm text-white/50 mt-6">Also explore <a href="/psychiatry-tms-therapy.php"
+        <p class="text-sm text-white/50 mt-6">Also explore <a href="/psychiatry-tms-therapy"
                 class="text-gold-light underline hover:text-white">TMS for Psychiatry</a> and <a
-                href="/neurology-tms-therapy.php" class="text-gold-light underline hover:text-white">TMS for
+                href="/neurology-tms-therapy" class="text-gold-light underline hover:text-white">TMS for
                 Neurology</a>.</p>
     </div>
 </section>

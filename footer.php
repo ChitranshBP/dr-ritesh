@@ -27,24 +27,24 @@
                 <div class="footer-links">
                     <h4 class="footer-heading">Psychiatry TMS</h4>
                     <ul>
-                        <li><a href="/psychiatry/tms-for-major-depression.php">Major Depression</a></li>
-                        <li><a href="/psychiatry/tms-for-treatment-resistant-depression.php">Treatment-Resistant</a></li>
-                        <li><a href="/psychiatry/tms-for-generalized-anxiety.php">Generalized Anxiety</a></li>
-                        <li><a href="/psychiatry/tms-for-ptsd.php">PTSD</a></li>
-                        <li><a href="/psychiatry/tms-for-ocd.php">OCD</a></li>
-                        <li><a href="/psychiatry/tms-for-adhd.php">ADHD</a></li>
+                        <li><a href="/psychiatry/tms-for-major-depression">Major Depression</a></li>
+                        <li><a href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a></li>
+                        <li><a href="/psychiatry/tms-for-generalized-anxiety">Generalized Anxiety</a></li>
+                        <li><a href="/psychiatry/tms-for-ptsd">PTSD</a></li>
+                        <li><a href="/psychiatry/tms-for-ocd">OCD</a></li>
+                        <li><a href="/psychiatry/tms-for-adhd">ADHD</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-links">
                     <h4 class="footer-heading">Neurology TMS</h4>
                     <ul>
-                        <li><a href="/neurology/tms-for-brain-injury-trauma.php">Traumatic Brain Injury</a></li>
-                        <li><a href="/neurology/tms-for-movement-disorders.php">Movement Disorders</a></li>
-                        <li><a href="/neurology/tms-for-stroke-recovery.php">Stroke Recovery</a></li>
-                        <li><a href="/neurology/tms-for-parkinsons-symptoms.php">Parkinson's Symptoms</a></li>
-                        <li><a href="/neurology/tms-for-alzheimers-dementia.php">Alzheimer's & Dementia</a></li>
-                        <li><a href="/neurology/tms-for-migraine.php">Chronic Migraine</a></li>
+                        <li><a href="/neurology/tms-for-brain-injury-trauma">Traumatic Brain Injury</a></li>
+                        <li><a href="/neurology/tms-for-movement-disorders">Movement Disorders</a></li>
+                        <li><a href="/neurology/tms-for-stroke-recovery">Stroke Recovery</a></li>
+                        <li><a href="/neurology/tms-for-parkinsons-symptoms">Parkinson's Symptoms</a></li>
+                        <li><a href="/neurology/tms-for-alzheimers-dementia">Alzheimer's & Dementia</a></li>
+                        <li><a href="/neurology/tms-for-migraine">Chronic Migraine</a></li>
                     </ul>
                 </div>
 
@@ -52,21 +52,21 @@
                 <div class="footer-links">
                     <h4 class="footer-heading">Areas We Serve</h4>
                     <ul class="areas-we-serve-list">
-                        <li><a href="/areas-we-serve/tms-therapy-kendall-park-nj.php">Kendall Park</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-monmouth-junction-nj.php">Monmouth Junction</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-franklin-park-nj.php">Franklin Park</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-north-brunswick-nj.php">North Brunswick</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-south-brunswick-nj.php">South Brunswick</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-princeton-nj.php">Princeton</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-princeton-junction-nj.php">Princeton Junction</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-plainsboro-nj.php">Plainsboro</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-dayton-nj.php">Dayton</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-kingston-nj.php">Kingston</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-rocky-hill-nj.php">Rocky Hill</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-milltown-nj.php">Milltown</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-east-brunswick-nj.php">East Brunswick</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-somerset-nj.php">Somerset</a></li>
-                        <li><a href="/areas-we-serve/tms-therapy-new-brunswick-nj.php">New Brunswick</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-monmouth-junction-nj">Monmouth Junction</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-franklin-park-nj">Franklin Park</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-north-brunswick-nj">North Brunswick</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-south-brunswick-nj">South Brunswick</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-princeton-nj">Princeton</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-princeton-junction-nj">Princeton Junction</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-plainsboro-nj">Plainsboro</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-dayton-nj">Dayton</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-kingston-nj">Kingston</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-rocky-hill-nj">Rocky Hill</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-milltown-nj">Milltown</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-east-brunswick-nj">East Brunswick</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-somerset-nj">Somerset</a></li>
+                        <li><a href="/areas-we-serve/tms-therapy-new-brunswick-nj">New Brunswick</a></li>
                     </ul>
                 </div>
 
@@ -74,19 +74,19 @@
                     <h4 class="footer-heading">Quick Links</h4>
                     <ul>
                         <li><a href="/">Home</a></li>
-                        <li><a href="/dr-ritesh-amin.php">About Dr. Amin</a></li>
-                        <li><a href="/dr-ritesh-amin.php">Our Approach</a></li>
-                        <li><a href="/contact.php">Contact Us</a></li>
+                        <li><a href="/dr-ritesh-amin">About Dr. Amin</a></li>
+                        <li><a href="/dr-ritesh-amin">Our Approach</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-links">
                     <h4 class="footer-heading">Resources</h4>
                     <ul>
-                        <li><a href="/insurance.php">Insurance & Financing</a></li>
-                        <li><a href="/faq.php">Patient FAQs</a></li>
-                        <li><a href="/contact.php">Physician Referral</a></li>
-                        <li><a href="/reviews.php">Patient Testimonials</a></li>
+                        <li><a href="/insurance">Insurance & Financing</a></li>
+                        <li><a href="/faq">Patient FAQs</a></li>
+                        <li><a href="/contact">Physician Referral</a></li>
+                        <li><a href="/reviews">Patient Testimonials</a></li>
                     </ul>
                 </div>
             </div>
@@ -105,7 +105,7 @@
                             <iframe src="<?= htmlspecialchars($map_src) ?>" width="100%" height="100%" style="border:0; border-radius: 0.75rem;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                         <div class="text-white/80 text-sm text-center leading-relaxed">
-                            <strong class="text-white block mb-1"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> - Psychiatrist & TMS Therapy</strong>
+                            <strong class="text-white block mb-1"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> - Psychiatrist & TMS Therapy</strong>
                             35-37 Progress St, Suite AA5<br>
                             Edison, NJ 08820
                         </div>
@@ -118,7 +118,7 @@
                             <iframe src="https://maps.google.com/maps?q=Dr.+Ritesh+Amin+-+Neurologist+%26+TMS+Therapy,+3086+NJ-27+%2310,+Kendall+Park,+NJ+08824&t=&z=14&ie=UTF8&iwloc=B&output=embed" width="100%" height="100%" style="border:0; border-radius: 0.75rem;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                         <div class="text-white/80 text-sm text-center leading-relaxed">
-                            <strong class="text-white block mb-1"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> - Neurologist & TMS Therapy</strong>
+                            <strong class="text-white block mb-1"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> - Neurologist & TMS Therapy</strong>
                             3086 NJ-27 #10<br>
                             Kendall Park, NJ 08824, USA
                         </div>
@@ -129,13 +129,13 @@
             <!-- Bottom Footer bar with Socials -->
             <div class="footer-bottom">
                 <div class="footer-copyright">
-                    <p>&copy; <?= date("Y"); ?> <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>, MD. All Rights Reserved. Not acting as a substitute for medical advice.</p>
+                    <p>&copy; <?= date("Y"); ?> <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>, MD. All Rights Reserved. Not acting as a substitute for medical advice.</p>
                 </div>
                 <div class="footer-legal-links flex flex-wrap gap-4 text-white/60 text-sm mt-4 md:mt-0">
-                    <a href="/privacy-policy.php" class="hover:text-gold transition-colors">Privacy Policy</a>
-                    <a href="/terms.php" class="hover:text-gold transition-colors">Terms of Service</a>
-                    <a href="/privacy-policy.php" class="hover:text-gold transition-colors">HIPAA Notice</a>
-                    <a href="/contact.php" class="hover:text-gold transition-colors">Accessibility</a>
+                    <a href="/privacy-policy" class="hover:text-gold transition-colors">Privacy Policy</a>
+                    <a href="/terms" class="hover:text-gold transition-colors">Terms of Service</a>
+                    <a href="/privacy-policy" class="hover:text-gold transition-colors">HIPAA Notice</a>
+                    <a href="/contact" class="hover:text-gold transition-colors">Accessibility</a>
                     <a href="#" class="kt-consent-open hover:text-gold transition-colors">Privacy Choices</a>
                 </div>
             </div>

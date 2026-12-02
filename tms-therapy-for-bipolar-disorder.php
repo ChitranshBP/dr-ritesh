@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Bipolar Depression in New Jersey';
-$ai_summary_answer = '<strong>TMS Therapy for Bipolar Depression in New Jersey</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy for Bipolar Depression in New Jersey</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy for Bipolar Depression in New Jersey',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
