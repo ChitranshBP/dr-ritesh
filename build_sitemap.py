@@ -1,119 +1,109 @@
+#!/usr/bin/env python3
+"""Build sitemap.xml with exactly the live, indexable, self-canonical URLs.
+
+A .php file is listed only if:
+  - no unconditional .htaccess RewriteRule 404s or 301s its clean URL,
+  - it renders (php-cli) without a noindex robots meta,
+  - its rendered canonical equals its own clean URL.
+lastmod is the file's last git commit date (file mtime if uncommitted).
+
+Run from anywhere: python3 build_sitemap.py   (needs `php` and `git` on PATH)
+"""
 import os
-import glob
-from datetime import datetime
+import re
+import subprocess
+import sys
+from datetime import datetime, timezone
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://drriteshamin.com"
-TODAY = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%S+00:00")
+SKIP_DIRS = {".git", "node_modules", "assets", "css", "js", ".claude", ".vscode"}
 
-# Excluded scripts, templates and partials
-EXCLUDED_FILES = {
-    "header.php", "footer.php", "_locations-tab.php", "_reviews-partial.php",
-    "service-template.php", "generate_locations.py", "generate_pages.py",
-    "generate_seo_pages.py", "build_sitemap.py", "apply_changes.py",
-    "apply_internal_links.php", "apply_internal_links.py", "copy_images.py",
-    "fix_colors.py", "make_unique_content.py", "move_about.py",
-    "reorder_sections.py", "test_accordion.js", "webhook.php"
-}
 
-urls = []
-
-# Helper to add URL with priority and changefreq
-def add_url(path, priority="0.80", changefreq="weekly"):
-    clean = path.replace("\\", "/")
-    if clean.endswith(".php"):
-        clean = clean[:-4]
-    if clean.endswith("/index"):
-        clean = clean[:-6]
-    if not clean.startswith("/"):
-        clean = "/" + clean
-    if clean == "/index" or clean == "":
-        clean = "/"
-    
-    full_loc = DOMAIN + (clean if clean != "/" else "/")
-    # Prevent duplicate
-    if any(u["loc"] == full_loc for u in urls):
-        return
-        
-    urls.append({
-        "loc": full_loc,
-        "lastmod": TODAY,
-        "changefreq": changefreq,
-        "priority": priority
-    })
-
-# 1. Root level pages
-add_url("/", "1.00", "daily")
-add_url("/dr-ritesh-amin", "0.90", "weekly")
-add_url("/dr-nalin-ranasinghe", "0.85", "weekly")
-add_url("/psychiatry-tms-therapy", "0.90", "weekly")
-add_url("/neurology-tms-therapy", "0.90", "weekly")
-add_url("/what-is-spravato", "0.90", "weekly")
-add_url("/what-is-ketamine-therapy", "0.90", "weekly")
-add_url("/insurance", "0.85", "weekly")
-add_url("/faq", "0.85", "weekly")
-add_url("/reviews", "0.85", "weekly")
-add_url("/contact", "0.90", "weekly")
-add_url("/medical-management", "0.80", "monthly")
-add_url("/nad-plus", "0.80", "monthly")
-add_url("/privacy-policy", "0.50", "yearly")
-add_url("/terms", "0.50", "yearly")
-
-# 2. Psychiatry Silo
-for f in sorted(os.listdir(os.path.join(BASE_DIR, "psychiatry"))):
-    if f.endswith(".php") and f not in EXCLUDED_FILES:
-        add_url(f"/psychiatry/{f}", "0.85", "weekly")
-
-# 3. Neurology Silo
-for f in sorted(os.listdir(os.path.join(BASE_DIR, "neurology"))):
-    if f.endswith(".php") and f not in EXCLUDED_FILES:
-        add_url(f"/neurology/{f}", "0.85", "weekly")
-
-# 4. Areas We Serve (Existing 23 locations)
-for f in sorted(os.listdir(os.path.join(BASE_DIR, "areas-we-serve"))):
-    if f.endswith(".php") and f not in EXCLUDED_FILES:
-        add_url(f"/areas-we-serve/{f}", "0.80", "weekly")
-
-# 5. Blog Posts
-for f in sorted(os.listdir(os.path.join(BASE_DIR, "blog"))):
-    if f.endswith(".php") and f not in EXCLUDED_FILES and not f.startswith("generate-") and not f.startswith("thumbnail-"):
-        if f == "blog-post-template.php":
+def htaccess_rules():
+    """Unconditional RewriteRules that 404 or redirect (R= flag)."""
+    rules, prev = [], ""
+    for line in open(os.path.join(ROOT, ".htaccess"), encoding="utf-8"):
+        s = line.strip()
+        if not s or s.startswith("#"):
             continue
-        add_url(f"/blog/{f}", "0.75", "weekly")
+        m = re.match(r"RewriteRule\s+(\S+)\s+(\S+)\s+\[([^\]]*)\]", s)
+        if m and "R=" in m.group(3) and not prev.startswith("RewriteCond"):
+            rules.append(re.compile(m.group(1)))
+        prev = s
+    return rules
 
-# 6. All newly generated 59 backend SEO Landing Pages
-for f in sorted(os.listdir(BASE_DIR)):
-    if f.endswith(".php") and f not in EXCLUDED_FILES:
-        # Check if already added
-        clean = "/" + f[:-4]
-        if f == "tms-therapy-near-me.php":
-            add_url(clean, "0.95", "daily")
-        elif not any(u["loc"] == DOMAIN + clean for u in urls):
-            add_url(clean, "0.80", "weekly")
 
-# Build XML
-xml_lines = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-    '        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"',
-    '        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9',
-    '        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">'
-]
+def clean_path(rel):
+    p = rel[:-4]  # drop .php
+    if p == "index":
+        return "/"
+    if p.endswith("/index"):
+        return "/" + p[:-5]
+    return "/" + p
 
-for u in urls:
-    xml_lines.append("  <url>")
-    xml_lines.append(f"    <loc>{u['loc']}</loc>")
-    xml_lines.append(f"    <lastmod>{u['lastmod']}</lastmod>")
-    xml_lines.append(f"    <changefreq>{u['changefreq']}</changefreq>")
-    xml_lines.append(f"    <priority>{u['priority']}</priority>")
-    xml_lines.append("  </url>")
 
-xml_lines.append("</urlset>")
+def render(rel, path):
+    code = (
+        "$_SERVER['REQUEST_URI']=$argv[1];$_SERVER['HTTP_HOST']='drriteshamin.com';"
+        "$_SERVER['HTTPS']='on';$_SERVER['REQUEST_METHOD']='GET';"
+        "chdir(dirname($argv[2]));include $argv[2];"
+    )
+    r = subprocess.run(["php", "-d", "display_errors=0", "-r", code, path, os.path.join(ROOT, rel)],
+                       capture_output=True, text=True, timeout=60)
+    return r.stdout
 
-sitemap_content = "\n".join(xml_lines) + "\n"
 
-sitemap_path = os.path.join(BASE_DIR, "sitemap.xml")
-with open(sitemap_path, "w", encoding="utf-8") as f:
-    f.write(sitemap_content)
+def lastmod(rel):
+    out = subprocess.run(["git", "-C", ROOT, "log", "-1", "--format=%cI", "--", rel],
+                         capture_output=True, text=True).stdout.strip()
+    dirty = subprocess.run(["git", "-C", ROOT, "status", "--porcelain", "--", rel],
+                           capture_output=True, text=True).stdout.strip()
+    if out and not dirty:
+        return out
+    ts = os.path.getmtime(os.path.join(ROOT, rel))
+    return datetime.fromtimestamp(ts, timezone.utc).replace(microsecond=0).isoformat()
 
-print(f"Generated complete sitemap.xml with {len(urls)} URLs.")
+
+def main():
+    rules = htaccess_rules()
+    assert rules, "no RewriteRules parsed from .htaccess"
+    entries, skipped = [], []
+    for dirpath, dirnames, files in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        for f in files:
+            if not f.endswith(".php"):
+                continue
+            rel = os.path.relpath(os.path.join(dirpath, f), ROOT).replace(os.sep, "/")
+            path = clean_path(rel)
+            if any(r.search(path.lstrip("/")) or r.search(rel) for r in rules):
+                skipped.append((path, "htaccess"))
+                continue
+            html = render(rel, path)
+            if "<html" not in html.lower():
+                skipped.append((path, "not a page"))
+                continue
+            if re.search(r'<meta[^>]+name="robots"[^>]+noindex', html, re.I):
+                skipped.append((path, "noindex"))
+                continue
+            m = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', html, re.I)
+            if not m or m.group(1) != DOMAIN + path:
+                skipped.append((path, "canonical " + (m.group(1) if m else "missing")))
+                continue
+            entries.append((DOMAIN + path, lastmod(rel)))
+
+    entries.sort(key=lambda e: (e[0] != DOMAIN + "/", e[0]))
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, mod in entries:
+        lines += ["  <url>", f"    <loc>{loc}</loc>", f"    <lastmod>{mod}</lastmod>", "  </url>"]
+    lines.append("</urlset>")
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+    for path, why in sorted(skipped):
+        print(f"skip {path}: {why}", file=sys.stderr)
+    print(f"sitemap.xml: {len(entries)} URLs ({len(skipped)} skipped)")
+
+
+if __name__ == "__main__":
+    main()
