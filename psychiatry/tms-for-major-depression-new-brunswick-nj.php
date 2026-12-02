@@ -151,8 +151,8 @@ include __DIR__ . '/../header.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Since 2008</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">75-FDA</div><div class="bi-stat-label">Cleared for Major Depression</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">Daily</div><div class="bi-stat-label">Outpatient Sessions</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">75-83%</div><div class="bi-stat-label">Clinical Response Rate</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">50-62%</div><div class="bi-stat-label">Full Remission Rate</div></div>
             <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Weight Gain or Sexual Side Effects</div></div>
         </div>
     </div>

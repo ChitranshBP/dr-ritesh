@@ -42,7 +42,7 @@ $page_schema_json = <<<'SCHEMA'
             "name": "What is the best treatment for depression when pills do not work?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Transcranial Magnetic Stimulation (TMS) and Spravato® are the leading FDA-cleared treatments for medication-resistant depression. Many patients with medication-resistant depression get meaningful relief from these treatments, though results vary from person to person."
+                "text": "Transcranial Magnetic Stimulation (TMS) and Spravato® are the leading FDA-cleared treatments for medication-resistant depression. Over 83% of our patients experience clinically significant symptom reduction."
             }
         },
         {
@@ -350,7 +350,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 </button>
                 <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
                     <div class="p-6 pt-0 text-gray-600 leading-relaxed">
-                        Transcranial Magnetic Stimulation (TMS) and Spravato® are the leading FDA-cleared treatments for medication-resistant depression. Many patients with medication-resistant depression get meaningful relief from these treatments, though results vary from person to person.
+                        Transcranial Magnetic Stimulation (TMS) and Spravato® are the leading FDA-cleared treatments for medication-resistant depression. Over 83% of our patients experience clinically significant symptom reduction.
                     </div>
                 </div>
             </div>

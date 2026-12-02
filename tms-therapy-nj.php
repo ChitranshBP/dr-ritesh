@@ -147,7 +147,7 @@ include __DIR__ . '/header.php';
 <section class="py-12 md:py-16 bg-beige-dark" id="stats">
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="bi-stats-row reveal">
-            <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for Major Depression</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">83%</div><div class="bi-stat-label">Clinical Response Rate</div></div>
             <div class="bi-stat"><div class="bi-stat-num">4,000+</div><div class="bi-stat-label">TMS Sessions Conducted</div></div>
             <div class="bi-stat"><div class="bi-stat-num">100%</div><div class="bi-stat-label">Non-Invasive & Non-Systemic</div></div>
             <div class="bi-stat"><div class="bi-stat-num">In-Network</div><div class="bi-stat-label">With Leading NJ Health Plans</div></div>

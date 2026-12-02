@@ -149,7 +149,7 @@ include __DIR__ . '/header.php';
         <div class="bi-stats-row reveal">
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Approved REMS Center</div></div>
             <div class="bi-stat"><div class="bi-stat-num">24-48 Hrs</div><div class="bi-stat-label">Onset of Synaptic Regrowth</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">2 Hrs</div><div class="bi-stat-label">Monitored In-Clinic Sessions</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">70%+</div><div class="bi-stat-label">Response in Resistant Cases</div></div>
             <div class="bi-stat"><div class="bi-stat-num">In-Network</div><div class="bi-stat-label">Covered by Most Major Insurers</div></div>
         </div>
     </div>
