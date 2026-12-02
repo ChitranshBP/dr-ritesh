@@ -2,17 +2,17 @@
 ob_start();
 // Default values if not set before including header.php
 $page_title = $page_title ?? 'Advanced TMS Therapy in NJ | Dr. Ritesh Amin';
-$page_desc = $page_desc ?? 'Dr. Ritesh Amin offers FDA-cleared TMS Therapy, Spravato, and psychiatric care in Edison, NJ. Drug-free relief for depression, OCD, and anxiety.';
+$page_desc = $page_desc ?? $page_description ?? 'Dr. Ritesh Amin offers FDA-cleared TMS Therapy, Spravato, and psychiatric care in Edison, NJ. Drug-free relief for depression, OCD, and anxiety.';
 $body_class = $body_class ?? 'bg-beige';
 $extra_css = $extra_css ?? '';
 $noindex = $noindex ?? false;
 $page_type = $page_type ?? 'website';
-$og_image = $og_image ?? 'https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png';
+$og_image = $og_image ?? (!empty($hero_image) && $hero_image[0] === '/' ? 'https://drriteshamin.com' . $hero_image : 'https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png');
 
 // Dynamic canonical URL calculation
-$request_uri = $_SERVER['REQUEST_URI'] ?? '/';
-$clean_uri = preg_replace('/\.php(\?.*)?$/', '$1', $request_uri);
-$clean_uri = preg_replace('/\/index$/', '/', $clean_uri);
+$request_uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+$clean_uri = preg_replace('/\.php$/', '', $request_uri);
+$clean_uri = preg_replace('/(^|\/)index$/', '$1', $clean_uri);
 $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_uri, '/') === 0 ? $clean_uri : '/' . $clean_uri));
 ?>
 <!DOCTYPE html>
@@ -301,7 +301,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </a>
                     <div class="dropdown-content">
-                        <a href="/dr-ritesh-amin.php">
+                        <a href="/dr-ritesh-amin">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
                             <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Psychiatry &amp; TMS</span></span>
                         </a>
@@ -309,7 +309,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
                             <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Neurology &amp; TMS</span></span>
                         </a>
-                        <a href="/dr-nalin-ranasinghe.php">
+                        <a href="/dr-nalin-ranasinghe">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
                             <span class="dd-label">Dr. Nalin E. Ranasinghe<span class="dd-label-sub">MD &middot; Emergency &amp; General Medicine</span></span>
                         </a>
@@ -330,7 +330,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             <h3 class="mega-feature-title">Advanced TMS<br>Therapy</h3>
                             <p class="mega-feature-desc">Non-invasive brain stimulation tailored by Dr. Amin for
                                 neurological &amp; psychiatry conditions.</p>
-                            <a href="/neurology-tms-therapy.php" class="mega-feature-cta">
+                            <a href="/neurology-tms-therapy" class="mega-feature-cta">
                                 Explore All →
                             </a>
                         </div>
@@ -347,17 +347,17 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                 </span>
                                 <span class="mega-heading">Psychiatry TMS</span>
                             </div>
-                            <a href="/psychiatry-tms-therapy.php" class="mega-link-overview">
+                            <a href="/psychiatry-tms-therapy" class="mega-link-overview">
                                 Therapy Overview
                             </a>
-                            <a href="/psychiatry/tms-for-major-depression.php">Major Depression</a>
-                            <a href="/psychiatry/tms-for-treatment-resistant-depression.php">Treatment-Resistant</a>
-                            <a href="/psychiatry/tms-for-generalized-anxiety.php">Generalized Anxiety</a>
-                            <a href="/psychiatry/tms-for-ptsd.php">PTSD</a>
-                            <a href="/psychiatry/tms-for-ocd.php">OCD</a>
-                            <a href="/psychiatry/tms-for-panic-disorder.php">Panic Disorder</a>
-                            <a href="/psychiatry/tms-for-bipolar-depression.php">Bipolar Depression</a>
-                            <a href="/psychiatry/tms-for-adhd.php">ADHD</a>
+                            <a href="/psychiatry/tms-for-major-depression">Major Depression</a>
+                            <a href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a>
+                            <a href="/psychiatry/tms-for-generalized-anxiety">Generalized Anxiety</a>
+                            <a href="/psychiatry/tms-for-ptsd">PTSD</a>
+                            <a href="/psychiatry/tms-for-ocd">OCD</a>
+                            <a href="/psychiatry/tms-for-panic-disorder">Panic Disorder</a>
+                            <a href="/psychiatry/tms-for-bipolar-depression">Bipolar Depression</a>
+                            <a href="/psychiatry/tms-for-adhd">ADHD</a>
                         </div>
 
                         <!-- Neurology Column -->
@@ -371,19 +371,19 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                 </span>
                                 <span class="mega-heading">Neurology TMS</span>
                             </div>
-                            <a href="/neurology-tms-therapy.php" class="mega-link-overview">
+                            <a href="/neurology-tms-therapy" class="mega-link-overview">
                                 Therapy Overview
                             </a>
-                            <a href="/neurology/tms-for-brain-injury-trauma.php">Brain Injury &amp; Trauma</a>
-                            <a href="/neurology/tms-for-movement-disorders.php">Movement Disorders</a>
-                            <a href="/neurology/tms-for-stroke-recovery.php">Stroke Recovery</a>
-                            <a href="/neurology/tms-for-parkinsons-symptoms.php">Parkinson's Symptoms</a>
-                            <a href="/neurology/tms-for-alzheimers-dementia.php">Alzheimer's &amp; Dementia</a>
-                            <a href="/neurology/tms-for-migraine.php">Chronic Migraine</a>
-                            <a href="/neurology/tms-for-neuropathic-pain.php">Neuropathic Pain</a>
-                            <a href="/neurology/tms-for-fibromyalgia.php">Fibromyalgia</a>
-                            <a href="/neurology/tms-for-huntingtons-disease.php">Huntington's Disease</a>
-                            <a href="/neurology/tms-for-fibromuscular-dysplasia.php">Fibromuscular Dysplasia</a>
+                            <a href="/neurology/tms-for-brain-injury-trauma">Brain Injury &amp; Trauma</a>
+                            <a href="/neurology/tms-for-movement-disorders">Movement Disorders</a>
+                            <a href="/neurology/tms-for-stroke-recovery">Stroke Recovery</a>
+                            <a href="/neurology/tms-for-parkinsons-symptoms">Parkinson's Symptoms</a>
+                            <a href="/neurology/tms-for-alzheimers-dementia">Alzheimer's &amp; Dementia</a>
+                            <a href="/neurology/tms-for-migraine">Chronic Migraine</a>
+                            <a href="/neurology/tms-for-neuropathic-pain">Neuropathic Pain</a>
+                            <a href="/neurology/tms-for-fibromyalgia">Fibromyalgia</a>
+                            <a href="/neurology/tms-for-huntingtons-disease">Huntington's Disease</a>
+                            <a href="/neurology/tms-for-fibromuscular-dysplasia">Fibromuscular Dysplasia</a>
                         </div>
 
                         <!-- Other Treatments Column -->
@@ -397,22 +397,22 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                 </span>
                                 <span class="mega-heading">Other Treatments</span>
                             </div>
-                            <a href="/what-is-spravato.php" class="mega-treatment-card">
+                            <a href="/what-is-spravato" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Spravato (Esketamine)</span>
                                 <span class="mega-treatment-desc">FDA-approved nasal spray for treatment-resistant
                                     depression.</span>
                             </a>
-                            <a href="/what-is-ketamine-therapy.php" class="mega-treatment-card">
+                            <a href="/what-is-ketamine-therapy" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Ketamine Therapy</span>
                                 <span class="mega-treatment-desc">Rapid-relief IV infusions for severe depression &amp;
                                     mood disorders.</span>
                             </a>
-                            <a href="/medical-management.php" class="mega-treatment-card">
+                            <a href="/medical-management" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Medication Management</span>
                                 <span class="mega-treatment-desc">Personalized psychiatric medication plans with ongoing
                                     monitoring.</span>
                             </a>
-                            <a href="/nad-plus.php" class="mega-treatment-card">
+                            <a href="/nad-plus" class="mega-treatment-card">
                                 <span class="mega-treatment-title">NAD+ Therapy</span>
                                 <span class="mega-treatment-desc">Physician-supervised infusions for cellular energy
                                     &amp; brain health.</span>
@@ -429,17 +429,17 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </a>
                     <div class="dropdown-content">
-                        <a href="/reviews.php">
+                        <a href="/reviews">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
                             <span class="dd-label">Patient Testimonials<span class="dd-label-sub">Real stories from our patients</span></span>
                         </a>
-                        <a href="/faq.php">
+                        <a href="/faq">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                             <span class="dd-label">FAQs<span class="dd-label-sub">Common TMS questions answered</span></span>
                         </a>
-                        <a href="/insurance.php">
+                        <a href="/insurance">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                     <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
@@ -454,7 +454,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
                             <span class="dd-label">Wellness Blog<span class="dd-label-sub">Mental health &amp; TMS insights</span></span>
                         </a>
-                        <a href="/areas-we-serve/tms-therapy-edison-nj.php">
+                        <a href="/areas-we-serve/tms-therapy-edison-nj">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
                             <span class="dd-label">Areas We Serve<span class="dd-label-sub">TMS therapy near you</span></span>
@@ -466,7 +466,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                         <span>(732) 379-1797</span>
                     </a>
-                    <a href="/contact.php" class="btn btn-primary btn-sm nav-cta">Schedule a Consultation</a>
+                    <a href="/contact" class="btn btn-primary btn-sm nav-cta">Schedule a Consultation</a>
                 </div>
             </div>
 
@@ -493,9 +493,9 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </button>
                     <div class="accordion-panel">
-                        <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>
+                        <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>
                         <a href="/neurologist-kendall-park-nj/">Dr. Ritesh Amin, Neurology &amp; TMS</a>
-                        <a href="/dr-nalin-ranasinghe.php">Dr. Nalin E. Ranasinghe</a>
+                        <a href="/dr-nalin-ranasinghe">Dr. Nalin E. Ranasinghe</a>
                     </div>
                 </div>
 
@@ -511,37 +511,37 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     <div class="accordion-panel">
                         <div class="mobile-sub-group">
                             <span class="sub-group-title">Psychiatry TMS</span>
-                            <a href="/psychiatry-tms-therapy.php">Therapy Overview</a>
-                            <a href="/psychiatry/tms-for-major-depression.php">Major Depression</a>
+                            <a href="/psychiatry-tms-therapy">Therapy Overview</a>
+                            <a href="/psychiatry/tms-for-major-depression">Major Depression</a>
                             <a
-                                href="/psychiatry/tms-for-treatment-resistant-depression.php">Treatment-Resistant</a>
-                            <a href="/psychiatry/tms-for-generalized-anxiety.php">Generalized Anxiety</a>
-                            <a href="/psychiatry/tms-for-ptsd.php">PTSD</a>
-                            <a href="/psychiatry/tms-for-ocd.php">OCD</a>
-                            <a href="/psychiatry/tms-for-panic-disorder.php">Panic Disorder</a>
-                            <a href="/psychiatry/tms-for-bipolar-depression.php">Bipolar Depression</a>
-                            <a href="/psychiatry/tms-for-adhd.php">ADHD</a>
+                                href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a>
+                            <a href="/psychiatry/tms-for-generalized-anxiety">Generalized Anxiety</a>
+                            <a href="/psychiatry/tms-for-ptsd">PTSD</a>
+                            <a href="/psychiatry/tms-for-ocd">OCD</a>
+                            <a href="/psychiatry/tms-for-panic-disorder">Panic Disorder</a>
+                            <a href="/psychiatry/tms-for-bipolar-depression">Bipolar Depression</a>
+                            <a href="/psychiatry/tms-for-adhd">ADHD</a>
                         </div>
                         <div class="mobile-sub-group">
                             <span class="sub-group-title">Neurology TMS</span>
-                            <a href="/neurology-tms-therapy.php">Therapy Overview</a>
-                            <a href="/neurology/tms-for-brain-injury-trauma.php">Traumatic Brain Injury</a>
-                            <a href="/neurology/tms-for-movement-disorders.php">Movement Disorders</a>
-                            <a href="/neurology/tms-for-stroke-recovery.php">Stroke Recovery</a>
-                            <a href="/neurology/tms-for-parkinsons-symptoms.php">Parkinson's Symptoms</a>
-                            <a href="/neurology/tms-for-alzheimers-dementia.php">Alzheimer's & Dementia</a>
-                            <a href="/neurology/tms-for-migraine.php">Chronic Migraine</a>
-                            <a href="/neurology/tms-for-neuropathic-pain.php">Neuropathic Pain</a>
-                            <a href="/neurology/tms-for-fibromyalgia.php">Fibromyalgia</a>
-                            <a href="/neurology/tms-for-huntingtons-disease.php">Huntington's Disease</a>
-                            <a href="/neurology/tms-for-fibromuscular-dysplasia.php">Fibromuscular Dysplasia</a>
+                            <a href="/neurology-tms-therapy">Therapy Overview</a>
+                            <a href="/neurology/tms-for-brain-injury-trauma">Traumatic Brain Injury</a>
+                            <a href="/neurology/tms-for-movement-disorders">Movement Disorders</a>
+                            <a href="/neurology/tms-for-stroke-recovery">Stroke Recovery</a>
+                            <a href="/neurology/tms-for-parkinsons-symptoms">Parkinson's Symptoms</a>
+                            <a href="/neurology/tms-for-alzheimers-dementia">Alzheimer's & Dementia</a>
+                            <a href="/neurology/tms-for-migraine">Chronic Migraine</a>
+                            <a href="/neurology/tms-for-neuropathic-pain">Neuropathic Pain</a>
+                            <a href="/neurology/tms-for-fibromyalgia">Fibromyalgia</a>
+                            <a href="/neurology/tms-for-huntingtons-disease">Huntington's Disease</a>
+                            <a href="/neurology/tms-for-fibromuscular-dysplasia">Fibromuscular Dysplasia</a>
                         </div>
                         <div class="mobile-sub-group">
                             <span class="sub-group-title">Innovative Treatments</span>
-                            <a href="/what-is-spravato.php">Spravato (Esketamine)</a>
-                            <a href="/what-is-ketamine-therapy.php">Ketamine Therapy</a>
-                            <a href="/medical-management.php">Medication Management</a>
-                            <a href="/nad-plus.php">NAD+ Therapy</a>
+                            <a href="/what-is-spravato">Spravato (Esketamine)</a>
+                            <a href="/what-is-ketamine-therapy">Ketamine Therapy</a>
+                            <a href="/medical-management">Medication Management</a>
+                            <a href="/nad-plus">NAD+ Therapy</a>
                         </div>
                     </div>
                 </div>
@@ -556,19 +556,19 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </button>
                     <div class="accordion-panel">
-                        <a href="/reviews.php">Patient Testimonials</a>
-                        <a href="/faq.php">Patient FAQs</a>
-                        <a href="/insurance.php">Insurance & Financing</a>
+                        <a href="/reviews">Patient Testimonials</a>
+                        <a href="/faq">Patient FAQs</a>
+                        <a href="/insurance">Insurance & Financing</a>
                         <a href="/blog/">Wellness Blog</a>
-                        <a href="/areas-we-serve/tms-therapy-edison-nj.php">Areas We Serve</a>
+                        <a href="/areas-we-serve/tms-therapy-edison-nj">Areas We Serve</a>
                     </div>
                 </div>
 
-                <a href="/contact.php" class="mobile-link">Contact</a>
+                <a href="/contact" class="mobile-link">Contact</a>
             </div>
 
             <div class="mobile-nav-cta flex flex-col gap-3">
-                <a href="/contact.php" class="btn btn-primary w-full">Verify Insurance &amp; Book Consultation</a>
+                <a href="/contact" class="btn btn-primary w-full">Verify Insurance &amp; Book Consultation</a>
                 <a href="tel:+17323791797" class="btn-call-solid w-full py-3.5 px-6">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                     <span>Call (732) 379-1797</span>

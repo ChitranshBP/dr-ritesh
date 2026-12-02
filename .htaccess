@@ -26,6 +26,20 @@ AddDefaultCharset UTF-8
     RewriteCond %{HTTP:X-Forwarded-Proto} !=https
     RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
+    # Never serve build scripts, notes, test output or editor config
+    RewriteRule (^|/)\.(claude|vscode|idea)(/|$) - [R=404,L]
+    RewriteRule \.(py|ods|md|csv|toml|sh|bak|log|sql)$ - [R=404,L]
+    RewriteRule ^[^/]+\.js$ - [R=404,L]
+    RewriteRule ^(test|output|test_output)\.html$ - [R=404,L]
+    RewriteRule ^(router|service-template|apply_internal_links|header|footer|_[^/]*)(\.php)?$ - [R=404,L]
+    RewriteRule ^blog/(blog-post-template|generate-thumbnail|generate-good-candidate-thumbnail|thumbnail-good-candidate)(\.php)?$ - [R=404,L]
+
+    # Retired / duplicate URLs (301 to the page that replaced them)
+    RewriteRule ^index2(\.php)?$ / [R=301,L]
+    RewriteRule ^tms-therapy-edison-nj(\.php)?/?$ /areas-we-serve/tms-therapy-edison-nj [R=301,L]
+    RewriteRule ^blog/does-tms-work-for-bipolar-disorder(\.php)?/?$ /blog/does-tms-therapy-work-for-bipolar-disorder [R=301,L]
+    RewriteRule ^psychiatry/tms-tms-therapy(\.php)?/?$ /psychiatry-tms-therapy [R=301,L]
+
     # Redirect /index, /index.php, and any /subdir/index or /subdir/index.php to / or /subdir/
     RewriteCond %{THE_REQUEST} \s/+(.*/)?index(?:\.php)?[\s?] [NC]
     RewriteRule ^ /%1 [R=301,L]

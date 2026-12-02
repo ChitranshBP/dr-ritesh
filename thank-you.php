@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'Thank You | Dr. Ritesh Amin – Psychiatry & TMS in Edison, NJ';
 $page_desc = 'Thank you for reaching out to Dr. Ritesh Amin. We will be in touch within 24 hours.';
 $body_class = 'bg-beige font-sans';
