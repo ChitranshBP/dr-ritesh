@@ -238,6 +238,14 @@ $content = <<<'HTML'
     Explore our integrated approach to <a href="/tms-for-depression">TMS therapy for depression and anxiety</a> and <a href="/tms-for-severe-anxiety">TMS for severe anxiety</a>.
 </p>
 
+<h2 id="can-it-make-anxiety-worse">Can TMS Make Anxiety Worse?</h2>
+<p>
+    Some people notice a temporary change in anxiety during the first sessions, often from the tapping sensation and the newness of the routine. This usually settles as treatment goes on. If it doesn't, tell your technician or Dr. Amin, who can adjust the protocol.
+</p>
+<p>
+    It also helps to keep expectations realistic. TMS is not FDA-cleared for anxiety disorders on their own, results vary from person to person, and a course takes several weeks. That is why every plan starts with a personal evaluation. If depression and anxiety come together, see our page on <a href="/tms-for-anxious-depression-nj">TMS for anxious depression</a>.
+</p>
+
 <h2 id="next-step-consultation">Next Steps: Scheduling Your Clinical TMS Consultation</h2>
 <p>
     Selecting a qualified psychiatric physician ensures proper protocol selection and superior clinical outcomes. At our Edison, NJ practice, patients receive comprehensive, physician-guided care:

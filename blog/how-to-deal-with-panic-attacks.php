@@ -152,7 +152,7 @@ $content = <<<'HTML'
     When traditional medications (such as SSRIs or benzodiazepines) fail to deliver relief, or when side effects like fatigue, weight gain, or emotional blunting become intolerable, advanced neuromodulation offers groundbreaking hope.
 </p>
 <p>
-    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive, drug-free therapy that uses targeted magnetic pulses to stimulate and rebalance neural circuits in the brain. While widely recognized for treatment-resistant depression, growing clinical research and clinical practice demonstrate how <a href="/blog/does-tms-help-with-anxiety">TMS helps relieve severe anxiety and panic disorder</a>.
+    <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive, drug-free therapy that uses targeted magnetic pulses to stimulate and rebalance neural circuits in the brain. While widely recognized for treatment-resistant depression, growing clinical research and clinical practice demonstrate how <a href="/blog/does-tms-therapy-work-for-anxiety">TMS helps relieve severe anxiety and panic disorder</a>.
 </p>
 
 <h3 id="how-tms-works-brain">How TMS Targets the Neurological Basis of Panic</h3>

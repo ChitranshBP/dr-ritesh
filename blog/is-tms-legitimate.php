@@ -111,7 +111,7 @@ $content = <<<'HTML'
     Coverage requires documenting medical necessity, which typically means showing that standard medications and psychotherapy have failed to provide relief. If you are wondering about the authorization process, you can read our complete guide on <a href="/blog/how-much-does-tms-cost-with-insurance">how much does TMS cost with insurance</a> to understand criteria and coverage.
 </p>
 <p>
-    Furthermore, many clinics explore its secondary benefits for co-occurring symptoms, such as <a href="/blog/does-tms-help-with-anxiety">whether TMS helps with anxiety disorders</a> or PTSD.
+    Furthermore, many clinics explore its secondary benefits for co-occurring symptoms, such as <a href="/blog/does-tms-therapy-work-for-anxiety">whether TMS helps with anxiety disorders</a> or PTSD.
 </p>
 
 <h2 id="why-choose-dr-amin">Choosing a Board-Certified Specialist for TMS in Edison, NJ</h2>

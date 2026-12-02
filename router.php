@@ -13,7 +13,7 @@ if ($uri === '/' || $uri === '') {
 
 // If directory, check for index.php
 if (is_dir($file)) {
-    $index = rtrim($file, '/') . '/';
+    $index = rtrim($file, '/') . '/index.php';
     if (file_exists($index)) {
         chdir(dirname($index));
         require $index;

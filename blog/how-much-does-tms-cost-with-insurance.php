@@ -94,7 +94,7 @@ $content = <<<'HTML'
 
 <h2 id="why-choose-dr-amin">Why Choose Dr. Ritesh Amin for TMS in Edison, NJ?</h2>
 <p>
-    At our Edison, NJ clinic, we believe that financial concerns should not stand in the way of life-changing mental health care. By exploring both TMS and <a href="/blog/does-tms-help-with-anxiety">whether TMS helps with anxiety</a>, we focus on a holistic approach to your brain health.
+    At our Edison, NJ clinic, we believe that financial concerns should not stand in the way of life-changing mental health care. By exploring both TMS and <a href="/blog/does-tms-therapy-work-for-anxiety">whether TMS helps with anxiety</a>, we focus on a holistic approach to your brain health.
 </p>
 <ul>
     <li>In-network with many major insurance providers.</li>

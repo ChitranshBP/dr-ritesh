@@ -170,7 +170,7 @@ $content = <<<'HTML'
 </p>
 <ul>
     <li><strong>Motor Threshold Recalibration:</strong> The resting motor threshold (rMT) is reassessed to ensure stimulation intensity remains therapeutic without overwhelming neural circuits.</li>
-    <li><strong>Target and Frequency Optimization:</strong> If high-frequency (10 Hz) left-sided stimulation induces temporary anxiety, Dr. Amin can incorporate low-frequency (1 Hz) inhibitory stimulation over the Right Prefrontal Cortex to calm anxious loops. Explore details in <a href="/blog/does-tms-help-with-anxiety">does TMS help with anxiety</a>.</li>
+    <li><strong>Target and Frequency Optimization:</strong> If high-frequency (10 Hz) left-sided stimulation induces temporary anxiety, Dr. Amin can incorporate low-frequency (1 Hz) inhibitory stimulation over the Right Prefrontal Cortex to calm anxious loops. Explore details in <a href="/blog/does-tms-therapy-work-for-anxiety">does TMS help with anxiety</a>.</li>
     <li><strong>Temporary Intensity Tapering:</strong> Lowering stimulation power slightly for two or three sessions allows sensitive neural pathways to acclimate comfortably.</li>
     <li><strong>Cognitive Support and Reassurance:</strong> Understanding that the dip is a predictable, temporary sign of brain plasticity eliminates fear and discourages premature discontinuation.</li>
 </ul>

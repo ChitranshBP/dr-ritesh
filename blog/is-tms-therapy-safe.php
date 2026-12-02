@@ -355,7 +355,7 @@ $content = <<<'HTML'
     If traditional antidepressants have caused intolerable side effects or failed to alleviate your depression, you do not have to remain stuck. Transcranial Magnetic Stimulation represents a proven, FDA-cleared, non-invasive therapeutic path with one of the cleanest safety profiles in modern medicine.
 </p>
 <p>
-    With zero systemic side effects, no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-help-with-anxiety">Does TMS Help with Anxiety?</a> to learn more.
+    With zero systemic side effects, no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-therapy-work-for-anxiety">Does TMS Help with Anxiety?</a> to learn more.
 </p>
 <p>
     Contact our team at <a href="/tms-therapy-near-me">Dr. Ritesh Amin's TMS Center in Edison, NJ</a> today to discuss your treatment goals and schedule your comprehensive safety assessment.

@@ -35,7 +35,7 @@ $KEYWORD_MAPPING = [
     "tms therapy candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy",
     "tms candidate" => "/blog/who-is-a-good-candidate-for-tms-therapy",
     "tms legitimate" => "/blog/is-tms-legitimate",
-    "tms anxiety" => "/blog/does-tms-help-with-anxiety",
+    "tms anxiety" => "/blog/does-tms-therapy-work-for-anxiety",
     "ocd age" => "/blog/can-ocd-get-worse-with-age"
 ];
 

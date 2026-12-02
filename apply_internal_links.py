@@ -40,7 +40,7 @@ KEYWORD_MAPPING = {
     "tms therapy candidate": "/blog/who-is-a-good-candidate-for-tms-therapy.php",
     "tms candidate": "/blog/who-is-a-good-candidate-for-tms-therapy.php",
     "tms legitimate": "/blog/is-tms-legitimate.php",
-    "tms anxiety": "/blog/does-tms-help-with-anxiety.php",
+    "tms anxiety": "/blog/does-tms-therapy-work-for-anxiety.php",
     "ocd age": "/blog/can-ocd-get-worse-with-age.php"
 }
 

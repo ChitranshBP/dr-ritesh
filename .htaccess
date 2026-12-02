@@ -39,6 +39,7 @@ AddDefaultCharset UTF-8
     RewriteRule ^tms-therapy-edison-nj(\.php)?/?$ /areas-we-serve/tms-therapy-edison-nj [R=301,L]
     RewriteRule ^blog/does-tms-work-for-bipolar-disorder(\.php)?/?$ /blog/does-tms-therapy-work-for-bipolar-disorder [R=301,L]
     RewriteRule ^psychiatry/tms-tms-therapy(\.php)?/?$ /psychiatry-tms-therapy [R=301,L]
+    RewriteRule ^blog/does-tms-help-with-anxiety(\.php)?/?$ /blog/does-tms-therapy-work-for-anxiety [R=301,L]
 
     # Redirect /index, /index.php, and any /subdir/index or /subdir/index.php to / or /subdir/
     RewriteCond %{THE_REQUEST} \s/+(.*/)?index(?:\.php)?[\s?] [NC]

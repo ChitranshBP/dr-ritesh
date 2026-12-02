@@ -250,16 +250,6 @@ $posts = [
         'read_time' => 5,
         'featured' => true,
     ],
-    [
-        'title' => 'Does TMS Help with Anxiety? A Complete Guide',
-        'date' => '2026-04-13',
-        'category' => 'TMS Therapy',
-        'excerpt' => 'Anxiety can feel overwhelming. If you’ve tried therapy or medications and still don’t feel like yourself, you may have come across Transcranial Magnetic Stimulation (TMS) as a treatment option.',
-        'image' => '/assets/images/blog-tms-anxiety.png',
-        'slug' => 'does-tms-help-with-anxiety',
-        'read_time' => 6,
-        'featured' => true,
-    ],
 ];
 
 // ─────────────────────────────────────────────
