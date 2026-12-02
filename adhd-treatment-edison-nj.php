@@ -1,6 +1,6 @@
 <?php
-$page_title = "ADHD Treatment & Therapy in Edison, NJ | Board-Certified ADHD Doctor";
-$page_desc  = "Specialized ADHD treatment and therapy in Edison, NJ and throughout New Jersey. Dr. Ritesh Amin provides diagnostic evaluations, focus optimization & non-drug care.";
+$page_title = 'ADHD Treatment & Therapy in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'Specialized ADHD treatment in Edison and Central NJ. Dr. Ritesh Amin provides diagnostic evaluations, focus support & non-drug care.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

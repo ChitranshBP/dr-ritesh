@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Middlesex County, NJ | Dr. Ritesh Amin \u2013 Edison Clinic";
+$page_title = 'TMS Therapy in Middlesex County, NJ | Dr. Ritesh Amin';
 $page_desc = "Looking for TMS therapy in Middlesex County, NJ? Dr. Ritesh Amin provides FDA-cleared brain stimulation for depression & OCD. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

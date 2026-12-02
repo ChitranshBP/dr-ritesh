@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Movement Disorders | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Advanced TMS therapy for Functional Neurological Disorders in Edison, NJ. Treating Functional Movement Disorder, FND, Psychogenic Movement Disorder, Functional Tremor, and Functional Dystonia.';
+$page_desc = 'Advanced TMS therapy for Functional Movement Disorders (FND), tremors, and dystonia in Edison, NJ with board-certified care.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

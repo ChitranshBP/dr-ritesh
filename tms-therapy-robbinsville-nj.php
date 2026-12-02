@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Robbinsville, NJ | Dr. Ritesh Amin \u2013 Psychiatry";
+$page_title = 'TMS Therapy in Robbinsville, NJ | Dr. Ritesh Amin';
 $page_desc = "FDA-cleared TMS therapy for Robbinsville, NJ residents. Effective, non-invasive depression relief. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

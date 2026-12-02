@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Brain Injury & Trauma near East Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Brain Injury & Trauma near East Brunswick, NJ (Middlesex County). Convenient care for East Brunswick residents at our nearby Kendall Park clinic (Approx. 8-10 miles (15-18 mins)). Call (732) 379-1797.';
+$page_title = 'TMS for Brain Injury & Trauma near East Brunswick, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS for Brain Injury & Trauma near East Brunswick, NJ. Expert care at our nearby Kendall Park clinic (8-10 mi). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

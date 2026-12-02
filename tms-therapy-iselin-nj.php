@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Iselin, NJ | Dr. Ritesh Amin \u2013 Brain Stimulation";
+$page_title = 'TMS Therapy in Iselin, NJ | Dr. Ritesh Amin, MD';
 $page_desc = "Discover FDA-cleared TMS therapy for Iselin, NJ patients. Non-invasive treatment for depression, OCD & anxiety. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

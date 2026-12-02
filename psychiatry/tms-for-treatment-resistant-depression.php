@@ -1,5 +1,5 @@
 <?php
-$page_title = 'TMS Therapy for Treatment-Resistant Depression | Dr. Ritesh Amin – Edison, NJ';
+$page_title = 'TMS for Treatment-Resistant Depression | Dr. Amin';
 $page_desc  = 'Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }

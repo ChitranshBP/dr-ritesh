@@ -107,7 +107,7 @@ $content = '
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = "$title | Dr. Amin";
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -309,7 +309,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="<?= htmlspecialchars($hero_alt ?? $title) ?>" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.82) 0%,rgba(11,25,44,.70) 50%,rgba(11,25,44,.90) 100%);"></div>
     </div>
     <?php else : ?>

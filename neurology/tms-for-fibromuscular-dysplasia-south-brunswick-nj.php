@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Fibromuscular Dysplasia near South Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Fibromuscular Dysplasia near South Brunswick, NJ (Middlesex County). Convenient care for South Brunswick residents at our nearby Kendall Park clinic (Local Township (2-8 mins)). Call (732) 379-1797.';
+$page_title = 'TMS for FMD near South Brunswick, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS for Fibromuscular Dysplasia near South Brunswick, NJ. Expert care at our nearby Kendall Park clinic (Local Township). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

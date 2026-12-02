@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Dr. Ritesh Amin | TMS Therapy Specialist | Psychiatrist in NJ';
-$page_desc = 'Dr. Ritesh Amin, ABPN certified psychiatrist, offers advanced TMS therapy, Spravato, and comprehensive mental health treatment in Edison, NJ for depression, anxiety, OCD, and more.';
+$page_desc = 'Dr. Ritesh Amin, ABPN psychiatrist, offers TMS therapy, Spravato, and mental health care in Edison, NJ for depression, anxiety & OCD.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Responsive override for section-title — kept here so it wins over the base rule above */

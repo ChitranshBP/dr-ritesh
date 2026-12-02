@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for Generalized Anxiety Disorder | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'FDA-cleared TMS therapy for anxious depression and Generalized Anxiety Disorder (GAD) in Edison, NJ. Calming the overactive mind without sedation or medication side effects.';
+$page_title = 'TMS for Generalized Anxiety | Dr. Ritesh Amin, NJ';
+$page_desc = 'FDA-cleared TMS therapy for anxious depression and Generalized Anxiety Disorder (GAD) in Edison, NJ without medication side effects.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

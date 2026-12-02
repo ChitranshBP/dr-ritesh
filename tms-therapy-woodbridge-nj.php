@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Woodbridge, NJ | Dr. Ritesh Amin \u2013 Psychiatrist";
+$page_title = 'TMS Therapy in Woodbridge, NJ | Dr. Ritesh Amin';
 $page_desc = "Advanced TMS therapy for depression and anxiety in Woodbridge, NJ. FDA-cleared, non-invasive brain stimulation with Dr. Ritesh Amin. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

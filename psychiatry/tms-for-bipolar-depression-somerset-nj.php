@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Bipolar Depression near Somerset, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Bipolar Depression near Somerset, NJ (Somerset County). Convenient care for Somerset residents at our nearby Kendall Park clinic (Approx. 5-7 miles (10-12 mins)). Call (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS for Bipolar Depression near Somerset, NJ. Expert care at our nearby Kendall Park clinic (5-7 mi). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

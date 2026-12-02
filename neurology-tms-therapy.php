@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'TMS Therapy for Neurological Disorders in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'Advanced, non-invasive Transcranial Magnetic Stimulation (TMS) therapy for complex neurological conditions including Stroke, Movement Disorders, and TBI in Edison, NJ.';
+$page_title = 'TMS Therapy for Neurology in Edison, NJ | Dr. Amin';
+$page_desc = 'Non-invasive Transcranial Magnetic Stimulation (TMS) therapy for Stroke, Movement Disorders, Migraine & TBI in Edison, NJ with Dr. Ritesh Amin.';
 
 // Hero Banner Data
 $eyebrow = 'Neurology & Brain Stimulation';

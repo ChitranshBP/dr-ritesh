@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Metuchen, NJ | Dr. Ritesh Amin \u2013 Board-Certified";
+$page_title = 'TMS Therapy in Metuchen, NJ | Dr. Ritesh Amin, MD';
 $page_desc = "Premier TMS therapy and psychiatric care for Metuchen, NJ residents. Medication-free depression and OCD treatment. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

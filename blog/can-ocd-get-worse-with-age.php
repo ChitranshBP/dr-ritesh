@@ -8,7 +8,7 @@ $category   = 'OCD';
 $date       = '2026-08-19';
 $author     = 'Dr. Ritesh Amin, MD';
 $hero_image = '/assets/images/blog-ocd-age.png';
-$excerpt    = 'Does Obsessive-Compulsive Disorder worsen as you get older? Explore how OCD progresses over a lifetime, the factors that trigger symptom changes, and why seeking treatment early makes a significant difference.';
+$excerpt    = 'Does OCD worsen with age? Explore how OCD progresses over a lifetime, common symptom triggers, and how early care with Dr. Amin helps.';
 $read_time  = 8;
 
 $content = '
@@ -96,7 +96,7 @@ $content = '
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = 'Can OCD Get Worse With Age? Causes & Care | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -298,7 +298,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Understanding how OCD progresses with age and treatment options" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.82) 0%,rgba(11,25,44,.70) 50%,rgba(11,25,44,.90) 100%);"></div>
     </div>
     <?php else : ?>
@@ -498,7 +498,7 @@ include dirname(__DIR__) . '/header.php';
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog/index.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        <a href="/blog/" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
            style="background:var(--color-gold);font-family:var(--font-sans);">
             View All Articles
         </a>

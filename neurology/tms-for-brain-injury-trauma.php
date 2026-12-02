@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Brain Injury & Trauma | Dr. Ritesh Amin – Edison, NJ';
-$page_desc = 'Advanced TMS therapy for brain injuries and trauma in Edison, NJ. Treating Traumatic Brain Injury (TBI), concussions, post-concussion syndrome, and head trauma with precision neuromodulation.';
+$page_desc = 'Advanced TMS therapy for TBI, concussions, and post-concussion syndrome in Edison, NJ using precision, non-invasive neuromodulation.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

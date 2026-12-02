@@ -1,6 +1,6 @@
 <?php
-$page_title = "OCD Treatment in Edison, NJ | Advanced Brain Stimulation & Therapy";
-$page_desc  = "Break the cycle of intrusive thoughts with specialized OCD treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared Deep TMS for Obsessive-Compulsive Disorder.";
+$page_title = 'OCD Treatment in Edison, NJ | Deep TMS & Psychiatry';
+$page_desc = 'Break free from intrusive thoughts with OCD treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared Deep TMS and psychiatric care.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

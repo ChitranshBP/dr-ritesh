@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Neuropathic Pain near New Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Neuropathic Pain near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS for Neuropathic Pain near New Brunswick, NJ. Expert care at our nearby Kendall Park clinic (6 mi). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

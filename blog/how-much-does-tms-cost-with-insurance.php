@@ -8,7 +8,7 @@ $category   = 'TMS Therapy';
 $date       = '2026-05-19';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-tms-cost.png';
-$excerpt    = 'Wondering about the cost of Transcranial Magnetic Stimulation (TMS)? Understand how insurance coverage works, out-of-pocket costs, and financing options for TMS therapy.';
+$excerpt    = 'Wondering what TMS therapy costs? Understand insurance coverage criteria, typical out-of-pocket costs, and financing options in NJ.';
 $read_time  = 5;
 
 $content = <<<'HTML'
@@ -116,7 +116,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = 'How Much Does TMS Cost With Insurance? | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -318,7 +318,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Insurance coverage and cost guide for TMS therapy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.82) 0%,rgba(11,25,44,.70) 50%,rgba(11,25,44,.90) 100%);"></div>
     </div>
     <?php else : ?>

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Treatment-Resistant Depression near North Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Treatment-Resistant Depression near North Brunswick, NJ (Middlesex County). Convenient care for North Brunswick residents at our nearby Kendall Park clinic (Approx. 4-5 miles (8-10 mins)). Call (732) 379-1797.';
+$page_title = 'TMS for Resistant Depression near North Brunswick, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS for Treatment-Resistant Depression near North Brunswick, NJ. Expert care at our nearby Kendall Park clinic (4-5 mi). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Treatment-Resistant Depression near Dayton, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Treatment-Resistant Depression near Dayton, NJ (Middlesex County). Convenient care for Dayton residents at our nearby Kendall Park clinic (Approx. 3-4 miles (5-8 mins)). Call (732) 379-1797.';
+$page_title = 'TMS for Treatment-Resistant Depression near Dayton, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS for Treatment-Resistant Depression near Dayton, NJ. Expert care at our nearby Kendall Park clinic (3-4 mi). Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

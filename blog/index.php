@@ -385,7 +385,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <div class="blog-hero-bg">
         <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1600&q=80"
-            alt="" />
+            alt="Neuroscience and psychiatric mental wellness research" />
         <div class="blog-hero-overlay"></div>
     </div>
     <!-- Geometric accents -->

@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Union County, NJ | Dr. Ritesh Amin \u2013 Psychiatrist";
+$page_title = 'TMS Therapy in Union County, NJ | Dr. Ritesh Amin';
 $page_desc = "Leading TMS therapy serving Union County, NJ. FDA-cleared brain stimulation for Westfield, Cranford, Summit & Clark. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

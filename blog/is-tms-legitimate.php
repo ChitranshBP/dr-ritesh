@@ -8,7 +8,7 @@ $category   = 'TMS Therapy';
 $date       = '2026-06-12';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-tms-legitimate.png';
-$excerpt    = 'Curious if Transcranial Magnetic Stimulation (TMS) is a legitimate medical treatment? Explore the clinical evidence, FDA clearances, and real patient outcomes that substantiate TMS.';
+$excerpt    = 'Curious if TMS is a legitimate medical treatment? Explore clinical evidence, FDA clearances, and real patient outcomes with Dr. Amin.';
 $read_time  = 8;
 
 $content = <<<'HTML'
@@ -142,7 +142,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = 'Is TMS Therapy Legitimate? Science & FDA Data | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -344,7 +344,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Clinical evidence and FDA approval behind TMS therapy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.82) 0%,rgba(11,25,44,.70) 50%,rgba(11,25,44,.90) 100%);"></div>
     </div>
     <?php else : ?>

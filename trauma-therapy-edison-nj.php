@@ -1,6 +1,6 @@
 <?php
 $page_title = "Trauma Therapy & Brain Injury Treatment in Edison, NJ | Dr. Amin";
-$page_desc  = "Comprehensive trauma therapy and traumatic brain injury (TBI) treatment in Edison, NJ. Board-certified neuromodulation restoring emotional balance and cognitive clarity.";
+$page_desc = 'Comprehensive trauma therapy and TBI care in Edison, NJ. Board-certified neuromodulation restoring emotional balance and cognitive clarity.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

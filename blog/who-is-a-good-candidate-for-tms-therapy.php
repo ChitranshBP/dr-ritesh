@@ -8,7 +8,7 @@ $category   = 'TMS Therapy';
 $date       = '2026-07-13';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/magstim device.jpg';
-$excerpt    = 'Not everyone is a candidate for Transcranial Magnetic Stimulation (TMS) therapy. Learn who makes an ideal candidate, what conditions qualify, and how to determine if TMS is right for you.';
+$excerpt    = 'Learn who qualifies for TMS therapy, which conditions it treats, and how Dr. Ritesh Amin determines if TMS is right for you in NJ.';
 $read_time  = 8;
 
 $content = <<<'HTML'
@@ -275,7 +275,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = 'Who Is a Good Candidate for TMS Therapy? | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -477,7 +477,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Magstim TMS therapy system for depression evaluation" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.82) 0%,rgba(11,25,44,.70) 50%,rgba(11,25,44,.90) 100%);"></div>
     </div>
     <?php else : ?>

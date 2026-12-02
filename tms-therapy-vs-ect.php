@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS vs ECT (Electroconvulsive Therapy) | Key Differences | Dr. Amin";
+$page_title = 'TMS vs ECT (Electroconvulsive Therapy) | Dr. Amin';
 $page_desc = "Compare TMS vs ECT for depression. Learn about safety, memory loss risks, anesthesia requirements, and recovery times. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

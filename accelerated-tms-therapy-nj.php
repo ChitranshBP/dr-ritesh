@@ -1,5 +1,5 @@
 <?php
-$page_title = "Accelerated TMS Therapy in NJ | Rapid Depression Relief | Dr. Amin";
+$page_title = 'Accelerated TMS Therapy in NJ | Rapid Depression Care';
 $page_desc = "Discover Accelerated TMS therapy protocols (SAINT) in New Jersey. Achieve rapid depression remission in days instead of weeks. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

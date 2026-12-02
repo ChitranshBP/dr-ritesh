@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Alzheimer\'s & Dementia | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\'s in Edison, NJ. Stimulating neural networks to support memory and cognitive function.';
+$page_desc = 'Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\'s in Edison, NJ. Supporting memory and cognitive health.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy Near Hamilton Township, NJ | Dr. Ritesh Amin';
-$page_desc = 'Advanced TMS therapy for mental health and neurological conditions serving Hamilton Township, NJ. FDA-cleared, non-invasive brain stimulation. Call (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS therapy for mental health & neurology serving Hamilton Township, NJ. Non-invasive brain stimulation. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }

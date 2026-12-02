@@ -305,7 +305,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
                             <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Psychiatry &amp; TMS</span></span>
                         </a>
-                        <a href="/neurologist-kendall-park-nj/index.php">
+                        <a href="/neurologist-kendall-park-nj/">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
                             <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Neurology &amp; TMS</span></span>
                         </a>
@@ -449,7 +449,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                 </svg></span>
                             <span class="dd-label">Insurance &amp; Financing<span class="dd-label-sub">Coverage &amp; payment options</span></span>
                         </a>
-                        <a href="/blog/index.php">
+                        <a href="/blog/">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
                             <span class="dd-label">Wellness Blog<span class="dd-label-sub">Mental health &amp; TMS insights</span></span>
@@ -494,7 +494,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     </button>
                     <div class="accordion-panel">
                         <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a>
-                        <a href="/neurologist-kendall-park-nj/index.php">Dr. Ritesh Amin, Neurology &amp; TMS</a>
+                        <a href="/neurologist-kendall-park-nj/">Dr. Ritesh Amin, Neurology &amp; TMS</a>
                         <a href="/dr-nalin-ranasinghe.php">Dr. Nalin E. Ranasinghe</a>
                     </div>
                 </div>
@@ -559,7 +559,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         <a href="/reviews.php">Patient Testimonials</a>
                         <a href="/faq.php">Patient FAQs</a>
                         <a href="/insurance.php">Insurance & Financing</a>
-                        <a href="/blog/index.php">Wellness Blog</a>
+                        <a href="/blog/">Wellness Blog</a>
                         <a href="/areas-we-serve/tms-therapy-edison-nj.php">Areas We Serve</a>
                     </div>
                 </div>

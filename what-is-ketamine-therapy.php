@@ -1,7 +1,7 @@
 <?php
 // Meta Information
 $page_title = 'Ketamine IV Infusion Therapy | Edison, NJ';
-$page_desc = 'Discover the life-changing benefits of Ketamine IV infusion therapy for severe depression and chronic pain in Edison, NJ. Rapid relief through precision neuromodulation.';
+$page_desc = 'Discover Ketamine IV infusion therapy for severe depression and chronic pain in Edison, NJ. Rapid relief through physician-led neuromodulation.';
 
 // Hero Banner Data
 $eyebrow = 'Advanced Biological Psychiatry';

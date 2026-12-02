@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'NAD+ Therapy | Cellular Wellness & Energy Restoration in Edison, NJ';
-$page_desc = 'Discover NAD+ therapy at Dr. Ritesh Amin\'s clinic in Edison, NJ. Support brain health, energy, and cellular repair with physician-supervised NAD+ IV infusions.';
+$page_title = 'NAD+ Therapy in Edison, NJ | Cellular Energy & Repair';
+$page_desc = 'Discover physician-supervised NAD+ IV infusions at Dr. Ritesh Amin in Edison, NJ to support cellular brain health, energy, and clarity.';
 
 // Hero Banner Data
 $eyebrow = 'Cellular Health & Vitality';

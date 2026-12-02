@@ -1,6 +1,6 @@
 <?php
-$page_title = "Mental Health Treatment in Edison, NJ | Comprehensive Psychiatric Care";
-$page_desc  = "Looking for top-rated mental health treatment in Edison, NJ? Dr. Ritesh Amin provides comprehensive psychiatric care, therapy & TMS in Edison. Call (732) 379-1797.";
+$page_title = 'Mental Health Treatment in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'Top-rated mental health treatment in Edison, NJ. Dr. Ritesh Amin provides comprehensive psychiatric care, therapy & TMS. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -15,6 +15,7 @@ if ($uri === '/' || $uri === '') {
 if (is_dir($file)) {
     $index = rtrim($file, '/') . '/index.php';
     if (file_exists($index)) {
+        chdir(dirname($index));
         require $index;
         return true;
     }
@@ -27,7 +28,9 @@ if (file_exists($file) && !is_dir($file)) {
 
 // If file exists with .php appended (clean URLs)
 if (file_exists($file . '.php') && !is_dir($file . '.php')) {
-    require $file . '.php';
+    $target = $file . '.php';
+    chdir(dirname($target));
+    require $target;
     return true;
 }
 

@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'Medication Management | Psychiatric Medical Management in Edison, NJ';
-$page_desc = 'Expert psychiatric medication management with Dr. Ritesh Amin in Edison, NJ. Personalized medication plans, ongoing monitoring, and compassionate follow-up care.';
+$page_title = 'Medication Management in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'Expert psychiatric medication management with Dr. Ritesh Amin in Edison, NJ. Personalized treatment plans, monitoring, and compassionate care.';
 
 // Hero Banner Data
 $eyebrow = 'Personalized Psychiatric Care';

@@ -1,5 +1,5 @@
 <?php
-$page_title = 'TMS Therapy for Fibromuscular Dysplasia (FMD) | Dr. Ritesh Amin – Edison, NJ';
+$page_title = 'TMS for Fibromuscular Dysplasia | Dr. Ritesh Amin, NJ';
 $page_desc  = 'Advanced TMS therapy for Fibromuscular Dysplasia (FMD) symptoms including chronic headaches, neck pain, and cognitive difficulties in Edison, NJ.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }

@@ -17,22 +17,18 @@ AddDefaultCharset UTF-8
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # Force non-www to canonical https://drriteshamin.com (301)
+    RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+    RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
     # Force HTTPS
     RewriteCond %{HTTPS} !=on
     RewriteCond %{HTTP:X-Forwarded-Proto} !=https
     RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-    # OPTIONAL: force non-www (uncomment if your canonical host has no www)
-    # RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-    # RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
-
-    # OPTIONAL: force www (uncomment instead if canonical is www)
-    # RewriteCond %{HTTP_HOST} !^www\. [NC]
-    # RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
-
-    # Redirect /index or /index.php to /
-    RewriteCond %{THE_REQUEST} \s/+(?:index)(?:\.php)?[\s?] [NC]
-    RewriteRule ^ / [R=301,L]
+    # Redirect /index, /index.php, and any /subdir/index or /subdir/index.php to / or /subdir/
+    RewriteCond %{THE_REQUEST} \s/+(.*/)?index(?:\.php)?[\s?] [NC]
+    RewriteRule ^ /%1 [R=301,L]
 
     # Strip trailing .php from URLs (301 to clean URL)
     RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.php[\s?] [NC]

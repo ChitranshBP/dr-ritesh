@@ -1,6 +1,6 @@
 <?php
-$page_title = "Chronic Migraines Treatment in Edison, NJ | Non-Invasive TMS Relief";
-$page_desc  = "Break free from debilitating headache days with chronic migraines treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared neuromodulation to stop cortical depression.";
+$page_title = 'Chronic Migraine Treatment in Edison, NJ | TMS Relief';
+$page_desc = 'Reduce debilitating headache days with chronic migraine treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared neuromodulation therapy.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

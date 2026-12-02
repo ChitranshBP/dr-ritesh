@@ -1,6 +1,6 @@
 <?php
-$page_title = "Dementia & Alzheimer's Care in Edison, NJ | Neuromodulation Therapy";
-$page_desc  = "Supportive dementia and Alzheimer's care services in Edison, NJ. Dr. Ritesh Amin applies innovative, non-invasive neuromodulation to support memory & cognitive retention.";
+$page_title = 'Dementia & Alzheimer\'s Care in Edison, NJ | Dr. Amin';
+$page_desc = 'Supportive dementia and Alzheimer\'s care in Edison, NJ. Dr. Ritesh Amin uses non-invasive neuromodulation to support memory & cognition.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

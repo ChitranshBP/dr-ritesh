@@ -1,6 +1,6 @@
 <?php
-$page_title = "Psychiatrist in Edison, NJ | Board-Certified Psychiatric Care | Dr. Amin";
-$page_desc  = "Looking for the best psychiatrist in Edison, NJ? Dr. Ritesh Amin, MD offers expert psychiatric evaluations, medication management & TMS in Edison. Call (732) 379-1797.";
+$page_title = 'Psychiatrist in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Looking for a top psychiatrist in Edison, NJ? Dr. Ritesh Amin offers psychiatric evaluations, medication management & TMS. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

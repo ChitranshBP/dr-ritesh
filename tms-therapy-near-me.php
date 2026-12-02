@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy Near Me | Top TMS Clinic in New Jersey | Dr. Ritesh Amin";
-$page_desc = "Looking for TMS therapy near you in NJ? Dr. Ritesh Amin provides FDA-cleared Transcranial Magnetic Stimulation for depression, OCD & anxiety. Call (732) 379-1797.";
+$page_title = 'TMS Therapy Near Me in NJ | Dr. Ritesh Amin Clinic';
+$page_desc = 'Looking for TMS therapy near you in NJ? Dr. Ritesh Amin provides FDA-cleared brain stimulation for depression, OCD & anxiety. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Generalized Anxiety in Kendall Park, NJ | Dr. Ritesh Amin';
-$page_desc  = 'FDA-cleared TMS for Generalized Anxiety in Kendall Park, NJ at our dedicated medical office on Route 27. Board-certified care with Dr. Ritesh Amin. Call (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS for Generalized Anxiety in Kendall Park, NJ on Route 27. Board-certified care with Dr. Amin. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

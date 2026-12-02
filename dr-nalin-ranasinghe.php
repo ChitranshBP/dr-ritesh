@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Dr. Nalin Ranasinghe | Emergency Medicine & General Medicine in NJ';
-$page_desc = 'Dr. Nalin Epa Ranasinghe is a Board Certified Emergency Medicine Physician with over 15 years of experience, offering personalized and proactive care at Providence Medical and Infusion Center.';
+$page_title = 'Dr. Nalin Ranasinghe | Emergency & General Medicine NJ';
+$page_desc = 'Dr. Nalin Epa Ranasinghe is a Board-Certified Emergency Medicine Physician with 15+ years experience offering proactive care in New Jersey.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Hero Banner Styles */

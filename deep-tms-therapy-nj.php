@@ -1,5 +1,5 @@
 <?php
-$page_title = "Deep TMS Therapy in NJ | Advanced H-Coil Neuromodulation | Dr. Amin";
+$page_title = 'Deep TMS Therapy in NJ | H-Coil Depression & OCD Care';
 $page_desc = "Learn about Deep TMS therapy using advanced magnetic field technology for depression and OCD in Central New Jersey. Call Dr. Ritesh Amin at (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

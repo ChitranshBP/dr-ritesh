@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Central Jersey | Top Neuromodulation Clinic | Dr. Amin";
+$page_title = 'TMS Therapy in Central Jersey | Dr. Ritesh Amin, MD';
 $page_desc = "Leading TMS therapy and interventional psychiatry clinic serving Central Jersey. Fast relief for depression & anxiety in Edison, NJ. (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

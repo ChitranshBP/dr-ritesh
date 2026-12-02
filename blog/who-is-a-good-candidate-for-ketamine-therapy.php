@@ -360,7 +360,7 @@ $extra_head = '<script type="application/ld+json">' . "\n" . json_encode($articl
               '<script type="application/ld+json">' . "\n" . json_encode($faq_schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n" . '</script>';
 
 $page_title = 'Who Is a Good Candidate for Ketamine Therapy? Complete Guide';
-$page_desc  = 'Wondering who is a good candidate for ketamine therapy? Discover qualifying psychiatric conditions, medical criteria, contraindications, and evaluation in Edison, NJ.';
+$page_desc  = 'Wondering who is a good candidate for ketamine therapy? Review qualifying conditions, safety criteria, and evaluation in Edison, NJ.';
 $body_class = 'bg-beige-dark';
 
 $extra_css = '

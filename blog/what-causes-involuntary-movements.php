@@ -245,7 +245,7 @@ HTML;
 
 // Render page layout
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD";
+$page_title = 'What Causes Involuntary Movements? | Dr. Ritesh Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '

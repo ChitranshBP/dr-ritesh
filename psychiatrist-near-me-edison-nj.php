@@ -1,6 +1,6 @@
 <?php
 $page_title = "Top Psychiatrist Near Me in Edison & Central NJ | Dr. Ritesh Amin";
-$page_desc = "Seeking the best psychiatrist near you in Edison, NJ? Dr. Ritesh Amin, MD offers comprehensive psychiatric evaluations, TMS therapy & medication management. (732) 379-1797.";
+$page_desc = 'Seeking a psychiatrist near you in Edison, NJ? Dr. Ritesh Amin offers comprehensive psychiatric evaluations, TMS & medication care. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

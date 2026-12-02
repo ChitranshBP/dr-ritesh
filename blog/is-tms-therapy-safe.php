@@ -10,7 +10,7 @@ $category   = 'TMS Therapy';
 $date       = '2026-09-09';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-is-tms-therapy-safe.png';
-$excerpt    = 'Is Transcranial Magnetic Stimulation safe for your brain? Explore FDA safety data, common side effects, long-term risks, and how TMS compares to medications & ECT from Dr. Ritesh Amin in Edison, NJ.';
+$excerpt    = 'Is TMS safe for your brain? Explore FDA safety data, side effects, contraindications, and comparisons with medication in Edison, NJ.';
 $read_time  = 9;
 
 $content = <<<'HTML'
@@ -367,7 +367,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "$title | Dr. Ritesh Amin, MD — Blog";
+$page_title = 'Is TMS Therapy Safe? Risks & Side Effects | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '

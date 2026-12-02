@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Plainfield, NJ | Dr. Ritesh Amin \u2013 Neuromodulation";
+$page_title = 'TMS Therapy in Plainfield, NJ | Dr. Ritesh Amin, MD';
 $page_desc = "FDA-cleared TMS therapy for Plainfield, NJ patients struggling with major depression and anxiety. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'

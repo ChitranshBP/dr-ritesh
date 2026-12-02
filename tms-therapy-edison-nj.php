@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Edison, NJ | FDA-Cleared Brain Stimulation | Dr. Amin";
-$page_desc  = "Looking for TMS therapy in Edison, NJ? Dr. Ritesh Amin provides doctor-led, non-invasive TMS treatment for depression, OCD & anxiety in Edison. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Edison, NJ | FDA-Cleared Relief';
+$page_desc = 'Looking for TMS therapy in Edison, NJ? Dr. Ritesh Amin provides non-invasive TMS treatment for depression, OCD & anxiety. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

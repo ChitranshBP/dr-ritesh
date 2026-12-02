@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Patient Testimonials | Dr. Ritesh Amin – TMS Therapy & Psychiatry in NJ';
-$page_desc = 'Read real patient stories and testimonials about TMS therapy, Spravato, and psychiatric care with Dr. Ritesh Amin in Edison, New Jersey.';
+$page_title = 'Patient Testimonials | Dr. Ritesh Amin – Psychiatry NJ';
+$page_desc = 'Read real patient testimonials about TMS therapy, Spravato, and psychiatric care with Dr. Ritesh Amin in Edison, New Jersey.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ══════════════════════════════════════════

@@ -1,6 +1,6 @@
 <?php
 $page_title = "Neurologist in Kendall Park, NJ | Dr. Ritesh Amin";
-$page_desc = "Looking for a neurologist in Kendall Park, NJ? Dr. Ritesh Amin provides expert neurological evaluations, customized care plans, and advanced treatments for patients in Kendall Park and surrounding communities.";
+$page_desc = 'Looking for a neurologist in Kendall Park, NJ? Dr. Ritesh Amin offers expert neurological evaluations and custom care plans on Route 27.';
 $body_class = "bg-beige neurology-page";
 $extra_css = '
         /* Hero Banner Styles */
@@ -97,7 +97,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
-include '../header.php';
+include dirname(__DIR__) . '/header.php';
 ?>
 
 <!-- SECTION 1: HERO -->
@@ -490,5 +490,5 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
 // We inject any specific structured data here before footer if needed
 $custom_map_url = "https://maps.google.com/maps?q=Dr.+Ritesh+Amin+-+Neurologist+%26+TMS+Therapy,+3086+NJ-27+%2310,+Kendall+Park,+NJ+08824&t=&z=14&ie=UTF8&iwloc=B&output=embed";
 
-include '../footer.php';
+include dirname(__DIR__) . '/footer.php';
 ?>

@@ -1,6 +1,6 @@
 <?php
-$page_title = "Spravato Provider Near Me in NJ | Certified REMS Esketamine Center";
-$page_desc = "Looking for a certified Spravato provider near you in NJ? Dr. Ritesh Amin offers FDA-approved esketamine nasal spray for depression in Edison, NJ. (732) 379-1797.";
+$page_title = 'Spravato Provider Near Me in NJ | REMS Certified Clinic';
+$page_desc = 'Looking for a certified Spravato provider in NJ? Dr. Ritesh Amin offers FDA-approved esketamine nasal spray in Edison, NJ. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -246,7 +246,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = "Can You Make a Full Recovery From a Stroke? Key Facts | Dr. Ritesh Amin, MD";
+$page_title = 'Can You Make a Full Recovery From a Stroke? | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '

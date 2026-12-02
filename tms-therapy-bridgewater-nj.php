@@ -1,5 +1,5 @@
 <?php
-$page_title = "TMS Therapy in Bridgewater, NJ | Dr. Ritesh Amin \u2013 Psychiatry";
+$page_title = 'TMS Therapy in Bridgewater, NJ | Dr. Ritesh Amin';
 $page_desc = "Leading TMS therapy serving Bridgewater, NJ. Breakthrough depression and OCD treatment with Dr. Ritesh Amin. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
