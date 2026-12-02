@@ -440,7 +440,7 @@ include dirname(__DIR__) . '/header.php';
             <?php foreach ($posts as $idx => $p):
                 $readTime = $p['read_time'] ?? (ceil(str_word_count($p['excerpt']) / 200) + 3);
                 $dateFmt = date('F j, Y', strtotime($p['date']));
-                $postUrl = '/blog/' . $p['slug'] . '.php';
+                $postUrl = '/blog/' . $p['slug'];
                 ?>
                 <article class="blog-card group rounded-2xl overflow-hidden shadow-sm flex flex-col h-full"
                     style="background:var(--color-white);"

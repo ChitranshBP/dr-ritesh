@@ -39,7 +39,7 @@ $content = <<<'HTML'
     <li>No history of seizures or magnetic metal implants in the head.</li>
 </ul>
 <blockquote>
-    <p><strong>Our Team Can Help:</strong> Navigating insurance requirements can be complex. At <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin's practice</a>, our dedicated staff will handle the prior authorization process for you, working directly with your insurance company to secure coverage.</p>
+    <p><strong>Our Team Can Help:</strong> Navigating insurance requirements can be complex. At <a href="/dr-ritesh-amin">Dr. Ritesh Amin's practice</a>, our dedicated staff will handle the prior authorization process for you, working directly with your insurance company to secure coverage.</p>
 </blockquote>
 
 <h2 id="cost-factors">Factors Influencing the Cost of TMS Therapy</h2>

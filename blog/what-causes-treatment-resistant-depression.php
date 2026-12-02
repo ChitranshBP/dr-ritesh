@@ -161,7 +161,7 @@ $content = <<<'HTML'
     Traditional oral antidepressants work primarily through a bottom-up chemical approach: increasing synaptic concentration of monoamine neurotransmitters (serotonin, norepinephrine, dopamine). However, in severe or chronic depression, the core issue is often a failure of structural neuroplasticity and synaptogenesis.
 </p>
 <p>
-    When synaptic connections in the hippocampus and prefrontal cortex have degraded due to prolonged inflammation and high cortisol, simply flooding the synaptic cleft with serotonin is like putting gas in a car with a broken engine. Real recovery requires therapies like <a href="/tms-for-depression.php">TMS therapy</a> that directly stimulate structural rewiring and restore functional connectivity across brain networks.
+    When synaptic connections in the hippocampus and prefrontal cortex have degraded due to prolonged inflammation and high cortisol, simply flooding the synaptic cleft with serotonin is like putting gas in a car with a broken engine. Real recovery requires therapies like <a href="/tms-for-depression">TMS therapy</a> that directly stimulate structural rewiring and restore functional connectivity across brain networks.
 </p>
 
 <h2 id="breakthrough-treatments">Advanced Treatments &amp; TMS Therapy for Depression</h2>

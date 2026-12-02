@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy in Kendall Park, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'TMS therapy for Kendall Park, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
+$page_desc = 'TMS therapy for Kendall Park and South Brunswick patients, with consults at our Route 27 office. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }
