@@ -273,7 +273,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <div class="trust-card">
                     <span class="trust-card-num">01</span>
                     <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">health_and_safety</span></div>
-                    <h3>Board-Certified Neurologist</h3>
+                    <h3>ABPN Board-Certified Psychiatrist</h3>
                     <p>Dr. Amin is board-certified by the American Board of Psychiatry and Neurology with specialized training in neuromodulation.</p>
                 </div>
                 <div class="trust-card">

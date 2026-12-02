@@ -161,33 +161,6 @@ $html_content = ob_get_clean();
 
 $schemas = [];
 
-// 1. Global MedicalOrganization Schema
-$schemas[] = [
-    "@context" => "https://schema.org",
-    "@type" => "MedicalOrganization",
-    "name" => "Dr. Ritesh Amin",
-    "url" => "https://drriteshamin.com",
-    "logo" => "https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png",
-    "description" => "Providing advanced, compassionate care and innovative TMS therapy for individuals in New Jersey.",
-    "telephone" => "+1-732-379-1797",
-    "address" => [
-        "@type" => "PostalAddress",
-        "streetAddress" => "35-37 Progress St, Suite AA5",
-        "addressLocality" => "Edison",
-        "addressRegion" => "NJ",
-        "postalCode" => "08820",
-        "addressCountry" => "US"
-    ]
-];
-
-// 2. Global WebSite Schema
-$schemas[] = [
-    "@context" => "https://schema.org",
-    "@type" => "WebSite",
-    "name" => "Dr. Ritesh Amin",
-    "url" => "https://drriteshamin.com"
-];
-
 // 3. Universal FAQ Schema Extractor (only if page didn't already emit FAQPage in header)
 $has_header_faq_schema = !empty($page_schema_json) && stripos($page_schema_json, '"FAQPage"') !== false;
 $faq_items = [];
