@@ -307,7 +307,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </a>
                         <a href="/neurologist-kendall-park-nj/">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-                            <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Neurology &amp; TMS</span></span>
+                            <span class="dd-label">Kendall Park Neurology Care<span class="dd-label-sub">Brain &amp; mood evaluation</span></span>
                         </a>
                         <a href="/dr-nalin-ranasinghe">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
@@ -412,6 +412,18 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                 <span class="mega-treatment-desc">Personalized psychiatric medication plans with ongoing
                                     monitoring.</span>
                             </a>
+                            <a href="/treatment-resistant-depression-nj" class="mega-treatment-card">
+                                <span class="mega-treatment-title">Treatment-Resistant Depression</span>
+                                <span class="mega-treatment-desc">Next steps when antidepressants have not been enough.</span>
+                            </a>
+                            <a href="/psychiatric-evaluation-edison-nj" class="mega-treatment-card">
+                                <span class="mega-treatment-title">Psychiatric Evaluation</span>
+                                <span class="mega-treatment-desc">A thorough first visit in Edison or Kendall Park.</span>
+                            </a>
+                            <a href="/online-psychiatrist-nj" class="mega-treatment-card">
+                                <span class="mega-treatment-title">Online Psychiatry</span>
+                                <span class="mega-treatment-desc">Telehealth evaluations and follow-ups for NJ adults.</span>
+                            </a>
                             <a href="/nad-plus" class="mega-treatment-card">
                                 <span class="mega-treatment-title">NAD+ Therapy</span>
                                 <span class="mega-treatment-desc">Physician-supervised infusions for cellular energy
@@ -454,10 +466,18 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
                             <span class="dd-label">Wellness Blog<span class="dd-label-sub">Mental health &amp; TMS insights</span></span>
                         </a>
-                        <a href="/areas-we-serve/tms-therapy-edison-nj">
+                        <a href="/spravato-cost-insurance-nj">
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+                            <span class="dd-label">Spravato Cost &amp; Insurance<span class="dd-label-sub">Coverage and prior authorization</span></span>
+                        </a>
+                        <a href="/tms-vs-spravato">
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span>
+                            <span class="dd-label">TMS vs Spravato<span class="dd-label-sub">Compare the two options</span></span>
+                        </a>
+                        <a href="/locations">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-                            <span class="dd-label">Areas We Serve<span class="dd-label-sub">TMS therapy near you</span></span>
+                            <span class="dd-label">Locations<span class="dd-label-sub">Edison, Kendall Park &amp; nearby towns</span></span>
                         </a>
                     </div>
                 </div>
@@ -494,7 +514,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     </button>
                     <div class="accordion-panel">
                         <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>
-                        <a href="/neurologist-kendall-park-nj/">Dr. Ritesh Amin, Neurology &amp; TMS</a>
+                        <a href="/neurologist-kendall-park-nj/">Kendall Park Neurology Care</a>
                         <a href="/dr-nalin-ranasinghe">Dr. Nalin E. Ranasinghe</a>
                     </div>
                 </div>
@@ -541,6 +561,9 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             <a href="/what-is-spravato">Spravato (Esketamine)</a>
                             <a href="/what-is-ketamine-therapy">Ketamine Therapy</a>
                             <a href="/medical-management">Medication Management</a>
+                            <a href="/treatment-resistant-depression-nj">Treatment-Resistant Depression</a>
+                            <a href="/psychiatric-evaluation-edison-nj">Psychiatric Evaluation</a>
+                            <a href="/online-psychiatrist-nj">Online Psychiatry</a>
                             <a href="/nad-plus">NAD+ Therapy</a>
                         </div>
                     </div>
@@ -560,7 +583,9 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         <a href="/faq">Patient FAQs</a>
                         <a href="/insurance">Insurance & Financing</a>
                         <a href="/blog/">Wellness Blog</a>
-                        <a href="/areas-we-serve/tms-therapy-edison-nj">Areas We Serve</a>
+                        <a href="/spravato-cost-insurance-nj">Spravato Cost &amp; Insurance</a>
+                        <a href="/tms-vs-spravato">TMS vs Spravato</a>
+                        <a href="/locations">Locations</a>
                     </div>
                 </div>
 

@@ -29,6 +29,7 @@
                     <ul>
                         <li><a href="/psychiatry/tms-for-major-depression">Major Depression</a></li>
                         <li><a href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a></li>
+                        <li><a href="/treatment-resistant-depression-nj">TRD Treatment Options</a></li>
                         <li><a href="/psychiatry/tms-for-generalized-anxiety">Generalized Anxiety</a></li>
                         <li><a href="/psychiatry/tms-for-ptsd">PTSD</a></li>
                         <li><a href="/psychiatry/tms-for-ocd">OCD</a></li>
@@ -75,7 +76,10 @@
                     <ul>
                         <li><a href="/">Home</a></li>
                         <li><a href="/dr-ritesh-amin">About Dr. Amin</a></li>
-                        <li><a href="/dr-ritesh-amin">Our Approach</a></li>
+                        <li><a href="/psychiatrist-edison-nj">Psychiatrist in Edison</a></li>
+                        <li><a href="/psychiatrist-kendall-park-nj">Psychiatrist in Kendall Park</a></li>
+                        <li><a href="/online-psychiatrist-nj">Online Psychiatry (NJ)</a></li>
+                        <li><a href="/locations">Our Locations</a></li>
                         <li><a href="/contact">Contact Us</a></li>
                     </ul>
                 </div>
@@ -87,6 +91,9 @@
                         <li><a href="/faq">Patient FAQs</a></li>
                         <li><a href="/contact">Physician Referral</a></li>
                         <li><a href="/reviews">Patient Testimonials</a></li>
+                        <li><a href="/tms-vs-spravato">TMS vs Spravato</a></li>
+                        <li><a href="/spravato-cost-insurance-nj">Spravato Cost &amp; Insurance</a></li>
+                        <li><a href="/tms-therapy-cost-insurance-nj">TMS Cost &amp; Insurance</a></li>
                     </ul>
                 </div>
             </div>
