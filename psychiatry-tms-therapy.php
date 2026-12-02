@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'TMS Therapy for Psychiatry in Edison, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS therapy for Depression, Anxiety, OCD, and PTSD in Edison, NJ. Discover non-invasive, drug-free psychiatric care with Dr. Amin.';
+$page_title = 'TMS Therapy for Depression, OCD & Anxiety in NJ | Dr. Amin';
+$page_desc = 'TMS therapy at Dr. Ritesh Amin\'s Edison and Kendall Park, NJ clinics: FDA-cleared for depression and OCD, no anesthesia, covered by most plans. (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Psychiatry & Neuromodulation';

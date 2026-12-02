@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS for Bipolar Depression in NJ | Dr. Ritesh Amin \u2013 Edison";
-$page_desc = "Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.";
+$page_title = 'TMS for Bipolar Depression in New Jersey | Dr. Ritesh Amin';
+$page_desc = 'Learn how TMS may be considered for bipolar depression with careful mood monitoring at Dr. Ritesh Amin\'s Edison, NJ clinic. Book an evaluation: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

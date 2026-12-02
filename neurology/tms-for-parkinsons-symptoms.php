@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Parkinson\'s Symptoms | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Advanced TMS therapy for Parkinson\'s disease symptoms in Edison, NJ. Targeting tremors, motor stiffness, and cognitive decline with precision neuromodulation.';
+$page_title = 'TMS for Parkinson\'s Symptoms in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'What research shows about TMS for Parkinson\'s symptoms, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

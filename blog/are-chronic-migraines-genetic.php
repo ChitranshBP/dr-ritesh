@@ -504,7 +504,7 @@ $faq_schema = [
     ]
 ];
 
-$page_title = 'Are Chronic Migraines Genetic? Causes & Risk Factors';
+$page_title = 'Are Chronic Migraines Genetic? Causes & Risk | Dr. Amin NJ';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 
@@ -760,6 +760,7 @@ $extra_css = '
     }
 ';
 
+$page_desc = 'Migraines often run in families, but genes are only part of it. Learn the risk factors, triggers and treatment options from Dr. Ritesh Amin in Edison, NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

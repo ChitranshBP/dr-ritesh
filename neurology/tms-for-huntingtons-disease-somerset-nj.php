@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Huntington\'s Disease near Somerset, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Huntington\'s Disease near Somerset, NJ. Expert care at our nearby Kendall Park clinic (5-7 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Huntington\'s Disease in Somerset, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help Huntington\'s disease symptoms near Somerset, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

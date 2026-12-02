@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Basking Ridge, NJ | Dr. Ritesh Amin, MD";
-$page_desc = "Premier TMS therapy serving Basking Ridge, NJ. Non-invasive brain stimulation for resistant depression & anxiety. (732) 379-1797.";
+$page_title = 'TMS Therapy in Basking Ridge, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Basking Ridge, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

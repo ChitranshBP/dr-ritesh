@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in South Plainfield, NJ | Dr. Ritesh Amin";
-$page_desc = "Advanced brain stimulation and TMS therapy for South Plainfield, NJ. Drug-free relief for depression & OCD. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in South Plainfield, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for South Plainfield, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

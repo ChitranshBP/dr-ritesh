@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for OCD near Kingston, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for OCD near Kingston, NJ. Expert care at our nearby Kendall Park clinic (2 mi). Call (732) 379-1797.';
+$page_title = 'TMS Therapy for OCD in Kingston, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'FDA-cleared Deep TMS for OCD near Kingston, NJ. Visits with Dr. Ritesh Amin in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

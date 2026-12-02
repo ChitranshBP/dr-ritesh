@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Best Psychiatrist in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'Dr. Ritesh Amin is the Best Psychiatrist in Edison, NJ, offering FDA-Approved TMS Therapy and interventional treatments for Depression and Mental Wellness.';
+$page_title = 'Dr. Ritesh Amin, MD | Board-Certified Psychiatrist in NJ';
+$page_desc = 'Meet Dr. Ritesh Amin, MD, ABPN board-certified psychiatrist with 15+ years of experience in TMS, Spravato and depression care in Edison, NJ. (732) 379-1797.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Hero Banner Styles */

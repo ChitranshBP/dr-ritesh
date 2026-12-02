@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy for Young Adults & College Students NJ | Dr. Amin";
-$page_desc = "Effective, non-sedating TMS therapy for young adults and college students in NJ. Overcome depression, anxiety & OCD without medication haze. (732) 379-1797.";
+$page_title = 'TMS Therapy for Young Adults in NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS for young adults and college students with depression in Edison and Kendall Park, NJ. No sedation or weight gain, and sessions fit a class schedule.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Fibromuscular Dysplasia near Dayton, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Fibromuscular Dysplasia near Dayton, NJ. Expert care at our nearby Kendall Park clinic (3-4 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Fibromuscular Dysplasia in Dayton, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help symptoms tied to fibromuscular dysplasia near Dayton, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

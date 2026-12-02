@@ -142,7 +142,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Is TMS Therapy Legitimate? Science & FDA Data | Dr. Amin';
+$page_title = 'Is TMS Therapy Legitimate? FDA & Research Facts | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -333,6 +333,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'TMS has been FDA-cleared for depression since 2008 and is covered by most insurers. Learn what the research shows and how to spot a quality TMS clinic.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

@@ -1,6 +1,6 @@
 <?php
-$page_title = "Movement Disorders Treatment in Edison, NJ | Neurological Care";
-$page_desc = 'Expert movement disorder treatment in Edison, NJ. Dr. Ritesh Amin offers specialized neurology & neuromodulation care for tremors and dystonia.';
+$page_title = 'Movement Disorders Care in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Evaluation and supportive care for tremor, Parkinson\'s-related symptoms and other movement disorders in Edison, NJ with Dr. Ritesh Amin. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

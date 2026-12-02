@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in Central Jersey | Dr. Ritesh Amin, MD';
-$page_desc = "Leading TMS therapy and interventional psychiatry clinic serving Central Jersey. Fast relief for depression & anxiety in Edison, NJ. (732) 379-1797.";
+$page_title = 'TMS Therapy in Central Jersey | Edison & Kendall Park, NJ';
+$page_desc = 'TMS therapy for Central Jersey at two clinics, Edison and Kendall Park. FDA-cleared for depression and OCD, covered by most plans. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

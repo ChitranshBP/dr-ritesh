@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Dr. Ritesh Amin | TMS Therapy Specialist | Psychiatrist in NJ';
-$page_desc = 'Dr. Ritesh Amin, ABPN psychiatrist, offers TMS therapy, Spravato, and mental health care in Edison, NJ for depression, anxiety & OCD.';
+$page_title = 'Psychiatrist & TMS Therapy in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'Board-certified psychiatrist Dr. Amin offers TMS, Spravato and medication management in Edison and Kendall Park, NJ. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Responsive override for section-title — kept here so it wins over the base rule above */

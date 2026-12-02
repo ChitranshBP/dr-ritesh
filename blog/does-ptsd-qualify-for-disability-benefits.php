@@ -621,6 +621,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Does PTSD Qualify for Disability Benefits? | Dr. Ritesh Amin';
+$page_desc = 'PTSD can qualify for SSDI, VA or workplace protections when it limits daily function. Learn what records help and how a psychiatrist documents your case.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

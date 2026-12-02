@@ -96,7 +96,7 @@ $content = '
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Can OCD Get Worse With Age? Causes & Care | Dr. Amin';
+$page_title = 'Can OCD Get Worse With Age? Causes & Care | Dr. Ritesh Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -287,6 +287,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'OCD symptoms can rise and fall over a lifetime. Learn why they may worsen, what helps, including ERP, medication and Deep TMS, from Dr. Ritesh Amin in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

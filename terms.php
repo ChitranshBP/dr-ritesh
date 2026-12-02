@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Terms of Service | Dr. Ritesh Amin – Psychiatry & TMS in NJ';
-$page_desc = 'Review the terms of service for Dr. Ritesh Amin\'s website and medical practice regarding psychiatric care, privacy, and TMS therapy in NJ.';
+$page_title = 'Terms of Service | Dr. Ritesh Amin, MD | Psychiatry & TMS NJ';
+$page_desc = 'Terms that apply when you use the Dr. Ritesh Amin website, including medical disclaimers, appointment requests and communication for our Edison, NJ practice.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ── Legal Page Styles ── */

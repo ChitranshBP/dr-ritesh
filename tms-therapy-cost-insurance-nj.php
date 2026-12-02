@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy Cost & Insurance Coverage in NJ | Dr. Ritesh Amin";
-$page_desc = "Understand TMS therapy costs and insurance coverage in New Jersey. Medicare, Horizon BCBS, Aetna, Cigna & UnitedHealthcare accepted. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Cost Insurance, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Cost Insurance, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

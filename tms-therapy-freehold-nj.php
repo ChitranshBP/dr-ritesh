@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Freehold, NJ | Dr. Ritesh Amin, MD";
-$page_desc = "Expert TMS therapy serving Freehold, NJ. Comprehensive psychiatric care and drug-free neuromodulation. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Freehold, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'TMS therapy for Freehold, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

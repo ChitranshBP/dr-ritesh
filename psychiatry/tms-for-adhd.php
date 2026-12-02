@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for ADHD | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Innovative neuromodulation for adult ADHD in Edison, NJ. Enhancing focus and executive function without relying solely on stimulants.';
+$page_title = 'TMS Therapy for ADHD in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'What research shows about TMS for ADHD, which uses are FDA-cleared and which are still being studied. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

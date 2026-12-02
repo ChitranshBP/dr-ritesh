@@ -598,6 +598,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Can TMS Make Depression Worse? The TMS Dip | Dr. Ritesh Amin';
+$page_desc = 'Some people feel worse for a short time during TMS, often called the TMS dip. Learn why it happens, how common it is and when to call your doctor.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

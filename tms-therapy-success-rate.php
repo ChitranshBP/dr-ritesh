@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy Success Rate & Results | Dr. Ritesh Amin';
-$page_desc = "Discover the proven success rates and clinical efficacy of TMS therapy for depression and OCD. Real results with Dr. Ritesh Amin in Edison, NJ. (732) 379-1797.";
+$page_title = 'TMS Therapy Success Rate: What Studies Show | Dr. Amin';
+$page_desc = 'What clinical trials and registries report about TMS response and remission for depression, and what affects results. Questions? Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'OCD Treatment in Edison, NJ | Deep TMS & Psychiatry';
-$page_desc = 'Break free from intrusive thoughts with OCD treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared Deep TMS and psychiatric care.';
+$page_title = 'OCD Treatment in Edison, NJ | Deep TMS & Psychiatry Care';
+$page_desc = 'OCD treatment in Edison, NJ: medication management and FDA-cleared Deep TMS with board-certified psychiatrist Dr. Amin. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

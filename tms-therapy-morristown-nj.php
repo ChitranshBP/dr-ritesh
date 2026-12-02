@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Morristown, NJ | Dr. Ritesh Amin, MD";
-$page_desc = "Advanced TMS therapy serving Morristown, NJ. Non-invasive psychiatric neuromodulation for resistant conditions. (732) 379-1797.";
+$page_title = 'TMS Therapy in Morristown, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'TMS therapy for Morristown, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

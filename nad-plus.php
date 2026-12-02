@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'NAD+ Therapy in Edison, NJ | Cellular Energy & Repair';
-$page_desc = 'Discover physician-supervised NAD+ IV infusions at Dr. Ritesh Amin in Edison, NJ to support cellular brain health, energy, and clarity.';
+$page_title = 'NAD+ IV Therapy in Edison, NJ | Physician-Supervised Care';
+$page_desc = 'NAD+ IV infusions in Edison, NJ given under physician supervision. Learn what to expect, session length and costs before you book. Call (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Cellular Health & Vitality';

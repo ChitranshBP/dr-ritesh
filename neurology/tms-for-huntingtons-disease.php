@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Huntington\'s Disease | Dr. Ritesh Amin, NJ';
-$page_desc  = 'Advanced TMS therapy for Huntington\'s Disease symptoms including chorea, cognitive decline, and psychiatric disturbances in Edison, NJ.';
+$page_title = 'TMS for Huntington\'s Disease in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'What research shows about TMS for Huntington\'s disease, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

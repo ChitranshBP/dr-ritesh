@@ -472,7 +472,7 @@ $faq_schema = [
     ]
 ];
 
-$page_title = 'Does TMS Therapy Work for Bipolar Disorder? Benefits';
+$page_title = 'Does TMS Work for Bipolar Disorder? Benefits & Risks';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 
@@ -728,6 +728,7 @@ $extra_css = '
     }
 ';
 
+$page_desc = 'TMS may help the depressive phase of bipolar disorder with careful monitoring for mania. Learn the evidence, risks and who may be a candidate in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Stroke Recovery Treatment in Edison, NJ | TMS Rehab';
-$page_desc  = "Accelerate motor, speech and cognitive recovery with stroke recovery treatment in Edison, NJ. Dr. Ritesh Amin applies targeted magnetic neuroplasticity therapy.";
+$page_title = 'Stroke Recovery Support in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Post-stroke depression, mood and recovery support in Edison, NJ, including questions about TMS alongside rehab, with Dr. Ritesh Amin, MD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

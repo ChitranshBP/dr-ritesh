@@ -245,7 +245,7 @@ HTML;
 
 // Render page layout
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'What Causes Involuntary Movements? | Dr. Ritesh Amin';
+$page_title = 'What Causes Involuntary Movements? Types & Care | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -421,6 +421,7 @@ $extra_css  = '
     .post-faq-answer p { font-size: .875rem; line-height: 1.75; color: var(--color-text-light); margin: 0; word-wrap: break-word; overflow-wrap: break-word; }
 ';
 
+$page_desc = 'Tremors, tics, jerks and twitches have many causes, from medications to Parkinson\'s. Learn the main types, warning signs and when to get evaluated in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

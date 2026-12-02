@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Mercer County, NJ | Princeton Area Neuromodulation";
-$page_desc = "Discover advanced TMS therapy serving Mercer County & Princeton, NJ. FDA-cleared treatment for depression & anxiety with Dr. Ritesh Amin. (732) 379-1797.";
+$page_title = 'TMS Therapy in Mercer County, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Mercer County, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy for Tinnitus Relief in NJ | Dr. Ritesh Amin";
-$page_desc = "Explore innovative TMS therapy for chronic tinnitus and ringing in the ears in New Jersey. Non-invasive auditory cortex neuromodulation. (732) 379-1797.";
+$page_title = 'TMS and Tinnitus: What Research Shows | Dr. Ritesh Amin NJ';
+$page_desc = 'TMS is being studied for tinnitus but is not FDA-cleared for it. Learn the evidence and get help with tinnitus-related anxiety or depression in Edison, NJ.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

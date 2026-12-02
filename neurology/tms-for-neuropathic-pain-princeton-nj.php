@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Neuropathic Pain near Princeton, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Neuropathic Pain near Princeton, NJ. Expert care at our nearby Kendall Park clinic (7 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Neuropathic Pain in Princeton, NJ | Dr. Ritesh Amin';
+$page_desc = 'Ask whether TMS may help neuropathic pain near Princeton, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

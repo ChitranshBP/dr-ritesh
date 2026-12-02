@@ -645,6 +645,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Can Depression Cause Weight Loss? Signs & Help | Dr. Amin';
+$page_desc = 'Depression can change appetite and weight in either direction. Learn when weight loss is a warning sign and how treatment helps, from Dr. Ritesh Amin, MD.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

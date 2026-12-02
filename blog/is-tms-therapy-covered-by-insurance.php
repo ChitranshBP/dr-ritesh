@@ -621,6 +621,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Is TMS Therapy Covered by Insurance? NJ Guide | Dr. Amin';
+$page_desc = 'Most insurers, including Medicare, cover TMS for depression after failed medication trials. Learn the usual criteria and how prior authorization works.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

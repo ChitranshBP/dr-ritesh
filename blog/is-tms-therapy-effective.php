@@ -781,6 +781,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Is TMS Therapy Effective? What Research Says | Dr. Amin';
+$page_desc = 'What clinical trials show about TMS for depression and OCD, how response and remission are measured, and who tends to do best. From Dr. Ritesh Amin, MD.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

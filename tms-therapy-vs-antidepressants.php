@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy vs Antidepressants | Non-Drug Depression Relief NJ";
-$page_desc = "Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.";
+$page_title = 'TMS vs Antidepressants: Pros and Cons | Dr. Ritesh Amin, NJ';
+$page_desc = 'Compare TMS and antidepressant medication: how each works, side effects, time commitment and insurance. Get personal advice in Edison, NJ: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

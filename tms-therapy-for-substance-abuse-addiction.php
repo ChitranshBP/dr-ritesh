@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy for Addiction & Craving Reduction NJ | Dr. Amin";
-$page_desc = "Discover advanced TMS neurostimulation for substance cravings, addiction recovery & relapse prevention in Edison, NJ. Call (732) 379-1797.";
+$page_title = 'TMS and Addiction Recovery in NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Deep TMS is FDA-cleared to help adults quit smoking. Learn what is known about TMS for other addictions and depression in recovery. Edison, NJ: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

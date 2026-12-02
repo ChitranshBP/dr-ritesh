@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Panic Disorder Treatment in Edison, NJ | Dr. Amin';
-$page_desc  = "Stop unexpected panic attacks with specialized panic disorder treatment in Edison, NJ. Dr. Ritesh Amin provides targeted medical care & neuromodulation.";
+$page_title = 'Panic Disorder Treatment in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Panic attacks and panic disorder treated in Edison, NJ with evaluation, medication management and TMS options from Dr. Ritesh Amin, MD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

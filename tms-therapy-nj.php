@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy NJ | Leading TMS Treatment Center in New Jersey";
-$page_desc  = "Top-rated TMS therapy in NJ. Dr. Ritesh Amin, MD leads Central New Jersey's premier TMS treatment center. FDA-cleared, Medicare & in-network insurance accepted.";
+$page_title = 'TMS Therapy in New Jersey | FDA-Cleared Care | Dr. Amin';
+$page_desc = 'TMS therapy in New Jersey with board-certified psychiatrist Dr. Ritesh Amin. Standard, Deep and accelerated TMS for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

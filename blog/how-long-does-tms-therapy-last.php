@@ -612,6 +612,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'How Long Does TMS Therapy Last? Timeline | Dr. Ritesh Amin';
+$page_desc = 'A TMS course usually runs 4 to 6 weeks of daily sessions. Learn how long results can last, when maintenance helps and what affects durability.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

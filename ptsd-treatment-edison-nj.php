@@ -1,6 +1,6 @@
 <?php
-$page_title = "PTSD Treatment & Counseling in Edison, NJ | Trauma Recovery Care";
-$page_desc  = "Break free from trauma with advanced PTSD treatment and counseling in Edison, NJ. Board-certified Dr. Ritesh Amin offers compassionate, non-invasive brain care.";
+$page_title = 'PTSD Treatment in Edison, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'PTSD treatment in Edison, NJ: trauma-informed evaluation, medication management and TMS options with Dr. Ritesh Amin. Most insurance accepted. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -465,7 +465,7 @@ $faq_schema = [
     ]
 ];
 
-$page_title = 'Does TMS Therapy Work for Anxiety? Success Rates & Guide';
+$page_title = 'Does TMS Therapy Work for Anxiety? Research Guide | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 
@@ -721,6 +721,7 @@ $extra_css = '
     }
 ';
 
+$page_desc = 'What studies show about TMS for generalized anxiety, panic and anxiety with depression, and how an Edison, NJ psychiatrist decides if it fits you.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

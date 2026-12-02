@@ -1,6 +1,6 @@
 <?php
-$page_title = "Bipolar Depression Treatment in Edison, NJ | Dr. Ritesh Amin, MD";
-$page_desc = 'Specialized bipolar depression treatment in Edison, NJ. Board-certified psychiatric care, mood stabilization & neuromodulation with Dr. Amin.';
+$page_title = 'Bipolar Disorder Treatment in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'Bipolar disorder care in Edison, NJ: careful diagnosis, mood stabilizer management and depression options with Dr. Ritesh Amin, MD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

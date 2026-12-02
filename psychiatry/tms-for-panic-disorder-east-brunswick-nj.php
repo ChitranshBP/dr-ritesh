@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Panic Disorder near East Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Panic Disorder near East Brunswick, NJ. Expert care at our nearby Kendall Park clinic (8-10 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Panic Disorder in East Brunswick, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help panic disorder near East Brunswick, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

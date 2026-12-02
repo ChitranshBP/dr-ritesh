@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for Major Depression | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'FDA-cleared TMS therapy for Major Depressive Disorder (MDD) in Edison, NJ. A gentle, non-medication approach to lift mood and restore emotional balance.';
+$page_title = 'TMS Therapy for Major Depression in NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'How FDA-cleared TMS treats major depression: what sessions involve, side effects and insurance. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }

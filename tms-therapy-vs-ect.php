@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS vs ECT (Electroconvulsive Therapy) | Dr. Amin';
-$page_desc = "Compare TMS vs ECT for depression. Learn about safety, memory loss risks, anesthesia requirements, and recovery times. Call (732) 379-1797.";
+$page_title = 'TMS vs ECT for Depression: Key Differences | Dr. Ritesh Amin';
+$page_desc = 'TMS needs no anesthesia and does not cause memory loss; ECT is used for severe cases. Compare both and ask Dr. Ritesh Amin in Edison, NJ: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

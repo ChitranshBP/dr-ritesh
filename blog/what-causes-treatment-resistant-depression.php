@@ -317,8 +317,8 @@ $faq_schema = [
 $extra_head = '<script type="application/ld+json">' . "\n" . json_encode($article_schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n" . '</script>' . "\n" .
               '<script type="application/ld+json">' . "\n" . json_encode($faq_schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n" . '</script>';
 
-$page_title = 'What Causes Treatment-Resistant Depression? Causes & Risks';
-$page_desc  = 'Discover the common causes of treatment-resistant depression and factors that may affect recovery, with personalized mental health care in Edison, NJ.';
+$page_title = 'What Causes Treatment-Resistant Depression? | Dr. Amin';
+$page_desc = 'Why some depression does not respond to medication: missed diagnoses, dosing, other illnesses and biology. Plus the options that can help next, in NJ.';
 $body_class = 'bg-beige-dark';
 
 $extra_css = '

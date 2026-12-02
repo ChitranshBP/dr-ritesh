@@ -1,6 +1,6 @@
 <?php
-$page_title = "Holistic & Interventional Psychiatry in NJ | Dr. Ritesh Amin";
-$page_desc = "Experience holistic and interventional psychiatry in New Jersey. Integrating brain stimulation, nutrition, lifestyle & psychiatric medicine. (732) 379-1797.";
+$page_title = 'Holistic & Interventional Psychiatry in NJ | Dr. Ritesh Amin';
+$page_desc = 'Whole-person psychiatry in Edison, NJ: lifestyle, sleep and medication review alongside TMS and Spravato when needed. Book with Dr. Ritesh Amin: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'Medication Management in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'Expert psychiatric medication management with Dr. Ritesh Amin in Edison, NJ. Personalized treatment plans, monitoring, and compassionate care.';
+$page_title = 'Medication Management in Edison, NJ | Psychiatrist Dr. Amin';
+$page_desc = 'Psychiatric medication management in Edison and Kendall Park, NJ: careful dosing, side-effect checks and telehealth follow-ups. Most insurance. (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Personalized Psychiatric Care';

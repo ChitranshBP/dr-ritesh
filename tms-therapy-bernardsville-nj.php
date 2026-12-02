@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Bernardsville, NJ | Dr. Ritesh Amin";
-$page_desc = "Leading TMS brain stimulation for Bernardsville, NJ. Non-invasive relief for treatment-resistant depression. (732) 379-1797.";
+$page_title = 'TMS Therapy in Bernardsville, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Bernardsville, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

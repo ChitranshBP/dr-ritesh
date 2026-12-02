@@ -367,7 +367,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Is TMS Therapy Safe? Risks & Side Effects | Dr. Amin';
+$page_title = 'Is TMS Therapy Safe? Risks & Side Effects | Dr. Ritesh Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -800,6 +800,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'TMS is non-invasive and needs no anesthesia. Learn the common side effects, the rare risks, who should not have TMS and how clinics keep sessions safe.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

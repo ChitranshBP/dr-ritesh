@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in Metuchen, NJ | Dr. Ritesh Amin, MD';
-$page_desc = "Premier TMS therapy and psychiatric care for Metuchen, NJ residents. Medication-free depression and OCD treatment. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Metuchen, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'TMS therapy for Metuchen, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

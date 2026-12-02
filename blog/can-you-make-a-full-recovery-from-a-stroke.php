@@ -246,7 +246,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Can You Make a Full Recovery From a Stroke? | Dr. Amin';
+$page_title = 'Can You Fully Recover From a Stroke? Guide | Dr. Ritesh Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -613,6 +613,7 @@ $faq_schema = [
 $extra_head = '<script type="application/ld+json">' . "\n" . json_encode($article_schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n" . '</script>' . "\n" .
               '<script type="application/ld+json">' . "\n" . json_encode($faq_schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n" . '</script>';
 
+$page_desc = 'Stroke recovery varies widely. Learn what shapes recovery, the role of rehab, how post-stroke depression affects progress and where TMS research stands.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

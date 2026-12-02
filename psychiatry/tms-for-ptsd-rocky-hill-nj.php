@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for PTSD near Rocky Hill, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for PTSD near Rocky Hill, NJ. Expert care at our nearby Kendall Park clinic (4-5 mi). Call (732) 379-1797.';
+$page_title = 'TMS Therapy for PTSD in Rocky Hill, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Ask whether TMS may help PTSD symptoms near Rocky Hill, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

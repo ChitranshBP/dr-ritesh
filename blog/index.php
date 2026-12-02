@@ -266,8 +266,8 @@ $posts = [
 // DO NOT EDIT BELOW THIS LINE
 // ─────────────────────────────────────────────
 
-$page_title = 'Blog — Advanced Psychiatry & TMS Therapy | Dr. Ritesh Amin, MD';
-$page_desc = 'Expert insights on TMS therapy, Spravato, ketamine, depression, anxiety, and psychiatric care from Dr. Ritesh Amin, MD — Edison, NJ.';
+$page_title = 'TMS, Depression & Mental Health Blog | Dr. Ritesh Amin, NJ';
+$page_desc = 'Plain-language articles on TMS, Spravato, ketamine, depression, anxiety, OCD and PTSD from Dr. Ritesh Amin, MD, a board-certified psychiatrist in Edison, NJ.';
 $body_class = 'bg-beige-dark';
 $extra_css = '
     .blog-hero {

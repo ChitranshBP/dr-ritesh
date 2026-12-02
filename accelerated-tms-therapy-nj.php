@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Accelerated TMS Therapy in NJ | Rapid Depression Care';
-$page_desc = "Discover Accelerated TMS therapy protocols (SAINT) in New Jersey. Achieve rapid depression remission in days instead of weeks. Call (732) 379-1797.";
+$page_title = 'Accelerated TMS Therapy (iTBS) in NJ | Dr. Ritesh Amin';
+$page_desc = 'Accelerated TMS uses short theta-burst sessions, FDA-cleared for depression. Ask Dr. Ritesh Amin in Edison, NJ if it fits you. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

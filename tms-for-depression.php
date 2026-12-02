@@ -1,7 +1,7 @@
 <?php
 // Meta Information
 $page_title = 'TMS Therapy for Depression in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-approved Transcranial Magnetic Stimulation (TMS) for treatment-resistant depression in Edison, NJ. A drug-free path to lasting relief.';
+$page_desc = 'FDA-cleared TMS therapy for depression that hasn\'t improved with medication. Daily outpatient sessions in Edison, NJ, no anesthesia. Call (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Psychiatry & Neuromodulation';

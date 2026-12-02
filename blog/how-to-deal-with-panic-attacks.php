@@ -294,7 +294,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'How to Deal with Panic Attacks: Immediate Relief & TMS';
+$page_title = 'How to Deal With Panic Attacks: Relief Steps | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -544,6 +544,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'Practical steps to ride out a panic attack, how to lower how often they happen, and when to see a psychiatrist about treatment. From Dr. Ritesh Amin, MD.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

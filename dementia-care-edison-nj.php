@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Dementia & Alzheimer\'s Care in Edison, NJ | Dr. Amin';
-$page_desc = 'Supportive dementia and Alzheimer\'s care in Edison, NJ. Dr. Ritesh Amin uses non-invasive neuromodulation to support memory & cognition.';
+$page_title = 'Dementia & Memory Care in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Memory concerns and dementia-related mood or behavior changes evaluated by Dr. Ritesh Amin, MD in Edison, NJ. Family-centered care. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

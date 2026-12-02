@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Cranford, NJ | Dr. Ritesh Amin, MD";
-$page_desc = "Premier TMS therapy serving Cranford, NJ. Break through medication-resistant depression with Dr. Amin. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Cranford, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'TMS therapy for Cranford, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

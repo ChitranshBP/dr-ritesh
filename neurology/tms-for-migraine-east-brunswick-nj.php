@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Chronic Migraine near East Brunswick, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Chronic Migraine near East Brunswick, NJ. Expert care at our nearby Kendall Park clinic (8-10 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Chronic Migraine in East Brunswick, NJ | Dr. Amin';
+$page_desc = 'Non-drug neuromodulation options for chronic migraine near East Brunswick, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

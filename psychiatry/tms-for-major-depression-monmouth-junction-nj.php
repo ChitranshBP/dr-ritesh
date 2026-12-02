@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Major Depression near Monmouth Junction, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Major Depression near Monmouth Junction, NJ. Expert care at our nearby Kendall Park clinic (3 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Major Depression in Monmouth Junction, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS therapy for major depression near Monmouth Junction, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

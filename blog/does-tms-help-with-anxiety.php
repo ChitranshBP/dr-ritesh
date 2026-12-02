@@ -203,7 +203,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Does TMS Help with Anxiety? Complete Guide | Dr. Amin';
+$page_title = 'Does TMS Help With Anxiety? What to Know | Dr. Ritesh Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -394,6 +394,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'TMS is FDA-cleared for depression and OCD, and Deep TMS for anxious depression. Learn where anxiety fits and who may benefit, from Dr. Ritesh Amin in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

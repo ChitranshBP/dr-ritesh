@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for PTSD | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Innovative TMS therapy for Post-Traumatic Stress Disorder (PTSD) in Edison, NJ. Helping patients process trauma and reclaim control of their lives.';
+$page_title = 'TMS Therapy for PTSD in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'What research shows about TMS for PTSD, which uses are FDA-cleared and which are still being studied. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

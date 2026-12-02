@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Treatment-Resistant Depression | Dr. Amin';
-$page_desc  = 'Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.';
+$page_title = 'TMS for Resistant Depression in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'How FDA-cleared TMS treats treatment-resistant depression: what sessions involve, side effects and insurance. Dr. Ritesh Amin, Edison NJ. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

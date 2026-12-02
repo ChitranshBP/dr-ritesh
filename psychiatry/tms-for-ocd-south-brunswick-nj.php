@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for OCD near South Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for OCD near South Brunswick, NJ. Expert care at our nearby Kendall Park clinic (Local Township). Call (732) 379-1797.';
+$page_title = 'TMS Therapy for OCD in South Brunswick, NJ | Dr. Ritesh Amin';
+$page_desc = 'FDA-cleared Deep TMS for OCD near South Brunswick, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

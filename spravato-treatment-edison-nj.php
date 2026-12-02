@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Spravato Treatment in Edison, NJ | Certified REMS Care';
-$page_desc  = "Certified Spravato® (esketamine) nasal spray treatment in Edison, NJ for treatment-resistant depression. Administered under Dr. Ritesh Amin's medical oversight.";
+$page_title = 'Spravato Treatment in Edison, NJ | REMS-Certified | Dr. Amin';
+$page_desc = 'Spravato (esketamine) nasal spray for treatment-resistant depression in a REMS-certified Edison, NJ clinic, 2-hour monitoring. Insurance help: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

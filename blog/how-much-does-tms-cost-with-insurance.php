@@ -116,7 +116,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'How Much Does TMS Cost With Insurance? | Dr. Amin';
+$page_title = 'How Much Does TMS Cost With Insurance in NJ? | Dr. Amin';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -307,6 +307,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'With insurance, TMS costs usually come down to your deductible, co-pays and prior authorization. Learn what to ask your plan, from Dr. Ritesh Amin in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

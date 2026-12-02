@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Stroke Recovery | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Advanced TMS therapy for Stroke Recovery in Edison, NJ. Treating motor weakness, paralysis, aphasia, and post-stroke depression with precision neuromodulation.';
+$page_title = 'TMS Therapy for Stroke Recovery in NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'What research shows about TMS for stroke recovery, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

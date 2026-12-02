@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Parkinson\'s Symptoms near Plainsboro, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Parkinson\'s Symptoms near Plainsboro, NJ. Expert care at our nearby Kendall Park clinic (5 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Parkinson\'s Symptoms in Plainsboro, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help Parkinson\'s symptoms near Plainsboro, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

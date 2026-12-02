@@ -649,6 +649,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'How to Get Evaluated for Spravato Therapy in NJ | Dr. Amin';
+$page_desc = 'Steps to find out if Spravato is right for you: depression history, past medications, REMS rules and insurance approval, explained by Dr. Ritesh Amin.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

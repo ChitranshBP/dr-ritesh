@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Major Depression near Dayton, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Major Depression near Dayton, NJ. Expert care at our nearby Kendall Park clinic (3-4 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Major Depression in Dayton, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'FDA-cleared TMS therapy for major depression near Dayton, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

@@ -1,6 +1,6 @@
 <?php
-$page_title = "Ketamine Therapy in Edison, NJ | Physician-Supervised Infusions";
-$page_desc = 'Rapid relief with physician-supervised Ketamine therapy in Edison, NJ. Custom protocols for severe depression, anxiety & chronic pain.';
+$page_title = 'Ketamine Therapy in Edison, NJ | IV Infusions | Dr. Amin';
+$page_desc = 'IV ketamine infusions for treatment-resistant depression in Edison, NJ, monitored by Dr. Ritesh Amin. Off-label use, self-pay with financing. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

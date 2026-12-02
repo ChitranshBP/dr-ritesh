@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for OCD | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'FDA-cleared deep TMS therapy for Obsessive-Compulsive Disorder (OCD) in Edison, NJ. Break the cycle of intrusive thoughts and compulsions.';
+$page_title = 'TMS Therapy for OCD in Edison, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'How FDA-cleared Deep TMS treats OCD: what sessions involve, side effects and insurance. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

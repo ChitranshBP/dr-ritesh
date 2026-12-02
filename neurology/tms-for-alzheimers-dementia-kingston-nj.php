@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Alzheimer\'s & Dementia near Kingston, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Alzheimer\'s & Dementia near Kingston, NJ. Expert care at our nearby Kendall Park clinic (2 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Alzheimer\'s & Dementia in Kingston, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help memory and mood changes in dementia near Kingston, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

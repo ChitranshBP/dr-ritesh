@@ -1,6 +1,6 @@
 <?php
-$page_title = "Book a TMS Therapy Consultation in NJ | Dr. Ritesh Amin";
-$page_desc = "Schedule your comprehensive TMS therapy evaluation and brain mapping consultation with Dr. Ritesh Amin in Edison, NJ. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Consultation, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Consultation, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

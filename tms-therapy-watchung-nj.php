@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Watchung, NJ | Dr. Ritesh Amin \u2013 Psychiatry";
-$page_desc = "Compassionate TMS therapy serving Watchung, NJ. Drug-free relief for depression, anxiety, and OCD. Call (732) 379-1797.";
+$page_title = 'TMS Therapy in Watchung, NJ | Psychiatrist Dr. Ritesh Amin';
+$page_desc = 'TMS therapy for Watchung, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

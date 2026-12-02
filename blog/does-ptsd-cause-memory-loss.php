@@ -645,6 +645,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Does PTSD Cause Memory Loss? Brain Effects | Dr. Ritesh Amin';
+$page_desc = 'PTSD can affect memory and concentration. Learn why trauma changes how the brain stores memories and which treatments can help, from Dr. Ritesh Amin, MD.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

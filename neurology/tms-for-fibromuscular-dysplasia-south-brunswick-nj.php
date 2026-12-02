@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for FMD near South Brunswick, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Fibromuscular Dysplasia near South Brunswick, NJ. Expert care at our nearby Kendall Park clinic (Local Township). Call (732) 379-1797.';
+$page_title = 'TMS for FMD in South Brunswick, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'Ask whether TMS may help symptoms tied to fibromuscular dysplasia near South Brunswick, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

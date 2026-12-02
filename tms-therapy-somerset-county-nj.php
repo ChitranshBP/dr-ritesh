@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy in Somerset County, NJ | Dr. Ritesh Amin";
-$page_desc = "Advanced TMS therapy serving Somerset County, NJ. Drug-free depression and OCD treatment near Bridgewater, Franklin & Basking Ridge. (732) 379-1797.";
+$page_title = 'TMS Therapy in Somerset County, NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'TMS therapy for Somerset County, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

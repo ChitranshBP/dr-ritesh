@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Resistant Depression near South Brunswick, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Treatment-Resistant Depression near South Brunswick, NJ. Expert care at our Kendall Park clinic (Local Township). Call (732) 379-1797.';
+$page_title = 'Resistant Depression TMS in South Brunswick, NJ | Dr. Amin';
+$page_desc = 'FDA-cleared TMS therapy for treatment-resistant depression near South Brunswick, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

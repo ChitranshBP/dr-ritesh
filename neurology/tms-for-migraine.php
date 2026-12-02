@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for Chronic Migraines | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'FDA-cleared TMS therapy for chronic migraines in Edison, NJ. A preventative, non-medication approach to reduce the frequency and severity of migraine attacks.';
+$page_title = 'TMS Therapy for Chronic Migraine in NJ | Dr. Ritesh Amin, MD';
+$page_desc = 'How neuromodulation is used for chronic migraine: options, evidence and what visits involve. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

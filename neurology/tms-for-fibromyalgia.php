@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for Fibromyalgia | Dr. Ritesh Amin – Edison, NJ';
-$page_desc  = 'Advanced TMS therapy for Fibromyalgia — targeting central sensitization to reduce widespread pain, fatigue, and cognitive fog in Edison, NJ.';
+$page_title = 'TMS Therapy for Fibromyalgia in Edison, NJ | Dr. Ritesh Amin';
+$page_desc = 'What research shows about TMS for fibromyalgia, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

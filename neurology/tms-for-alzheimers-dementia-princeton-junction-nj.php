@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Alzheimer\'s near Princeton Junction, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Alzheimer\'s & Dementia near Princeton Junction, NJ. Expert care at our nearby Kendall Park clinic (6-7 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Dementia in Princeton Junction, NJ | Dr. Ritesh Amin';
+$page_desc = 'Ask whether TMS may help memory and mood changes in dementia near Princeton Junction, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

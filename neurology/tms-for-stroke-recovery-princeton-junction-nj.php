@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Stroke Recovery near Princeton Junction, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS for Stroke Recovery near Princeton Junction, NJ. Expert care at our nearby Kendall Park clinic (6-7 mi). Call (732) 379-1797.';
+$page_title = 'TMS for Stroke Recovery in Princeton Junction, NJ | Dr. Amin';
+$page_desc = 'Ask whether TMS may help recovery after a stroke near Princeton Junction, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

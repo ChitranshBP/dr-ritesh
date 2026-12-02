@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Depression Treatment in Edison, NJ | TMS & Spravato';
-$page_desc = 'Overcome depression with specialized care in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared TMS therapy, Spravato & psychiatric care.';
+$page_title = 'Depression Treatment in Edison, NJ | TMS & Spravato Care';
+$page_desc = 'Depression treatment in Edison, NJ: evaluation, medication management, TMS and Spravato with board-certified psychiatrist Dr. Ritesh Amin. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

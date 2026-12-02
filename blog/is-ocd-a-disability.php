@@ -605,6 +605,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Is OCD a Disability? Rights & Benefits Guide | Dr. Amin';
+$page_desc = 'OCD can count as a disability under the ADA and for SSDI when it limits daily life. Learn your rights, what records help and treatment options in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

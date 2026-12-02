@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Anxiety Treatment in Edison, NJ | Therapy & TMS Care';
-$page_desc  = "Find lasting calm with evidence-based anxiety treatment in Edison, NJ. Dr. Ritesh Amin provides psychiatric evaluations, therapy & FDA-cleared TMS for anxiety.";
+$page_title = 'Anxiety Treatment in Edison, NJ | Psychiatrist Dr. Amin';
+$page_desc = 'Anxiety treatment in Edison, NJ: psychiatric evaluation, medication management and TMS options with Dr. Ritesh Amin. Free insurance check. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

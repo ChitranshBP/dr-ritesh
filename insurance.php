@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Insurance & Financing | TMS & Psychiatry NJ | Dr. Amin';
-$page_desc = 'Check insurance coverage for TMS therapy, Spravato, and psychiatry at Dr. Ritesh Amin in Edison, NJ. Major plans accepted & flexible financing.';
+$page_title = 'Insurance & Financing for TMS and Psychiatry NJ | Dr. Amin';
+$page_desc = 'In-network with Aetna, Cigna, Horizon, UnitedHealthcare, Medicare and more. We handle TMS and Spravato prior authorizations. Free check: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ══════════════════════════════════════════

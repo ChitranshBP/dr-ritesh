@@ -275,7 +275,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Who Is a Good Candidate for TMS Therapy? | Dr. Amin';
+$page_title = 'Who Is a Good Candidate for TMS Therapy? | Dr. Amin NJ';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -466,6 +466,7 @@ $extra_css  = '
     }
 ';
 
+$page_desc = 'TMS often suits adults with depression who have not improved on antidepressants. Learn the criteria, who should not have TMS and how to get evaluated.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

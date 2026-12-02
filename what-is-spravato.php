@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'What is Spravato® (Esketamine)? | Edison, NJ';
-$page_desc = 'Learn how Spravato (esketamine) nasal spray offers rapid relief for treatment-resistant depression in Edison, NJ. FDA-approved & covered by insurance.';
+$page_title = 'What Is Spravato (Esketamine)? Guide | Dr. Ritesh Amin, NJ';
+$page_desc = 'Spravato is an FDA-approved esketamine nasal spray for treatment-resistant depression, given in certified clinics. Learn how it works. Call (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'A New Era in Depression Treatment';

@@ -703,6 +703,8 @@ $extra_css = '
     }
 ';
 
+$page_title = 'Does TMS Cause Memory Loss? Side Effects | Dr. Ritesh Amin';
+$page_desc = 'TMS is not ECT and is not linked to memory loss. Learn the real side effects of TMS therapy and how it differs from ECT, from Dr. Ritesh Amin in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

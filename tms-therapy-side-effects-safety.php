@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy Side Effects & Safety Profile | Dr. Ritesh Amin NJ";
-$page_desc = "Learn about TMS therapy side effects and safety. Non-systemic, non-invasive treatment with zero memory loss or weight gain. Call (732) 379-1797.";
+$page_title = 'TMS Therapy Side Effects & Safety | Dr. Ritesh Amin, NJ';
+$page_desc = 'TMS side effects are usually mild, like scalp discomfort or headache, and seizures are rare. Learn what to expect from Dr. Amin in Edison, NJ: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
