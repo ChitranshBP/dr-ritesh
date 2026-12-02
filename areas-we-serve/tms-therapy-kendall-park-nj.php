@@ -466,5 +466,18 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
 
 <?php
 $custom_map_url = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.746113941611!2d-74.54187534793232!3d40.4366203980124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eab44e387c33f59%3A0x37c7a36b3993147c!2sDr.%20Ritesh%20Amin%20-%20Neurologist!5e0!3m2!1sen!2sin!4v1784546913622!5m2!1sen!2sin";
+?>
+<section class="py-12 bg-beige" id="related-care" aria-label="Related care">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-2xl font-serif text-midnight font-bold mb-4">Related Care at Our NJ Clinics</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-base">
+            <li><a href="/psychiatrist-kendall-park-nj" class="text-gold font-semibold hover:underline">Psychiatrist in Kendall Park, NJ</a></li>
+            <li><a href="/locations" class="text-gold font-semibold hover:underline">Our Edison and Kendall Park locations</a></li>
+            <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
+        </ul>
+        <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="/contact" class="text-gold font-semibold">contact form</a>.</p>
+    </div>
+</section>
+<?php
 include __DIR__ . '/../footer.php';
 ?>

@@ -412,4 +412,16 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<section class="py-12 bg-beige" id="related-care" aria-label="Related care">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-2xl font-serif text-midnight font-bold mb-4">Related Care at Our NJ Clinics</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-base">
+            <li><a href="/spravato-cost-insurance-nj" class="text-gold font-semibold hover:underline">Spravato cost and insurance coverage in NJ</a></li>
+            <li><a href="/tms-vs-spravato" class="text-gold font-semibold hover:underline">TMS vs Spravato: how to choose</a></li>
+            <li><a href="/treatment-resistant-depression-nj" class="text-gold font-semibold hover:underline">Treatment-resistant depression options in NJ</a></li>
+        </ul>
+        <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="#consultation-form" class="text-gold font-semibold">consultation form</a>.</p>
+    </div>
+</section>
+
 <?php include __DIR__ . '/footer.php'; ?>

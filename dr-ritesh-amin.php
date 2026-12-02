@@ -316,4 +316,17 @@ include 'header.php';
         </div>
     </section>
 
+<section class="py-12 bg-beige" id="related-care" aria-label="Related care">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-2xl font-serif text-midnight font-bold mb-4">Related Care at Our NJ Clinics</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-base">
+            <li><a href="/psychiatrist-edison-nj" class="text-gold font-semibold hover:underline">Board-certified psychiatrist in Edison, NJ</a></li>
+            <li><a href="/psychiatrist-kendall-park-nj" class="text-gold font-semibold hover:underline">Psychiatrist in Kendall Park, NJ</a></li>
+            <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
+            <li><a href="/online-psychiatrist-nj" class="text-gold font-semibold hover:underline">Online psychiatrist for NJ adults (telehealth)</a></li>
+        </ul>
+        <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="/contact" class="text-gold font-semibold">contact form</a>.</p>
+    </div>
+</section>
+
 <?php include 'footer.php'; ?>
