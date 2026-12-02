@@ -5,7 +5,7 @@
                 <!-- Brand Column -->
                 <div class="footer-brand">
                     <a href="/" class="logo mb-6 inline-block">
-                        <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="footer-logo">
+                        <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="footer-logo" width="660" height="209" loading="lazy">
                     </a>
                     <p class="text-white/60 mt-4 leading-relaxed font-light text-sm">Providing advanced, compassionate care and innovative TMS therapy for individuals in New Jersey seeking profound mental wellness.</p>
                     <div class="mt-6 space-y-2 text-sm font-light">

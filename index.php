@@ -246,8 +246,8 @@ include 'header.php';
             <div class="services-track" id="servicesTrack">
                 <!-- Service Card 1 -->
                 <div class="service-card">
-                    <img src="assets/images/psychiatry_tms_therapy.png" alt="Psychiatry TMS Therapy"
-                        class="service-img">
+                    <img src="assets/images/psychiatry_tms_therapy.png" alt="Psychiatry TMS therapy for depression, OCD and anxiety in Edison, NJ"
+                        class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Psychiatry</span>
                     <div class="service-content">
@@ -266,7 +266,7 @@ include 'header.php';
 
                 <!-- Service Card 2 -->
                 <div class="service-card">
-                    <img src="assets/images/neurology_tms_therapy.png" alt="Neurology TMS Therapy" class="service-img">
+                    <img src="assets/images/neurology_tms_therapy.png" alt="Neurology TMS therapy at Dr. Ritesh Amin's NJ clinics" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Neuromodulation</span>
                     <div class="service-content">
@@ -285,7 +285,7 @@ include 'header.php';
 
                 <!-- Service Card 3 -->
                 <div class="service-card">
-                    <img src="assets/images/spravato_treatment.png" alt="Spravato Treatment" class="service-img">
+                    <img src="assets/images/spravato_treatment.png" alt="Spravato esketamine treatment for depression in New Jersey" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Esketamine</span>
                     <div class="service-content">
@@ -304,7 +304,7 @@ include 'header.php';
 
                 <!-- Service Card 4 -->
                 <div class="service-card">
-                    <img src="assets/images/ketamine_therapy.png" alt="Ketamine Therapy" class="service-img">
+                    <img src="assets/images/ketamine_therapy.png" alt="Physician-supervised ketamine therapy in Edison, NJ" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Infusion Therapy</span>
                     <div class="service-content">
@@ -675,8 +675,8 @@ include 'header.php';
         <div class="about-grid">
             <div class="about-image reveal">
                 <div class="about-img-frame">
-                    <img src="/assets/images/dr-ritesh-hero.webp" alt="Dr. Ritesh Amin Providing Care"
-                        class="portrait-img">
+                    <img src="/assets/images/dr-ritesh-hero.webp" alt="Dr. Ritesh Amin, MD, board-certified psychiatrist in Edison, NJ"
+                        class="portrait-img" width="1024" height="1536" loading="lazy">
                 </div>
             </div>
             <div class="about-content reveal delay-1">
@@ -788,7 +788,7 @@ include 'header.php';
 
             <!-- Right: Large Clean Image -->
             <div class="tms-image-col reveal delay-1">
-                <img src="assets/images/magstim device.jpg" alt="TMS Therapy" class="tms-oak-image">
+                <img src="assets/images/magstim device.jpg" alt="Magstim TMS therapy system used at Dr. Ritesh Amin's practice" class="tms-oak-image" width="1200" height="675" loading="lazy">
             </div>
 
         </div>

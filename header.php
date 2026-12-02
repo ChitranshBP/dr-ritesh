@@ -286,8 +286,8 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
         <div class="container nav-container">
             <!-- Logo -->
             <a href="/" class="logo">
-                <img src="/assets/logo/Dr.-Ritesh-Amin-main.png" alt="Dr. Ritesh Amin" class="logo-main">
-                <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="logo-white">
+                <img src="/assets/logo/Dr.-Ritesh-Amin-main.png" alt="Dr. Ritesh Amin" class="logo-main" width="660" height="209">
+                <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="logo-white" width="660" height="209">
             </a>
 
             <!-- Desktop nav links -->
