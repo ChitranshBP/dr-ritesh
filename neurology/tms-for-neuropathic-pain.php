@@ -740,4 +740,14 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<section class="py-12 bg-beige" id="related-care" aria-label="Related care">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-2xl font-serif text-midnight font-bold mb-4">Related Care at Our NJ Clinics</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-base">
+            <li><a href="/neuropathy-treatment-kendall-park-nj" class="text-gold font-semibold hover:underline">Neuropathy care in Kendall Park</a></li>
+            <li><a href="/conditions" class="text-gold font-semibold hover:underline">All conditions we treat</a></li>
+        </ul>
+    </div>
+</section>
+
 <?php include __DIR__ . '/../footer.php'; ?>

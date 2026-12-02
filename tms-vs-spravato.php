@@ -302,4 +302,14 @@ foreach ($faqs as [$q, $a]): ?>
     </div>
 </section>
 
+<section class="py-12 bg-beige" id="related-care" aria-label="Related care">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-2xl font-serif text-midnight font-bold mb-4">Related Care at Our NJ Clinics</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-base">
+            <li><a href="/spravato-vs-ketamine" class="text-gold font-semibold hover:underline">Spravato vs ketamine: how they differ</a></li>
+            <li><a href="/spravato-for-treatment-resistant-depression" class="text-gold font-semibold hover:underline">Spravato for treatment-resistant depression</a></li>
+        </ul>
+    </div>
+</section>
+
 <?php include __DIR__ . '/footer.php'; ?>

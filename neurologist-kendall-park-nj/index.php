@@ -498,6 +498,10 @@ $custom_map_url = "https://maps.google.com/maps?q=Dr.+Ritesh+Amin+-+Neurologist+
             <li><a href="/psychiatrist-kendall-park-nj" class="text-gold font-semibold hover:underline">Psychiatrist in Kendall Park, NJ</a></li>
             <li><a href="/locations" class="text-gold font-semibold hover:underline">Our Edison and Kendall Park locations</a></li>
             <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
+            <li><a href="/headache-migraine-evaluation-kendall-park-nj" class="text-gold font-semibold hover:underline">Headache and migraine evaluation in Kendall Park</a></li>
+            <li><a href="/seizure-evaluation-kendall-park-nj" class="text-gold font-semibold hover:underline">Seizure evaluation in Kendall Park</a></li>
+            <li><a href="/neuropathy-treatment-kendall-park-nj" class="text-gold font-semibold hover:underline">Neuropathy care in Kendall Park</a></li>
+            <li><a href="/memory-loss-evaluation-kendall-park-nj" class="text-gold font-semibold hover:underline">Memory loss evaluation in Kendall Park</a></li>
         </ul>
         <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="/contact" class="text-gold font-semibold">contact form</a>.</p>
     </div>

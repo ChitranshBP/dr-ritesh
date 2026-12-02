@@ -419,6 +419,7 @@ include __DIR__ . '/_ai-summary-partial.php';
             <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
             <li><a href="/online-psychiatrist-nj" class="text-gold font-semibold hover:underline">Online psychiatrist for NJ adults (telehealth)</a></li>
             <li><a href="/psychiatrist-kendall-park-nj" class="text-gold font-semibold hover:underline">Psychiatrist in Kendall Park, NJ</a></li>
+            <li><a href="/conditions" class="text-gold font-semibold hover:underline">All conditions we treat</a></li>
         </ul>
         <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="#consultation-form" class="text-gold font-semibold">consultation form</a>.</p>
     </div>

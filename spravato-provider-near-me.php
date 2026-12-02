@@ -267,6 +267,8 @@ include __DIR__ . '/_consultation-form-partial.php';
             <li><a href="/spravato-cost-insurance-nj" class="text-gold font-semibold hover:underline">Spravato cost and insurance coverage in NJ</a></li>
             <li><a href="/tms-vs-spravato" class="text-gold font-semibold hover:underline">TMS vs Spravato: how to choose</a></li>
             <li><a href="/treatment-resistant-depression-nj" class="text-gold font-semibold hover:underline">Treatment-resistant depression options in NJ</a></li>
+            <li><a href="/spravato-for-treatment-resistant-depression" class="text-gold font-semibold hover:underline">Spravato for treatment-resistant depression</a></li>
+            <li><a href="/spravato-vs-ketamine" class="text-gold font-semibold hover:underline">Spravato vs ketamine: how they differ</a></li>
         </ul>
         <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="/contact" class="text-gold font-semibold">contact form</a>.</p>
     </div>

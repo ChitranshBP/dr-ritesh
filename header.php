@@ -441,6 +441,14 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </a>
                     <div class="dropdown-content">
+                        <a href="/conditions">
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span>
+                            <span class="dd-label">Conditions We Treat<span class="dd-label-sub">Every condition, one page each</span></span>
+                        </a>
+                        <a href="/treatments">
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span>
+                            <span class="dd-label">Treatments We Offer<span class="dd-label-sub">TMS, Spravato, ketamine &amp; more</span></span>
+                        </a>
                         <a href="/reviews">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
@@ -473,6 +481,10 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         <a href="/tms-vs-spravato">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span>
                             <span class="dd-label">TMS vs Spravato<span class="dd-label-sub">Compare the two options</span></span>
+                        </a>
+                        <a href="/spravato-vs-ketamine">
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span>
+                            <span class="dd-label">Spravato vs Ketamine<span class="dd-label-sub">Nasal spray or infusion?</span></span>
                         </a>
                         <a href="/locations">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -579,12 +591,15 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </svg>
                     </button>
                     <div class="accordion-panel">
+                        <a href="/conditions">Conditions We Treat</a>
+                        <a href="/treatments">Treatments We Offer</a>
                         <a href="/reviews">Patient Testimonials</a>
                         <a href="/faq">Patient FAQs</a>
                         <a href="/insurance">Insurance & Financing</a>
                         <a href="/blog/">Wellness Blog</a>
                         <a href="/spravato-cost-insurance-nj">Spravato Cost &amp; Insurance</a>
                         <a href="/tms-vs-spravato">TMS vs Spravato</a>
+                        <a href="/spravato-vs-ketamine">Spravato vs Ketamine</a>
                         <a href="/locations">Locations</a>
                     </div>
                 </div>

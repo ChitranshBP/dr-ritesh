@@ -34,6 +34,8 @@
                         <li><a href="/psychiatry/tms-for-ptsd">PTSD</a></li>
                         <li><a href="/psychiatry/tms-for-ocd">OCD</a></li>
                         <li><a href="/psychiatry/tms-for-adhd">ADHD</a></li>
+                        <li><a href="/tms-for-anxious-depression-nj">Anxious Depression</a></li>
+                        <li><a href="/postpartum-depression-treatment-nj">Postpartum Depression</a></li>
                     </ul>
                 </div>
 
@@ -46,6 +48,10 @@
                         <li><a href="/neurology/tms-for-parkinsons-symptoms">Parkinson's Symptoms</a></li>
                         <li><a href="/neurology/tms-for-alzheimers-dementia">Alzheimer's & Dementia</a></li>
                         <li><a href="/neurology/tms-for-migraine">Chronic Migraine</a></li>
+                        <li><a href="/headache-migraine-evaluation-kendall-park-nj">Headache Evaluation</a></li>
+                        <li><a href="/seizure-evaluation-kendall-park-nj">Seizure Evaluation</a></li>
+                        <li><a href="/neuropathy-treatment-kendall-park-nj">Neuropathy</a></li>
+                        <li><a href="/memory-loss-evaluation-kendall-park-nj">Memory Loss Evaluation</a></li>
                     </ul>
                 </div>
 
@@ -87,11 +93,15 @@
                 <div class="footer-links">
                     <h4 class="footer-heading">Resources</h4>
                     <ul>
+                        <li><a href="/conditions">Conditions We Treat</a></li>
+                        <li><a href="/treatments">Treatments We Offer</a></li>
                         <li><a href="/insurance">Insurance & Financing</a></li>
                         <li><a href="/faq">Patient FAQs</a></li>
                         <li><a href="/contact">Physician Referral</a></li>
                         <li><a href="/reviews">Patient Testimonials</a></li>
                         <li><a href="/tms-vs-spravato">TMS vs Spravato</a></li>
+                        <li><a href="/spravato-vs-ketamine">Spravato vs Ketamine</a></li>
+                        <li><a href="/spravato-for-treatment-resistant-depression">Spravato for TRD</a></li>
                         <li><a href="/spravato-cost-insurance-nj">Spravato Cost &amp; Insurance</a></li>
                         <li><a href="/tms-therapy-cost-insurance-nj">TMS Cost &amp; Insurance</a></li>
                     </ul>

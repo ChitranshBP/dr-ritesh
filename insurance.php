@@ -946,6 +946,8 @@ include 'header.php';
             <li><a href="/spravato-cost-insurance-nj" class="text-gold font-semibold hover:underline">Spravato cost and insurance coverage in NJ</a></li>
             <li><a href="/tms-therapy-cost-insurance-nj" class="text-gold font-semibold hover:underline">TMS therapy cost and insurance in NJ</a></li>
             <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
+            <li><a href="/treatments" class="text-gold font-semibold hover:underline">All treatments we offer</a></li>
+            <li><a href="/spravato-vs-ketamine" class="text-gold font-semibold hover:underline">Spravato vs ketamine: how they differ</a></li>
         </ul>
         <p class="mt-6 text-gray-600">Questions or ready to book? Call <a href="tel:+17323791797" class="text-gold font-semibold">(732) 379-1797</a> or use our <a href="/contact" class="text-gold font-semibold">contact form</a>.</p>
     </div>
