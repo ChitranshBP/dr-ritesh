@@ -6,7 +6,7 @@ $page_desc = 'FDA-cleared TMS therapy for depression that hasn\'t improved with 
 // Hero Banner Data
 $eyebrow = 'Psychiatry & Neuromodulation';
 $hero_title = 'TMS Therapy for Depression';
-$hero_subtitle = 'A revolutionary, FDA-approved, non-medication approach to achieving remission from Major Depressive Disorder (MDD) and Treatment-Resistant Depression (TRD).';
+$hero_subtitle = 'A revolutionary, FDA-cleared, non-medication approach to achieving remission from Major Depressive Disorder (MDD) and Treatment-Resistant Depression (TRD).';
 $hero_image = 'assets/images/tms_depression_hero_custom.png'; 
 
 // Introduction Section
@@ -21,7 +21,7 @@ $intro_image = 'assets/images/tms_clinic_banner.png';
 // Key Benefits Bento/Grid
 $key_benefits = [
     [
-        'title' => 'FDA-Approved & Safe',
+        'title' => 'FDA-Cleared & Safe',
         'desc' => 'Rigorously tested and cleared by the FDA for the treatment of Major Depressive Disorder with an outstanding safety profile.',
         'icon_svg' => '<svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'
     ],

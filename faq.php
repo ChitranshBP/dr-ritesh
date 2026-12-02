@@ -594,7 +594,7 @@ include 'header.php';
                             </div>
                             <div class="faq-accordion-answer">
                                 <div class="faq-accordion-answer-inner">
-                                    Transcranial Magnetic Stimulation (TMS) is an FDA-approved, non-invasive treatment that uses gentle magnetic pulses — similar in strength to an MRI — to stimulate specific areas of the brain involved in mood regulation. It reactivates neural pathways that have become underactive in conditions like depression, helping restore normal brain function without medication.
+                                    Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment that uses gentle magnetic pulses — similar in strength to an MRI — to stimulate specific areas of the brain involved in mood regulation. It reactivates neural pathways that have become underactive in conditions like depression, helping restore normal brain function without medication.
                                 </div>
                             </div>
                         </div>
@@ -789,7 +789,7 @@ include 'header.php';
                             </div>
                             <div class="faq-accordion-answer">
                                 <div class="faq-accordion-answer-inner">
-                                    Yes. TMS has been rigorously studied and is FDA-approved for the treatment of depression, OCD, and other conditions. It's non-invasive and non-systemic, meaning it doesn't circulate through your bloodstream like medications. The most common side effect is mild scalp discomfort during the first few sessions, which typically resolves quickly.
+                                    Yes. TMS has been rigorously studied and is FDA-cleared for the treatment of depression, OCD and smoking cessation. It's non-invasive and non-systemic, meaning it doesn't circulate through your bloodstream like medications. The most common side effect is mild scalp discomfort during the first few sessions, which typically resolves quickly.
                                 </div>
                             </div>
                         </div>

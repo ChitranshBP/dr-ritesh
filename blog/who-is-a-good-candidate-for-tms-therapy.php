@@ -55,7 +55,7 @@ $content = <<<'HTML'
 
 <h3 id="anxiety-disorders">3. Anxiety Disorders</h3>
 <p>
-    While FDA-approved specifically for depression and OCD, TMS has shown promising results for various anxiety disorders including:
+    While FDA-cleared specifically for depression and OCD, TMS has shown promising results for various anxiety disorders including:
 </p>
 <ul>
     <li>Generalized Anxiety Disorder (GAD)</li>
@@ -645,7 +645,7 @@ include dirname(__DIR__) . '/header.php';
                             </button>
                             <div class="post-faq-body">
                                 <div class="post-faq-answer">
-                                    <p>Yes, TMS has shown promising results for anxiety disorders including Generalized Anxiety Disorder, PTSD, panic disorder, and social anxiety. While FDA-approved specifically for depression and OCD, its use for anxiety is considered off-label with growing clinical evidence.</p>
+                                    <p>Yes, TMS has shown promising results for anxiety disorders including Generalized Anxiety Disorder, PTSD, panic disorder, and social anxiety. While FDA-cleared specifically for depression and OCD, its use for anxiety is considered off-label with growing clinical evidence.</p>
                                 </div>
                             </div>
                         </div>
@@ -678,7 +678,7 @@ include dirname(__DIR__) . '/header.php';
                             </button>
                             <div class="post-faq-body">
                                 <div class="post-faq-answer">
-                                    <p>Many insurance plans cover TMS for FDA-approved indications (depression, OCD). Coverage typically requires documentation of treatment-resistant depression (failed 2+ medication trials). Contact your provider to verify coverage and requirements for your specific plan.</p>
+                                    <p>Many insurance plans cover TMS for FDA-cleared indications (depression, OCD). Coverage typically requires documentation of treatment-resistant depression (failed 2+ medication trials). Contact your provider to verify coverage and requirements for your specific plan.</p>
                                 </div>
                             </div>
                         </div>
@@ -852,7 +852,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
       "name": "Does TMS work for anxiety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, TMS has shown promising results for anxiety disorders including Generalized Anxiety Disorder, PTSD, panic disorder, and social anxiety. While FDA-approved specifically for depression and OCD, its use for anxiety is considered off-label with growing clinical evidence."
+        "text": "Yes, TMS has shown promising results for anxiety disorders including Generalized Anxiety Disorder, PTSD, panic disorder, and social anxiety. While FDA-cleared specifically for depression and OCD, its use for anxiety is considered off-label with growing clinical evidence."
       }
     },
     {
@@ -876,7 +876,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
       "name": "Is TMS covered by insurance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many insurance plans cover TMS for FDA-approved indications (depression, OCD). Coverage typically requires documentation of treatment-resistant depression (failed 2+ medication trials). Contact your provider to verify coverage and requirements for your specific plan."
+        "text": "Many insurance plans cover TMS for FDA-cleared indications (depression, OCD). Coverage typically requires documentation of treatment-resistant depression (failed 2+ medication trials). Contact your provider to verify coverage and requirements for your specific plan."
       }
     },
     {

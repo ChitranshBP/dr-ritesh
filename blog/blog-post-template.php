@@ -26,7 +26,7 @@ $read_time  = 7;
 $content = '
 <h2 id="what-is-tms">What Is Transcranial Magnetic Stimulation?</h2>
 <p>
-    Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-approved procedure that uses precisely targeted magnetic fields to stimulate nerve cells in specific areas of the brain associated with mood regulation — most commonly the left dorsolateral prefrontal cortex (DLPFC). Unlike electroconvulsive therapy (ECT), TMS does not require anesthesia, sedation, or memory disruption, and it produces none of the systemic side effects associated with antidepressant medications.
+    Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-cleared procedure that uses precisely targeted magnetic fields to stimulate nerve cells in specific areas of the brain associated with mood regulation — most commonly the left dorsolateral prefrontal cortex (DLPFC). Unlike electroconvulsive therapy (ECT), TMS does not require anesthesia, sedation, or memory disruption, and it produces none of the systemic side effects associated with antidepressant medications.
 </p>
 <p>
     The treatment was first approved by the FDA in 2008 for adults with treatment-resistant major depressive disorder (MDD) who have not responded to at least one antidepressant medication. Since then, TMS has accumulated a robust evidence base and expanded to cover anxiety, OCD, PTSD, and several neurological conditions.

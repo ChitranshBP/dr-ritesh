@@ -11,12 +11,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/tms-therapy-sayreville-nj#webpage",
       "url": "https://drriteshamin.com/tms-therapy-sayreville-nj",
       "name": "TMS Therapy in Sayreville, NJ | Dr. Ritesh Amin \\u2013 Psychiatry",
-      "description": "Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-approved, Medicare covered. Call (732) 379-1797.",
+      "description": "Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-cleared, Medicare covered. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "Transcranial Magnetic Stimulation (TMS)",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-approved, Medicare covered. Call (732) 379-1797.",
+        "description": "Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-cleared, Medicare covered. Call (732) 379-1797.",
         "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
       },
       "author": {
@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Local Care Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy in Sayreville, NJ';
-$ai_summary_answer = '<strong>TMS Therapy in Sayreville, NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-approved, Medicare covered. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy in Sayreville, NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Compassionate TMS therapy for depression and anxiety serving Sayreville, NJ. FDA-cleared, Medicare covered. Call (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy in Sayreville, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

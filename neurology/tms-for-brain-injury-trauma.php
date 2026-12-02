@@ -864,7 +864,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                         With over 15 years of clinical excellence, Dr. Amin is dedicated to utilizing the most advanced mental health technologies to help patients achieve deep, lasting remission from complex emotional and neurological conditions, including Traumatic Brain Injuries.
                     </p>
                     <p class="text-lg text-white/80 leading-relaxed mb-10">
-                        His clinic stands as a premier center for FDA-approved Transcranial Magnetic Stimulation (TMS), providing highly targeted protocols that map specifically to an individual's brain topology and injury profile.
+                        His clinic stands as a premier center for FDA-cleared Transcranial Magnetic Stimulation (TMS), providing highly targeted protocols that map specifically to an individual's brain topology and injury profile.
                     </p>
                     
                     <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">

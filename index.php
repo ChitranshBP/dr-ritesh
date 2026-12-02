@@ -211,7 +211,7 @@ include 'header.php';
         <span>Treatment-Resistant Depression</span><span class="mq-dot">◆</span>
         <span>Anxiety &amp; PTSD</span><span class="mq-dot">◆</span>
         <span>OCD</span><span class="mq-dot">◆</span>
-        <span>FDA-Approved</span><span class="mq-dot">◆</span>
+        <span>FDA-Cleared</span><span class="mq-dot">◆</span>
         <span>NJ Licensed</span><span class="mq-dot">◆</span>
         <span>Non-Invasive</span><span class="mq-dot">◆</span>
         <span>ABPN Certified</span><span class="mq-dot">◆</span>
@@ -219,7 +219,7 @@ include 'header.php';
         <span>Treatment-Resistant Depression</span><span class="mq-dot">◆</span>
         <span>Anxiety &amp; PTSD</span><span class="mq-dot">◆</span>
         <span>OCD</span><span class="mq-dot">◆</span>
-        <span>FDA-Approved</span><span class="mq-dot">◆</span>
+        <span>FDA-Cleared</span><span class="mq-dot">◆</span>
         <span>NJ Licensed</span><span class="mq-dot">◆</span>
         <span>Non-Invasive</span><span class="mq-dot">◆</span>
         <span>ABPN Certified</span><span class="mq-dot">◆</span>
@@ -720,7 +720,7 @@ include 'header.php';
             <div class="tms-content reveal">
                 <span class="eyebrow">Innovation in Mental Health</span>
                 <h2 class="section-title">A science-backed approach to<br>restoring mental clarity.</h2>
-                <p class="tms-para">Transcranial Magnetic Stimulation (TMS) is an FDA-approved, non-invasive treatment
+                <p class="tms-para">Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment
                     that uses gentle magnetic pulses to reactivate brain pathways regulating mood.</p>
 
                 <div class="tms-accordion">
@@ -742,7 +742,7 @@ include 'header.php';
                     <!-- Item 2 -->
                     <div class="accordion-item">
                         <div class="accordion-header">
-                            <h3>FDA-Approved & Safe</h3>
+                            <h3>FDA-Cleared & Safe</h3>
                             <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                     <path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round"
                                         stroke-linejoin="round" />

@@ -11,12 +11,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/tms-for-severe-anxiety#webpage",
       "url": "https://drriteshamin.com/tms-for-severe-anxiety",
       "name": "TMS Therapy for Severe Anxiety & Panic Disorder NJ | Dr. Amin",
-      "description": "Struggling with debilitating anxiety? Discover FDA-cleared TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.",
+      "description": "Struggling with debilitating anxiety? Discover TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "Transcranial Magnetic Stimulation (TMS)",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Struggling with debilitating anxiety? Discover FDA-cleared TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.",
+        "description": "Struggling with debilitating anxiety? Discover TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.",
         "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
       },
       "author": {
@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Severe Anxiety & Panic Disorder in NJ';
-$ai_summary_answer = '<strong>TMS Therapy for Severe Anxiety & Panic Disorder in NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Struggling with debilitating anxiety? Discover FDA-cleared TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy for Severe Anxiety & Panic Disorder in NJ</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Struggling with debilitating anxiety? Discover TMS therapy for Generalized Anxiety Disorder and Panic Disorder in Edison, NJ. (732) 379-1797.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy for Severe Anxiety & Panic Disorder in NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

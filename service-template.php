@@ -304,7 +304,7 @@ if (!empty($rendered_benefits)):
                     <?php echo !empty($tms_vs_meds_title) ? $tms_vs_meds_title : 'TMS vs. Traditional Medication'; ?>
                 </h2>
                 <p class="text-lg text-gray-600 mx-auto">
-                    <?php echo !empty($tms_vs_meds_subtitle) ? $tms_vs_meds_subtitle : 'Standard oral antidepressants fail to adequately treat up to 30% of patients and are often accompanied by systemic side effects. TMS offers an FDA-approved paradigm shift.'; ?>
+                    <?php echo !empty($tms_vs_meds_subtitle) ? $tms_vs_meds_subtitle : 'Standard oral antidepressants fail to adequately treat up to 30% of patients and are often accompanied by systemic side effects. TMS offers an FDA-cleared paradigm shift.'; ?>
                 </p>
             </div>
 

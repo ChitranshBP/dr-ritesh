@@ -65,12 +65,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/psychiatry/tms-for-generalized-anxiety-new-brunswick-nj#webpage",
       "url": "https://drriteshamin.com/psychiatry/tms-for-generalized-anxiety-new-brunswick-nj",
       "name": "TMS for Generalized Anxiety near New Brunswick, NJ | Dr. Ritesh Amin",
-      "description": "FDA-cleared TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.",
+      "description": "TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Generalized Anxiety near New Brunswick, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "FDA-cleared TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.",
+        "description": "TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -161,7 +161,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · New Brunswick, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Generalized Anxiety near New Brunswick, NJ';
-$ai_summary_answer = 'Patients in <strong>New Brunswick, NJ</strong> can receive <strong>TMS for Generalized Anxiety near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>New Brunswick, NJ</strong> can receive <strong>TMS for Generalized Anxiety near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. TMS for Generalized Anxiety near New Brunswick, NJ (Middlesex County). Convenient care for New Brunswick residents at our nearby Kendall Park clinic (Approx. 6 miles (10-12 mins)). Call (732) 379-1797.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Generalized Anxiety near New Brunswick, NJ',
     'Service Area' => 'New Brunswick, New Jersey',
