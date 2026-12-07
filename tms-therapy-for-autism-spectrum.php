@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS and Autism Spectrum Disorder: NJ Guide | Dr. Ritesh Amin';
-$page_desc = 'What research says about TMS and autism, why it is not FDA-cleared for ASD, and when an evaluation for co-occurring depression helps. Dr. Amin: (732) 379-1797.';
+$page_desc = 'What research says about TMS and autism, why it is not FDA-cleared for ASD, and when an evaluation for co-occurring depression helps. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

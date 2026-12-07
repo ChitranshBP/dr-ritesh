@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Severe Anxiety & Panic in NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Ask whether TMS may help anxiety that occurs with depression. Evaluation with Dr. Ritesh Amin, MD in Edison and Kendall Park, NJ. Call (732) 379-1797 today.';
+$page_desc = 'Ask whether TMS may help anxiety that occurs with depression. Evaluation with Dr. Ritesh Amin, MD in Edison and Kendall Park, NJ. Call 732-379-1797 today.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

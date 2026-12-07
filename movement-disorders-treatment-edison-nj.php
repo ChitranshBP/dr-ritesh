@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Movement Disorders Care in Edison, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Evaluation and supportive care for tremor, Parkinson\'s-related symptoms and other movement disorders in Edison, NJ with Dr. Ritesh Amin. Call (732) 379-1797.';
+$page_desc = 'Evaluation and supportive care for tremor, Parkinson\'s-related symptoms and other movement disorders in Edison, NJ with Dr. Ritesh Amin. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -412,4 +412,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

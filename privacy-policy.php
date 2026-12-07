@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Privacy Policy | Dr. Ritesh Amin, MD | Psychiatry & TMS NJ';
-$page_desc = 'How Dr. Ritesh Amin\'s Edison, NJ psychiatry and TMS practice collects, uses and protects your personal and health information on this website and in our care.';
+$page_desc = 'How Dr. Amin\'s Edison, NJ psychiatry and TMS practice collects, uses and protects your personal and health information on this website and in our care.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ── Legal Page Styles ── */

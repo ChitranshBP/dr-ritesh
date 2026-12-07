@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Resistant Depression TMS in Monmouth Junction, NJ | Dr. Amin';
-$page_desc = 'FDA-cleared TMS therapy for treatment-resistant depression near Monmouth Junction, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS therapy for treatment-resistant depression near Monmouth Junction, NJ. Visits in Edison or Kendall Park. Insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

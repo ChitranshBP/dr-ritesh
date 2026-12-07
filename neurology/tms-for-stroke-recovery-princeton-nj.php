@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Stroke Recovery in Princeton, NJ | Dr. Ritesh Amin';
-$page_desc = 'Ask whether TMS may help recovery after a stroke near Princeton, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Ask whether TMS may help recovery after a stroke near Princeton, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

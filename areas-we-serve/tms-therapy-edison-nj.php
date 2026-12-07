@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy in Edison, NJ | FDA-Cleared | Dr. Ritesh Amin';
-$page_desc = 'TMS therapy at our Edison, NJ clinic on Progress St: FDA-cleared for depression and OCD, daily sessions, no anesthesia. Free insurance check: (732) 379-1797.';
+$page_desc = 'TMS therapy at our Edison, NJ clinic on Progress St: FDA-cleared for depression and OCD, daily sessions, no anesthesia. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }
@@ -464,5 +464,6 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
 if ('{name}' === 'Kendall Park') {
     $custom_map_url = "https://maps.google.com/maps?q=Dr.+Ritesh+Amin,+3086+Route+27,+Kendall+Park,+NJ+08824&t=&z=14&ie=UTF8&iwloc=&output=embed";
 }
+include dirname(__DIR__) . '/_related-posts.php';
 include __DIR__ . '/../footer.php'; 
 ?>

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Chronic Migraine in Princeton, NJ | Dr. Ritesh Amin';
-$page_desc = 'Non-drug neuromodulation options for chronic migraine near Princeton, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Non-drug neuromodulation options for chronic migraine near Princeton, NJ. See Dr. Amin in Edison or Kendall Park. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

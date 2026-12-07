@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Spravato for Treatment-Resistant Depression | Dr. Amin';
-$page_desc  = 'Spravato for treatment-resistant depression: who qualifies, the visit schedule and insurance approval, explained by Dr. Ritesh Amin in NJ. Call (732) 379-1797.';
+$page_desc  = 'Spravato for treatment-resistant depression: who qualifies, the visit schedule and insurance approval, explained by Dr. Amin in NJ. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

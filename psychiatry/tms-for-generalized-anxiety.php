@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy for Generalized Anxiety in Edison, NJ | Dr. Amin';
-$page_desc = 'How TMS may help anxiety that comes with depression, and what the research shows. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you. Call (732) 379-1797.';
+$page_desc = 'How TMS may help anxiety that comes with depression, and what the research shows. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Spravato vs Ketamine for Depression in NJ | Dr. Amin';
-$page_desc  = 'Spravato or IV ketamine for hard-to-treat depression? Compare FDA status, visits, side effects and insurance with Dr. Ritesh Amin in NJ. Call (732) 379-1797.';
+$page_desc  = 'Spravato or IV ketamine for hard-to-treat depression? Compare FDA status, visits, side effects and insurance with Dr. Ritesh Amin in NJ. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

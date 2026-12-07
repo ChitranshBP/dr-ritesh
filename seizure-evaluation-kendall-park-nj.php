@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Seizure Evaluation in Kendall Park, NJ | Dr. Amin, MD';
-$page_desc  = 'Had a seizure or an episode nobody can explain? Get a careful evaluation, coordinated EEG and MRI, and a clear plan in Kendall Park, NJ. Call (732) 379-1797.';
+$page_desc  = 'Had a seizure or an episode nobody can explain? Get a careful evaluation, coordinated EEG and MRI, and a clear plan in Kendall Park, NJ. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

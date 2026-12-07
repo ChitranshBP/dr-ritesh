@@ -1,7 +1,7 @@
 <?php
 // Meta Information
 $page_title = 'Medication Management in Edison, NJ | Psychiatrist Dr. Amin';
-$page_desc = 'Psychiatric medication management in Edison and Kendall Park, NJ: careful dosing, side-effect checks and telehealth follow-ups. Most insurance. (732) 379-1797.';
+$page_desc = 'Medication management in Edison and Kendall Park, NJ: careful dosing, side-effect checks and telehealth follow-ups. Most insurance. 732-379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Personalized Psychiatric Care';

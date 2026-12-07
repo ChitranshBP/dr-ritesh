@@ -310,4 +310,5 @@ foreach ($faqs as [$q, $a]): ?>
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

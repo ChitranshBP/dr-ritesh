@@ -655,7 +655,7 @@ $extra_css = '
 ';
 
 $page_title = 'Does Anxiety Get Worse Over Time? Causes & Help | Dr. Amin';
-$page_desc = 'Untreated anxiety can grow over time, but it does not have to. Learn the signs it is getting worse and which treatments help, from Dr. Ritesh Amin, MD in NJ.';
+$page_desc = 'Untreated anxiety can grow over time, but it does not have to. Learn the signs it is getting worse and which treatments help, from Dr. Amin, MD in NJ.';
 include dirname(__DIR__) . '/header.php';
 ?>
 

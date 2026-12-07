@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Psychiatrist in Edison, NJ | Board-Certified | Dr. Amin';
-$page_desc = 'Board-certified psychiatrist in Edison, NJ for evaluations, medication management, TMS and Spravato. Most major insurance and Medicare accepted. (732) 379-1797.';
+$page_desc = 'Board-certified psychiatrist in Edison, NJ for evaluations, medication management, TMS and Spravato. Most insurance and Medicare accepted. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -427,4 +427,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

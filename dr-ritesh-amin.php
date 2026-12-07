@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Dr. Ritesh Amin, MD | Board-Certified Psychiatrist in NJ';
-$page_desc = 'Meet Dr. Ritesh Amin, MD, ABPN board-certified psychiatrist with 15+ years of experience in TMS, Spravato and depression care in Edison, NJ. (732) 379-1797.';
+$page_desc = 'Meet Dr. Ritesh Amin, MD, ABPN board-certified psychiatrist with 15+ years of experience in TMS, Spravato and depression care in Edison, NJ. 732-379-1797.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Hero Banner Styles */
@@ -331,4 +331,5 @@ include 'header.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include 'footer.php'; ?>

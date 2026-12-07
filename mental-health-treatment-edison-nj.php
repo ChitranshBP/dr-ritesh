@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Mental Health Treatment in Edison, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Outpatient mental health treatment in Edison, NJ for depression, anxiety, OCD, PTSD and ADHD with board-certified psychiatrist Dr. Ritesh Amin. (732) 379-1797.';
+$page_desc = 'Outpatient mental health treatment in Edison, NJ for depression, anxiety, OCD, PTSD and ADHD with psychiatrist Dr. Ritesh Amin. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

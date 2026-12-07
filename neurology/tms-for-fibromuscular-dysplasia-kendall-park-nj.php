@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for FMD in Kendall Park, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Ask whether TMS may help symptoms tied to fibromuscular dysplasia near Kendall Park, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Ask whether TMS may help symptoms tied to fibromuscular dysplasia near Kendall Park, NJ. Visits in Edison or Kendall Park. Insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

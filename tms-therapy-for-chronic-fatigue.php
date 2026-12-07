@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS and Chronic Fatigue: NJ Patient Guide | Dr. Ritesh Amin';
-$page_desc = 'Fatigue and low energy can be part of depression. Learn what TMS can and cannot do for chronic fatigue, and book an evaluation in Edison, NJ: (732) 379-1797.';
+$page_desc = 'Fatigue and low energy can be part of depression. Learn what TMS can and cannot do for chronic fatigue, and book an evaluation in Edison, NJ: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

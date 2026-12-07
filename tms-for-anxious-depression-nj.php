@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Anxious Depression in NJ | Dr. Ritesh Amin';
-$page_desc  = 'Deep TMS is FDA-cleared to ease anxiety symptoms in adults with major depression. See if it fits you with Dr. Ritesh Amin in Edison, NJ. Call (732) 379-1797.';
+$page_desc  = 'Deep TMS is FDA-cleared to ease anxiety symptoms in adults with major depression. See if it fits you with Dr. Ritesh Amin in Edison, NJ. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

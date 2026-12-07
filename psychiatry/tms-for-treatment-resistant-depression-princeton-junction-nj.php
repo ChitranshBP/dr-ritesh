@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Resistant Depression near Princeton Junction, NJ';
-$page_desc = 'FDA-cleared TMS therapy for treatment-resistant depression near Princeton Junction, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS therapy for treatment-resistant depression near Princeton Junction, NJ. Visits in Edison or Kendall Park. Insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

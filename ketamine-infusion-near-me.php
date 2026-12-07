@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Ketamine Infusion Near Me in Central NJ | Dr. Ritesh Amin';
-$page_desc = 'Physician-supervised IV ketamine infusions in Edison, NJ for depression that hasn\'t responded to other care. Off-label, self-pay, financing. (732) 379-1797.';
+$page_desc = 'Physician-supervised IV ketamine infusions in Edison, NJ for depression that hasn\'t responded to other care. Off-label, self-pay, financing. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Dr. Nalin Ranasinghe, MD | Emergency Medicine Physician NJ';
-$page_desc = 'Dr. Nalin Ranasinghe, MD is a fellowship-trained emergency medicine physician offering IV infusion and proactive medical care in Edison, NJ. (732) 379-1797.';
+$page_desc = 'Dr. Nalin Ranasinghe, MD is a fellowship-trained emergency medicine physician offering IV infusion and proactive medical care in Edison, NJ. 732-379-1797.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Hero Banner Styles */

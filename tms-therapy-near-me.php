@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy Near Me in Central NJ | Edison & Kendall Park';
-$page_desc = 'Find TMS therapy near you in Central NJ. Two clinics, Edison and Kendall Park, free insurance verification and help with prior authorization. (732) 379-1797.';
+$page_desc = 'Find TMS therapy near you in Central NJ. Two clinics, Edison and Kendall Park, free insurance verification and help with prior authorization. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

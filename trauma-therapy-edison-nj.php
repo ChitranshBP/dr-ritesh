@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Trauma & PTSD Care in Edison, NJ | Psychiatrist Dr. Amin';
-$page_desc = 'Trauma-informed psychiatric care in Edison, NJ for PTSD, anxiety and post-injury mood changes, with medication and TMS options. Call Dr. Amin at (732) 379-1797.';
+$page_desc = 'Trauma-informed psychiatric care in Edison, NJ for PTSD, anxiety and post-injury mood changes, with medication and TMS options. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

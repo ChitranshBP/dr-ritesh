@@ -412,4 +412,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

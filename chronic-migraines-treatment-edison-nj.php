@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Chronic Migraine Treatment in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'Chronic migraine evaluation and care in Edison, NJ, including non-drug neuromodulation options, with Dr. Ritesh Amin, MD. Most insurance. Call (732) 379-1797.';
+$page_desc = 'Chronic migraine evaluation and care in Edison, NJ, including non-drug neuromodulation options, with Dr. Amin, MD. Most insurance. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -422,4 +422,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy in Hamilton Township, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'TMS therapy for Hamilton Township, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
+$page_desc = 'TMS therapy for Hamilton Township, NJ residents at our Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }

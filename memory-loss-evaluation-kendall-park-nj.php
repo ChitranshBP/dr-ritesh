@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Memory Loss Evaluation in Kendall Park, NJ | Dr. Amin';
-$page_desc  = 'Worried about memory changes in yourself or a parent? Get an evaluation that checks for treatable causes like depression, in Kendall Park. Call (732) 379-1797.';
+$page_desc  = 'Worried about memory changes in yourself or a parent? Get an evaluation that checks for treatable causes like depression. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -331,4 +331,5 @@ foreach ($faqs as [$q, $a]): ?>
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

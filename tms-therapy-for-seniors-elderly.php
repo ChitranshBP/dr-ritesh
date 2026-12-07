@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy for Seniors in NJ | Medicare | Dr. Ritesh Amin';
-$page_desc = 'TMS for older adults with depression: no anesthesia, no drug interactions, and Medicare accepted at our Edison and Kendall Park, NJ clinics. (732) 379-1797.';
+$page_desc = 'TMS for older adults with depression: no anesthesia, no drug interactions, and Medicare accepted at our Edison and Kendall Park, NJ clinics. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -953,4 +953,5 @@ include 'header.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include 'footer.php'; ?>

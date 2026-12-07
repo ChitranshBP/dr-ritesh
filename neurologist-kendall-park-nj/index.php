@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Neurology Care in Kendall Park, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Evaluation for migraine, neuropathy, memory concerns and seizures at our Kendall Park, NJ clinic on Route 27, with brain-and-mood care. Call (732) 379-1797.';
+$page_desc = 'Evaluation for migraine, neuropathy, memory concerns and seizures at our Kendall Park, NJ clinic on Route 27, with brain-and-mood care. Call 732-379-1797.';
 $body_class = "bg-beige neurology-page";
 $extra_css = '
         /* Hero Banner Styles */

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Movement Disorders in Kingston, NJ | Dr. Ritesh Amin';
-$page_desc = 'Ask whether TMS may help movement disorder symptoms near Kingston, NJ. See Dr. Ritesh Amin, MD in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Ask whether TMS may help movement disorder symptoms near Kingston, NJ. See Dr. Amin in Edison or Kendall Park. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

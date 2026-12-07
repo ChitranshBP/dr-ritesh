@@ -1,6 +1,6 @@
 <?php
 $page_title = 'PTSD Treatment in Edison, NJ | Psychiatrist Dr. Ritesh Amin';
-$page_desc = 'PTSD treatment in Edison, NJ: trauma-informed evaluation, medication management and TMS options with Dr. Ritesh Amin. Most insurance accepted. (732) 379-1797.';
+$page_desc = 'PTSD treatment in Edison, NJ: trauma-informed evaluation, medication management and TMS options with Dr. Amin. Most insurance accepted. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -412,4 +412,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

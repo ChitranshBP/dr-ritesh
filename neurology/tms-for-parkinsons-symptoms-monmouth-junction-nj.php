@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Parkinson\'s in Monmouth Junction, NJ | Dr. Amin';
-$page_desc = 'Ask whether TMS may help Parkinson\'s symptoms near Monmouth Junction, NJ. See Dr. Ritesh Amin in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Ask whether TMS may help Parkinson\'s symptoms near Monmouth Junction, NJ. See Dr. Amin in Edison or Kendall Park. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

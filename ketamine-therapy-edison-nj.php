@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Ketamine Therapy in Edison, NJ | IV Infusions | Dr. Amin';
-$page_desc = 'IV ketamine infusions for treatment-resistant depression in Edison, NJ, monitored by Dr. Ritesh Amin. Off-label use, self-pay with financing. (732) 379-1797.';
+$page_desc = 'IV ketamine infusions for treatment-resistant depression in Edison, NJ, monitored by Dr. Ritesh Amin. Off-label use, self-pay with financing. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -426,4 +426,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

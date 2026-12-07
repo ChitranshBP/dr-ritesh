@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS, Spravato & Psychiatry FAQs | Dr. Ritesh Amin, Edison NJ';
-$page_desc = 'Answers on TMS therapy, Spravato, ketamine, insurance, first visits and telehealth at Dr. Ritesh Amin\'s Edison and Kendall Park, NJ clinics. (732) 379-1797.';
+$page_desc = 'Answers on TMS therapy, Spravato, ketamine, insurance, first visits and telehealth at Dr. Ritesh Amin\'s Edison and Kendall Park, NJ clinics. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = json_encode([
     "@context" => "https://schema.org",

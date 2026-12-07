@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy for Bipolar Depression in Edison, NJ | Dr. Amin';
-$page_desc = 'What research shows about TMS for bipolar depression, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ. (732) 379-1797.';
+$page_desc = 'What research shows about TMS for bipolar depression, which uses are FDA-cleared and which are still being studied. Dr. Amin, Edison NJ. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

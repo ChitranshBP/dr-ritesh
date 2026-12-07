@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy for Panic Disorder in NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'What research shows about TMS for panic disorder, which uses are FDA-cleared and which are still being studied. Dr. Ritesh Amin, Edison NJ. Call (732) 379-1797.';
+$page_desc = 'What research shows about TMS for panic disorder, which uses are FDA-cleared and which are still being studied. Dr. Amin, Edison NJ. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

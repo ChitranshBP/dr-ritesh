@@ -10,6 +10,7 @@
  */
 
 $posts = [
+    // <!-- BLOG-SCHEDULER:CARDS -->
     [
         'title' => 'Can Depression Cause Weight Loss? The Connection',
         'date' => '2026-11-24',
@@ -257,7 +258,7 @@ $posts = [
 // ─────────────────────────────────────────────
 
 $page_title = 'TMS, Depression & Mental Health Blog | Dr. Ritesh Amin, NJ';
-$page_desc = 'Plain-language articles on TMS, Spravato, ketamine, depression, anxiety, OCD and PTSD from Dr. Ritesh Amin, MD, a board-certified psychiatrist in Edison, NJ.';
+$page_desc = 'Plain-language articles on TMS, Spravato, ketamine, depression, anxiety, OCD and PTSD from Dr. Ritesh Amin, MD, a psychiatrist in Edison, NJ.';
 $body_class = 'bg-beige-dark';
 $extra_css = '
     .blog-hero {

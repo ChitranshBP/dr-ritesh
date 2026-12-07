@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Contact Dr. Ritesh Amin | Psychiatry & TMS in Edison, NJ';
-$page_desc = 'Book a visit with Dr. Ritesh Amin in Edison or Kendall Park, NJ. Mon–Fri 9–5, free insurance verification, reply within one business day. Call (732) 379-1797.';
+$page_desc = 'Book a visit with Dr. Amin in Edison or Kendall Park, NJ. Mon–Fri 9–5, free insurance verification, reply within one business day. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ── Contact Page Styles ── */

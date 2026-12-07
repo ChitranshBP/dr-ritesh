@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Anxiety Treatment in Edison, NJ | Psychiatrist Dr. Amin';
-$page_desc = 'Anxiety treatment in Edison, NJ: psychiatric evaluation, medication management and TMS options with Dr. Ritesh Amin. Free insurance check. Call (732) 379-1797.';
+$page_desc = 'Anxiety treatment in Edison, NJ: psychiatric evaluation, medication management and TMS options with Dr. Amin. Free insurance check. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -426,4 +426,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

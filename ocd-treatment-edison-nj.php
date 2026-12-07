@@ -1,6 +1,6 @@
 <?php
 $page_title = 'OCD Treatment in Edison, NJ | Deep TMS & Psychiatry Care';
-$page_desc = 'OCD treatment in Edison, NJ: medication management and FDA-cleared Deep TMS with board-certified psychiatrist Dr. Amin. Free insurance check: (732) 379-1797.';
+$page_desc = 'OCD treatment in Edison, NJ: medication management and FDA-cleared Deep TMS with board-certified psychiatrist Dr. Amin. Free insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -412,4 +412,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

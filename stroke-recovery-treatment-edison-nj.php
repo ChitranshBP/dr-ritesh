@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Stroke Recovery Support in Edison, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Post-stroke depression, mood and recovery support in Edison, NJ, including questions about TMS alongside rehab, with Dr. Ritesh Amin, MD. Call (732) 379-1797.';
+$page_desc = 'Post-stroke depression, mood and recovery support in Edison, NJ, including questions about TMS alongside rehab, with Dr. Amin, MD. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -412,4 +412,5 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/footer.php'; ?>

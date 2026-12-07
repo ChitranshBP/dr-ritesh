@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Dementia in South Brunswick, NJ | Dr. Ritesh Amin';
-$page_desc = 'Ask whether TMS may help memory and mood changes in dementia near South Brunswick, NJ. Visits in Edison or Kendall Park. Free insurance check: (732) 379-1797.';
+$page_desc = 'Ask whether TMS may help memory and mood changes in dementia near South Brunswick, NJ. Visits in Edison or Kendall Park. Insurance check: 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }

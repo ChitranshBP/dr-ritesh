@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS Therapy for OCD in Edison, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'How FDA-cleared Deep TMS treats OCD: what sessions involve, side effects and insurance. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you. (732) 379-1797.';
+$page_desc = 'How FDA-cleared Deep TMS treats OCD: what sessions involve, side effects and insurance. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you. 732-379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }
@@ -696,4 +696,5 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php include dirname(__DIR__) . '/_related-posts.php'; ?>
 <?php include __DIR__ . '/../footer.php'; ?>
