@@ -131,10 +131,10 @@ $posts = [
         'featured' => true,
     ],
     [
-        'title' => 'Are Chronic Migraines Genetic? Causes & Risk Factors',
+        'title' => 'Are Chronic Migraines Hereditary? Genes & Risk',
         'date' => '2026-10-16',
         'category' => 'Neurology & Migraine',
-        'excerpt' => 'Learn how genetics may contribute to chronic migraines, explore common risk factors, and discover diagnosis and treatment options with Dr. Ritesh Amin.',
+        'excerpt' => 'Are chronic migraines hereditary? Discover how inherited genes trigger chronic migraine attacks, specific gene markers, and relief with Dr. Amin in NJ.',
         'image' => '/assets/images/blog-are-chronic-migraines-genetic.jpg',
         'slug' => 'are-chronic-migraines-genetic',
         'read_time' => 9,

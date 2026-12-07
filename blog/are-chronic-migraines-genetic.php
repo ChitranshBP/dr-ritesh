@@ -1,260 +1,183 @@
 <?php
 /**
- * Blog Post — Are Chronic Migraines Genetic? Causes & Risk Factors
- * Target Primary Keyword: Are Chronic Migraines Genetic
+ * Blog Post — Are Chronic Migraines Hereditary? Genes & Risk
+ * URL slug: /blog/are-chronic-migraines-genetic
+ * Target Primary Keyword: Are Chronic Migraines Hereditary
+ * Secondary Keywords: are migraines hereditary, specific genes associated with migraines,
+ *   how can you find out if your migraines are hereditary, are all types of migraines hereditary,
+ *   hereditary chronic migraines, migraine genetics Edison NJ, neurologist Kendall Park NJ
  * Date: October 16, 2026
  */
 
-$title      = 'Are Chronic Migraines Genetic? Causes & Risk Factors';
+$title      = 'Are Chronic Migraines Hereditary? Genes & Risk';
 $category   = 'Neurology & Migraine';
 $date       = '2026-10-16';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-are-chronic-migraines-genetic.jpg';
-$excerpt    = 'Learn how genetics may contribute to chronic migraines, explore common risk factors, and discover diagnosis and treatment options with Dr. Ritesh Amin.';
-$read_time  = 8;
+$excerpt    = 'Are chronic migraines hereditary? Discover how inherited genes trigger chronic migraine attacks, specific gene markers, and relief with Dr. Amin in NJ.';
+$read_time  = 9;
 
 $content = <<<'HTML'
-<h2 id="are-chronic-migraines-genetic-answer">Are Chronic Migraines Genetic? Quick Clinical Answer</h2>
+<h2 id="are-migraines-hereditary">Are Migraines Hereditary? Understanding Chronic Migraine Inheritance</h2>
 <p>
-    <strong>Yes, chronic migraines have a proven genetic basis.</strong> Twin analyses and clinical pedigree studies demonstrate that migraine heritability ranges between <strong>40% and 60%</strong>. If one biological parent suffers from migraines, a child has a roughly <strong>50% chance</strong> of developing them. When both parents are affected, that risk increases to nearly <strong>75%</strong>.
+    <strong>Yes, chronic migraines are strongly hereditary.</strong> Large-scale twin registries and multi-generational family studies demonstrate that migraine heritability ranges between <strong>40% and 60%</strong>. If one biological parent lives with migraines, each child carries roughly a <strong>50% likelihood</strong> of inheriting the condition. When both parents experience migraines, that hereditary risk climbs to approximately <strong>70% to 75%</strong>.
 </p>
 <p>
-    Rather than a single "migraine gene," most chronic migraines are <strong>polygenic</strong>—stemming from multiple inherited DNA variations that make sensory networks, ion channels, and cranial blood vessels hyperexcitable. When inherited sensitivity meets triggers like chronic stress, hormonal shifts, or sleep disruptions, episodic attacks can transform into chronic migraines. In Central New Jersey, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> offers comprehensive neurological evaluations and non-drug neuromodulation to calm these hyperactive circuits.
-</p>
-
-<h2 id="chronic-vs-episodic">Understanding Chronic Migraine vs. Episodic Migraine</h2>
-<p>
-    To evaluate how genetics influence headache disorders, clinicians distinguish between <strong>episodic</strong> and <strong>chronic</strong> migraine:
-</p>
-<ul>
-    <li><strong>Episodic Migraine:</strong> Up to 14 headache days per month. Attacks are intense and debilitating, but patients return to their normal baseline between episodes.</li>
-    <li><strong>Chronic Migraine:</strong> Defined clinically as <strong>15 or more headache days per month for at least 3 months</strong>, with at least 8 days meeting full migraine criteria (throbbing pain, unilateral location, nausea, or sensitivity to light and sound).</li>
-</ul>
-<p>
-    Chronic migraine is not simply frequent headaches; it reflects <strong>central sensitization</strong>. Repeated pain signaling alters brainstem nuclei and trigeminovascular pathways, lowering pain thresholds so routine stimuli cause severe discomfort. Genetics establish this biological susceptibility.
+    When patients ask <em>are chronic migraines hereditary</em>, they are usually noticing painful headache patterns echoing across parents, siblings, and children. Rather than passing down a single "chronic migraine gene," most families inherit a combined cluster of DNA variations—known as <strong>polygenic inheritance</strong>—that leaves sensory networks, ion channels, and cranial blood vessels abnormally sensitive to stimulation. When this inherited vulnerability intersects with daily stressors, hormonal shifts, or medication overuse, episodic attacks can escalate into chronic daily migraines. At our Edison and Kendall Park, NJ clinics, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> delivers comprehensive neurological evaluations and non-invasive neuromodulation to calm overactive migraine circuits.
 </p>
 
-<h2 id="genetic-mechanisms">The Genetics Behind Migraines: Monogenic vs. Polygenic Inheritance</h2>
-<p>
-    Understanding <em>are chronic migraines genetic</em> requires looking at the two primary inheritance patterns: polygenic common migraines and rare monogenic syndromes.
-</p>
-
-<h3 id="polygenic-inheritance"><span class="step-num">1.</span> Polygenic Inheritance in Common Migraines</h3>
-<p>
-    For over 98% of patients, chronic migraine is <strong>polygenic</strong>. Genome-Wide Association Studies (GWAS) have identified over <strong>120 genetic loci</strong> tied to migraine risk. Rather than one defective gene, dozens of inherited variants slightly lower the brain's excitation threshold.
-</p>
-<p>
-    These genetic markers primarily regulate three critical systems:
-</p>
-<ul>
-    <li><strong>Ion Channels:</strong> Modulating sodium, potassium, and calcium flow across neuronal membranes.</li>
-    <li><strong>Vascular Tone:</strong> Controlling cranial blood vessel reactivity and autonomic regulation.</li>
-    <li><strong>Glutamatergic Signaling:</strong> Regulating clearance of glutamate, the brain's primary excitatory neurotransmitter.</li>
-</ul>
-
-<h3 id="monogenic-migraines"><span class="step-num">2.</span> Monogenic Migraine Syndromes: Familial Hemiplegic Migraine</h3>
-<p>
-    Rare cases follow single-gene Mendelian inheritance, most notably <a href="https://en.wikipedia.org/wiki/Familial_hemiplegic_migraine" target="_blank" rel="noopener">Familial Hemiplegic Migraine (FHM)</a>, documented in neurological research and on <a href="https://en.wikipedia.org/wiki/Migraine" target="_blank" rel="noopener">Wikipedia's medical overview of migraine disorders</a>.
-</p>
-<p>
-    FHM causes severe migraines accompanied by temporary unilateral motor weakness or paralysis, linked to three specific genes:
-</p>
-<ul>
-    <li><strong>CACNA1A (FHM1):</strong> Encodes voltage-gated calcium channels (<abbr title="P/Q-type calcium channel">Cav2.1</abbr>). Mutations trigger excessive calcium influx and glutamate release.</li>
-    <li><strong>ATP1A2 (FHM2):</strong> Encodes an astrocyte sodium/potassium pump subunit, impairing clearance of synaptic potassium and glutamate.</li>
-    <li><strong>SCN1A (FHM3):</strong> Alters voltage-gated sodium channels (<abbr title="Sodium channel protein type 1 subunit alpha">Nav1.1</abbr>), speeding neuronal depolarization.</li>
-</ul>
-<p>
-    These discoveries confirmed that migraines are fundamentally <strong>channelopathies</strong>—disorders of cellular electrical signaling.
-</p>
-
-<h2 id="biological-pathways">How Inherited Genes Alter Brain Chemistry &amp; Electrical Signaling</h2>
-<p>
-    Inherited DNA variations translate into clinical migraine attacks through four key neurological cascades:
-</p>
-
-<h3 id="cortical-hyperexcitability"><span class="step-num">1.</span> Cortical Hyperexcitability</h3>
-<p>
-    Individuals with a genetic predisposition possess a sensory cortex that fails to habituate to repetitive sensory inputs like bright lights or loud sounds. Instead of filtering stimuli, the brain amplifies them, exhausting cellular energy and triggering pain cascades.
-</p>
-
-<h3 id="cortical-spreading-depression"><span class="step-num">2.</span> Cortical Spreading Depression (CSD)</h3>
-<p>
-    In migraines with aura, genetic channel abnormalities lower the threshold for <strong>Cortical Spreading Depression</strong>. CSD is a slow wave of intense cellular depolarization traveling across the cortex at 2 to 5 mm per minute, causing visual distortions and tingling while activating trigeminal pain fibers.
-</p>
-
-<h3 id="cgrp-pathway"><span class="step-num">3.</span> The CGRP Inflammatory Cascade</h3>
-<p>
-    Genetics influence the release and receptor sensitivity of <strong>Calcitonin Gene-Related Peptide (CGRP)</strong>. Released by trigeminal nerves during attacks, CGRP causes neurogenic vasodilation and inflammation around the meninges. Modern CGRP inhibitors directly target this genetically primed pathway.
-</p>
-
-<h3 id="central-sensitization"><span class="step-num">4.</span> Central Sensitization</h3>
-<p>
-    Persistent firing of hyperexcitable circuits sensitizes second-order neurons in the brainstem. In chronic migraineurs, even light touch on the scalp (cutaneous allodynia) is perceived as painful.
-</p>
-
-<h2 id="epigenetics-triggers">Epigenetics: Key Risk Factors That Interact With Migraine Genes</h2>
-<p>
-    Genetics supply the underlying vulnerability, but <strong>epigenetic factors, lifestyle habits, and comorbidities</strong> determine whether that vulnerability manifests as daily illness:
-</p>
-
-<div class="my-6 grid gap-4 sm:grid-cols-2">
-    <div class="p-5 rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div class="flex items-center gap-3 mb-2">
-            <span class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm" style="color:var(--color-gold);background:rgba(37,111,168,.1);">✓</span>
-            <h4 class="font-bold text-base mb-0" style="color:var(--color-midnight);font-family:var(--font-sans);">Biological Sex &amp; Hormones</h4>
-        </div>
-        <p class="text-xs sm:text-sm text-slate-600 mb-0 leading-relaxed">
-            Women are three times more likely than men to suffer from chronic migraines due to estrogen fluctuations that destabilize neurovascular tone.
-        </p>
-    </div>
-
-    <div class="p-5 rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div class="flex items-center gap-3 mb-2">
-            <span class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm" style="color:var(--color-gold);background:rgba(37,111,168,.1);">✓</span>
-            <h4 class="font-bold text-base mb-0" style="color:var(--color-midnight);font-family:var(--font-sans);">Medication Overuse Headaches</h4>
-        </div>
-        <p class="text-xs sm:text-sm text-slate-600 mb-0 leading-relaxed">
-            Using acute pain relievers (triptans, NSAIDs, opioids) more than 10 to 15 days monthly causes rebound headaches, driving episodic migraines into chronic patterns.
-        </p>
-    </div>
-
-    <div class="p-5 rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div class="flex items-center gap-3 mb-2">
-            <span class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm" style="color:var(--color-gold);background:rgba(37,111,168,.1);">✓</span>
-            <h4 class="font-bold text-base mb-0" style="color:var(--color-midnight);font-family:var(--font-sans);">Psychiatric Comorbidities</h4>
-        </div>
-        <p class="text-xs sm:text-sm text-slate-600 mb-0 leading-relaxed">
-            Severe anxiety and <a href="/blog/what-causes-treatment-resistant-depression.php">treatment-resistant depression</a> activate stress axes and deplete serotonin, worsening central pain sensitization.
-        </p>
-    </div>
-
-    <div class="p-5 rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div class="flex items-center gap-3 mb-2">
-            <span class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm" style="color:var(--color-gold);background:rgba(37,111,168,.1);">✓</span>
-            <h4 class="font-bold text-base mb-0" style="color:var(--color-midnight);font-family:var(--font-sans);">Sleep Architecture Disruption</h4>
-        </div>
-        <p class="text-xs sm:text-sm text-slate-600 mb-0 leading-relaxed">
-            Insomnia and sleep apnea impair brain waste clearance and alter circadian genes, significantly lowering daily headache thresholds.
-        </p>
-    </div>
+<!-- ── Key Takeaways Box (AEO Answer Summary) ── -->
+<div class="tms-key-box" style="background:#ffffff;border:1px solid rgba(37,111,168,.2);border-left:4px solid var(--color-gold);border-radius:14px;padding:1.25rem 1.35rem .5rem;margin:1.75rem 0 2rem;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+    <p style="font-family:var(--font-sans);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--color-gold);margin-bottom:.75rem;">Key Takeaways: Are Chronic Migraines Hereditary?</p>
+    <ul>
+        <li><strong>High Family Heritability:</strong> Roughly 40% to 60% of chronic migraine susceptibility stems directly from inherited DNA passed from parent to child.</li>
+        <li><strong>Polygenic vs. Single-Gene Risk:</strong> Common chronic migraines involve over 120 subtle gene variants, whereas rare hemiplegic migraines follow single-gene inheritance.</li>
+        <li><strong>Not All Subtypes Behave Identically:</strong> Migraine with aura and familial hemiplegic migraine exhibit higher genetic transmission than secondary or tension-like headaches.</li>
+        <li><strong>Specific Gene Markers:</strong> Researchers have pinpointed channel genes (<em>CACNA1A</em>, <em>ATP1A2</em>, <em>SCN1A</em>) alongside polygenic loci (<em>TRPM8</em>, <em>LRP1</em>, <em>PRDM16</em>, <em>CALCA</em>).</li>
+        <li><strong>Actionable Relief:</strong> Inherited sensitivity does not mean permanent suffering—CGRP blockers, trigger control, and FDA-cleared TMS raise pain thresholds effectively.</li>
+    </ul>
 </div>
 
+<h2 id="chronic-vs-episodic">Chronic Migraine vs. Episodic Migraine: Where Genetics Fits In</h2>
 <p>
-    Additional triggers include weather changes, excessive caffeine, and neck strain. Learn how calming the nervous system relieves symptoms in our guides on <a href="/blog/does-tms-therapy-work-for-anxiety.php">TMS therapy for anxiety</a> and <a href="/tms-for-severe-anxiety.php">TMS for severe anxiety relief</a>.
+    Clinicians categorize inherited headache disorders into two primary frequencies so they can tailor preventative care:
+</p>
+<ul>
+    <li><strong>Episodic Migraine:</strong> Fewer than 15 headache days per month. Attacks are severe and disabling, yet the nervous system returns to baseline pain-free stability between flares.</li>
+    <li><strong>Chronic Migraine:</strong> Defined clinically as <strong>15 or more headache days per month for at least three consecutive months</strong>, with at least eight days exhibiting classic migraine symptoms (throbbing unilateral pain, nausea, or photophobia and phonophobia).</li>
+</ul>
+<p>
+    Chronic migraine represents <strong>central sensitization</strong>—a neurological state where repeated pain signals remodel brainstem nuclei and trigeminovascular pathways. While lifestyle triggers accelerate that transition, your hereditary makeup establishes how easily those neural circuits cross the chronic pain threshold.
 </p>
 
-<h2 id="genetics-vs-environment-table">Comparing Genetic vs. Modifiable Migraine Risk Factors</h2>
+<h2 id="are-all-types-of-migraines-hereditary">Are All Types of Migraines Hereditary?</h2>
 <p>
-    Effective management requires distinguishing inherited biological traits from modifiable lifestyle factors:
+    <strong>No—while most primary migraine disorders have a strong genetic foundation, not every migraine subtype carries the same level of hereditary risk.</strong> Understanding which pattern runs in your family helps clarify prognosis and treatment strategy:
+</p>
+<ul>
+    <li><strong>Familial Hemiplegic Migraine (FHM):</strong> The most directly hereditary form of migraine, following an autosomal dominant pattern where a child has a 50% chance of inheriting a single causal gene mutation from an affected parent.</li>
+    <li><strong>Migraine with Aura:</strong> Twin studies show higher heritability for chronic migraines accompanied by visual, sensory, or speech aura compared to non-aura attacks, reflecting inherited cortical hyperexcitability.</li>
+    <li><strong>Migraine Without Aura:</strong> The most prevalent clinical form of chronic migraine. It is strongly familial through polygenic risk factors, though environmental triggers play a larger role in attack frequency.</li>
+    <li><strong>Menstrual &amp; Hormonal Migraine:</strong> Women inherit neurovascular sensitivity that interacts with estrogen fluctuations across menstrual cycles, pregnancy, and perimenopause.</li>
+    <li><strong>Vestibular Migraine:</strong> Often clusters in families alongside motion sensitivity and episodic vertigo, sharing genetic ion-channel pathways with classic migraine.</li>
+    <li><strong>Sporadic Hemiplegic Migraine &amp; Secondary Headaches:</strong> Sporadic hemiplegic cases arise from spontaneous (de novo) gene mutations with no family history, whereas post-traumatic or sinus-related chronic headaches are acquired rather than hereditary.</li>
+</ul>
+
+<h2 id="specific-genes-associated-with-migraines">Specific Genes Associated with Migraines and Chronic Pain</h2>
+<p>
+    Modern genome sequencing has transformed how neurologists answer whether chronic migraines run in DNA. Researchers divide <strong>specific genes associated with migraines</strong> into two clear groups documented in neurological literature and <a href="https://en.wikipedia.org/wiki/Migraine" target="_blank" rel="noopener">Wikipedia's clinical overview of migraine</a>: rare high-impact monogenic mutations and common polygenic susceptibility variants.
+</p>
+
+<h3 id="monogenic-migraine-genes"><span class="step-num">1.</span> Single-Gene Mutations (Familial Hemiplegic Migraine)</h3>
+<p>
+    In <a href="https://en.wikipedia.org/wiki/Familial_hemiplegic_migraine" target="_blank" rel="noopener">Familial Hemiplegic Migraine (FHM)</a>—where severe headaches trigger temporary one-sided weakness or paralysis—three well-defined genes disrupt cellular ion balance:
+</p>
+<ul>
+    <li><strong>CACNA1A (FHM1):</strong> Encodes voltage-gated calcium channel subunits (<abbr title="P/Q-type calcium channel">Cav2.1</abbr>). Mutations cause excess calcium entry into neurons, triggering surges of excitatory glutamate release.</li>
+    <li><strong>ATP1A2 (FHM2):</strong> Encodes a sodium-potassium pump subunit in astrocytes. Variants prevent brain support cells from clearing potassium and glutamate efficiently from synapses.</li>
+    <li><strong>SCN1A (FHM3):</strong> Alters voltage-gated sodium channels (<abbr title="Sodium channel protein type 1 subunit alpha">Nav1.1</abbr>), accelerating neuronal firing and lowering the threshold for painful cortical waves.</li>
+    <li><strong>PRRT2 &amp; Vascular Genes (NOTCH3 / COL4A1):</strong> Additional single-gene disorders—including CADASIL (caused by <em>NOTCH3</em> mutations)—produce severe hereditary chronic migraines with aura alongside small-vessel changes.</li>
+</ul>
+
+<h3 id="polygenic-migraine-genes"><span class="step-num">2.</span> Polygenic Loci Linked to Common Chronic Migraines</h3>
+<p>
+    For more than 98% of patients with chronic migraines, Genome-Wide Association Studies (GWAS) have mapped over <strong>120 common genetic loci</strong>. Notable specific genes include:
+</p>
+<ul>
+    <li><strong>TRPM8:</strong> Regulates cold-sensing pain receptors along trigeminal nerve fibers, helping explain why cold air or barometric drops spark attacks.</li>
+    <li><strong>LRP1 &amp; MEF2D:</strong> Govern synaptic glutamate transmission and neuronal excitability across pain-processing circuits.</li>
+    <li><strong>PRDM16 &amp; PHACTR1:</strong> Influence cranial blood vessel tone, endothelial function, and vascular reactivity during migraine flares.</li>
+    <li><strong>CALCA (CGRP Gene):</strong> Regulates production of Calcitonin Gene-Related Peptide, the inflammatory neuropeptide responsible for meningeal pain signaling and vasodilation.</li>
+    <li><strong>MTHFR Variants:</strong> Certain polymorphisms in folate metabolism (such as C677T) are studied alongside migraine with aura, subtly affecting vascular homocysteine pathways.</li>
+</ul>
+
+<h2 id="biological-pathways">How Hereditary Genes Alter Brain Chemistry &amp; Pain Pathways</h2>
+<p>
+    Inherited genetic variations convert into chronic daily migraine pain through four interconnected mechanisms:
+</p>
+<ul>
+    <li><strong>Cortical Hyperexcitability:</strong> A genetically primed sensory cortex struggles to filter repetitive brightness, glare, or sound, rapidly draining cellular energy.</li>
+    <li><strong>Cortical Spreading Depression (CSD):</strong> Ion-channel variants trigger a slow depolarization wave sweeping across the brain's surface at 2 to 5 mm per minute, creating visual aura and irritating pain fibers.</li>
+    <li><strong>CGRP Neurogenic Inflammation:</strong> Activated trigeminal nerves flood surrounding tissues with CGRP, causing throbbing vascular pain and nausea.</li>
+    <li><strong>Central Sensitization:</strong> Continuous daily stimulation lowers pain thresholds in the brainstem, turning light touch or neck tension into chronic migraine pain.</li>
+</ul>
+
+<h2 id="how-to-find-out-if-hereditary">How Can You Find Out If Your Migraines Are Hereditary?</h2>
+<p>
+    Because commercial ancestry kits cannot reliably diagnose polygenic chronic migraine risk, patients often wonder: <strong>how can you find out if your migraines are hereditary?</strong> Neurologists rely on structured clinical tools rather than direct-to-consumer DNA tests:
+</p>
+<ul>
+    <li><strong>Build a Three-Generation Headache Pedigree:</strong> Map parents, grandparents, aunts, uncles, siblings, and children. Note not only formal migraine diagnoses, but also relatives who complained of "sinus headaches," "sick headaches," childhood motion sickness, or light-sensitive headaches—many older relatives were never formally diagnosed with chronic migraines.</li>
+    <li><strong>Evaluate Symptom Similarity &amp; Age of Onset:</strong> Hereditary chronic migraines typically begin earlier in life (adolescence or twenties) and share consistent features across family members, such as identical visual aura patterns or sensitivity to specific hormonal milestones.</li>
+    <li><strong>Use Targeted Clinical Genetic Panels Only When Indicated:</strong> Formal medical genetic sequencing (testing <em>CACNA1A</em>, <em>ATP1A2</em>, <em>SCN1A</em>, or <em>NOTCH3</em>) is reserved for atypical or red-flag presentations—such as hemiplegic motor weakness, prolonged aura, cerebellar ataxia, or stroke-like episodes running strongly in the family.</li>
+    <li><strong>Rule Out Secondary Chronic Headaches:</strong> An MRI or neurological workup with <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> ensures frequent headaches are truly primary hereditary chronic migraines rather than structural lesions, sleep apnea headaches, or medication-overuse rebound.</li>
+</ul>
+
+<h2 id="epigenetics-triggers">Hereditary Predisposition vs. Modifiable Chronic Migraine Triggers</h2>
+<p>
+    Even when chronic migraines run deeply in your family tree, genes only load the gun—modifiable epigenetic factors, habits, and comorbidities pull the trigger:
 </p>
 
 <div class="table-responsive my-6">
 <table style="width:100%; min-width:560px; border-collapse: collapse; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <thead>
         <tr style="border-bottom: 2px solid var(--color-gold); text-align: left; background: rgba(37,111,168,.08);">
-            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Risk Category</th>
-            <th style="padding: 0.85rem 1rem; color: var(--color-gold); font-family: var(--font-sans); font-size: 0.88rem; font-weight: bold;">Specific Factor</th>
-            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Biological Mechanism</th>
-            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Modifiability &amp; Treatment</th>
+            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Factor Category</th>
+            <th style="padding: 0.85rem 1rem; color: var(--color-gold); font-family: var(--font-sans); font-size: 0.88rem; font-weight: bold;">Key Driver</th>
+            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Biological Impact</th>
+            <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Clinical Approach</th>
         </tr>
     </thead>
     <tbody>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
-            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Genetic (Non-Modifiable)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Family History &amp; Gene Loci</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Channelopathies, lowered CSD threshold, elevated CGRP</td>
-            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Fixed DNA; Managed via preventative medical neuromodulation</td>
+            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Hereditary (Fixed)</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Polygenic Loci &amp; FHM Genes</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Hyperexcitable ion channels, lowered CSD threshold, elevated CGRP</td>
+            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Preventative CGRP therapy &amp; non-drug neuromodulation</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
-            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Genetic (Non-Modifiable)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Biological Sex (Female)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Estrogen sensitivity and neurovascular reactivity</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Targeted hormonal stabilization &amp; prophylactic therapy</td>
+            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Hormonal (Inherited Sensitivity)</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Estrogen Fluctuations</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Triggers neurovascular instability 3× more often in women</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Targeted hormonal stabilization &amp; cycle-timed prophylaxis</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
             <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Epigenetic (Modifiable)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Medication Overuse</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Receptor downregulation, paradoxical hyperalgesia</td>
-            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Highly Modifiable: Supervised medication weaning &amp; non-drug TMS</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Medication Overuse (&gt;10 days/mo)</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Downregulates pain receptors, turning episodic pain chronic</td>
+            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Supervised bridge tapering &amp; TMS brain stimulation</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
-            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Psychological (Modifiable)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Depression &amp; Chronic Stress</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">HPA axis hyperactivation, central pain sensitization</td>
-            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Modifiable: Dual psychiatric-neuromodulation protocols</td>
+            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Neuropsychiatric (Modifiable)</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Anxiety &amp; Depression</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Chronic HPA stress &amp; serotonin depletion amplify pain loops</td>
+            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Dual neuromodulation (<a href="/blog/does-tms-therapy-work-for-anxiety">TMS for anxiety</a> &amp; mood)</td>
         </tr>
         <tr>
-            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Environmental (Modifiable)</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Sleep &amp; Circadian Rhythm</td>
-            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Impaired glymphatic waste clearance and cortical fatigue</td>
-            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Modifiable: Sleep hygiene, CPAP for apnea, behavioral therapy</td>
+            <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Lifestyle (Modifiable)</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Sleep &amp; Hydration</td>
+            <td style="padding: 0.8rem 1rem; color: var(--color-text);">Impaired glymphatic clearance &amp; circadian gene stress</td>
+            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Consistent sleep schedules, hydration, &amp; apnea care</td>
         </tr>
     </tbody>
 </table>
 </div>
 
-<h2 id="neurological-diagnosis">Clinical Diagnosis: How Neurologists Evaluate Genetic Migraines</h2>
 <p>
-    Because chronic migraines share symptoms with other neurological disorders, an accurate clinical diagnosis is crucial. At our clinic in Edison and Kendall Park, NJ, <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> performs structured neurological assessments:
-</p>
-<ul>
-    <li><strong>Family Pedigree Analysis:</strong> Tracing headache patterns across first-degree relatives to establish genetic risk.</li>
-    <li><strong>Exclusion of Secondary Headaches:</strong> Utilizing MRI or CT neuroimaging to rule out structural anomalies, aneurysms, or vascular events. For patients with cerebrovascular concerns, see our guide on <a href="/blog/can-you-make-a-full-recovery-from-a-stroke.php">stroke recovery facts</a>.</li>
-    <li><strong>Headache Diary Review:</strong> Tracking monthly headache days, pain intensity, triggers, and acute medication use.</li>
-    <li><strong>Psychiatric Screening:</strong> Evaluating comorbid depression and anxiety that frequently share neural pathways with chronic pain.</li>
-</ul>
-<p>
-    For specialized neurological care in Central Jersey, visit our <a href="/neurologist-kendall-park-nj/">Kendall Park neurology office</a> and explore our <a href="/neurology-tms-therapy.php">Neurology TMS Therapy services</a>.
+    Chronic migraine frequently overlaps with mood disorders. Explore how central nervous system care helps in our guides on <a href="/blog/what-causes-treatment-resistant-depression">treatment-resistant depression</a> and <a href="/blog/can-you-make-a-full-recovery-from-a-stroke">neurological stroke recovery</a>.
 </p>
 
-<h2 id="modern-treatments">Modern Treatment Options for Genetically Driven Chronic Migraines</h2>
+<h2 id="modern-treatments">Modern Treatment Options for Hereditary Chronic Migraines</h2>
 <p>
-    While genetics cannot be rewritten, modern neurology offers effective preventative and acute strategies to raise pain thresholds and quiet overactive networks.
-</p>
-
-<h3 id="acute-preventative-meds"><span class="step-num">1.</span> Pharmacological Therapies</h3>
-<p>
-    Standard treatments include:
+    While you cannot change your inherited DNA sequence, targeted neurological care can substantially raise your brain's migraine threshold:
 </p>
 <ul>
-    <li><strong>Acute Abortive Medications:</strong> Triptans and oral gepants taken at attack onset. These must be limited to under 10 days per month to avoid medication-overuse chronification.</li>
-    <li><strong>Preventative Medications:</strong> Beta-blockers, topiramate, CGRP monoclonal antibodies, and onabotulinumtoxinA (Botox®) injections.</li>
+    <li><strong>Targeted Acute Medications:</strong> Triptans and oral CGRP receptor antagonists (gepants) stop active attacks quickly when limited to fewer than 10 days per month.</li>
+    <li><strong>Preventative Medications &amp; Biologics:</strong> Monoclonal CGRP antibodies, beta-blockers, topiramate, and Botox® reduce monthly headache frequency—though some patients face fatigue, brain fog, or systemic side effects.</li>
+    <li><strong>Non-Invasive TMS Neuromodulation:</strong> <a href="/neurology/tms-for-migraine">Transcranial Magnetic Stimulation (TMS)</a> delivers focused magnetic pulses to disrupt Cortical Spreading Depression and recalibrate hyperactive pain networks without systemic medication side effects. Learn more in our guides on <a href="/blog/is-tms-therapy-safe">TMS brain safety</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who qualifies for TMS</a>.</li>
 </ul>
 <p>
-    However, many patients experience limited efficacy or intolerable side effects such as fatigue, cognitive fog, and weight changes.
-</p>
-
-<h3 id="tms-neuromodulation"><span class="step-num">2.</span> Non-Invasive Neuromodulation: TMS Therapy for Chronic Migraines</h3>
-<p>
-    For patients seeking an FDA-cleared, drug-free alternative, <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a proven solution.
-</p>
-<p>
-    TMS delivers focused magnetic pulses to modulate cortical excitability directly:
-</p>
-<ul>
-    <li><strong>Halting Cortical Spreading Depression:</strong> Single-pulse TMS applied during aura disrupts the electrical wave before pain develops.</li>
-    <li><strong>Preventative Cortical Regulation:</strong> Repetitive TMS (rTMS) protocols applied to the prefrontal or motor cortex restore healthy pain inhibition and reduce monthly migraine days.</li>
-    <li><strong>Zero Systemic Drug Side Effects:</strong> TMS is localized, causing no gastrointestinal distress, weight gain, or sedation. Read our overview on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for the brain</a>.</li>
-    <li><strong>Treating Co-Occurring Depression:</strong> For patients battling chronic pain alongside mood disorders, TMS treats both conditions simultaneously. Learn more in <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a>.</li>
-</ul>
-<p>
-    Learn more about our dedicated protocols for <a href="/neurology/tms-for-migraine.php">TMS for chronic migraines in Edison, NJ</a>.
-</p>
-
-<h2 id="when-to-see-neurologist">When to Consult a Neurologist for Chronic Migraines</h2>
-<p>
-    Consider scheduling a specialist evaluation if you experience:
-</p>
-<ul>
-    <li>More than 4 headache days per month with increasing frequency.</li>
-    <li>Sudden, explosive "thunderclap" head pain.</li>
-    <li>Headaches accompanied by weakness, numbness, or vision loss.</li>
-    <li>Poor response to standard acute prescription medications.</li>
-    <li>Co-occurring severe anxiety, insomnia, or treatment-resistant depression.</li>
-</ul>
-<p>
-    Dr. Amin provides compassionate, evidence-based care to patients across Edison, Kendall Park, New Brunswick, Woodbridge, and surrounding Central Jersey communities.
+    Patients across Middlesex and Somerset counties can visit our <a href="/neurologist-kendall-park-nj/">Kendall Park neurology office</a> or review our <a href="/neurology-tms-therapy">Neurology TMS Therapy program</a> for comprehensive, physician-directed care.
 </p>
 
 <!-- ── In-Content Migraine Consultation Callout Card ── -->
@@ -265,143 +188,150 @@ $content = <<<'HTML'
         <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase"
               style="background: rgba(93,173,238,.15); color: #7ec7f8; border: 1px solid rgba(93,173,238,.35); font-family: var(--font-sans);">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:2px;"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-            Specialized Neurological Care
+            Complimentary Insurance Verification
         </span>
     </div>
 
-    <h3 class="font-sans text-xl sm:text-2xl font-bold mb-3 tracking-tight"
-        style="font-family: var(--font-sans); color: #ffffff !important; margin-top: 0; line-height: 1.25; word-break: break-word;">
-        Debilitated by Frequent, Severe Migraines?
-    </h3>
-    
-    <p class="text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed mb-6"
-       style="color: rgba(255,255,255,.88) !important; font-family: var(--font-sans);">
-        If daily medications cause unwanted side effects or fail to stop recurring headaches, explore FDA-cleared, non-drug <a href="/neurology/tms-for-migraine.php" style="color:#7ec7f8;text-decoration:underline;">TMS therapy for chronic migraines</a> with Dr. Ritesh Amin in Edison and Kendall Park, NJ.
+    <p class="font-sans text-xl sm:text-2xl font-bold mb-3 tracking-tight"
+        style="font-family:var(--font-sans); color: #ffffff !important; margin-top: 0; line-height: 1.25; word-break: break-word;">
+        Struggling with Hereditary Chronic Migraines in Central NJ?
     </p>
     
-    <div class="flex justify-center">
-        <a href="/contact.php" class="inline-flex items-center justify-center px-5 sm:px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-2xl text-center max-w-full leading-snug"
-           style="background: #ffffff; color: #0b192c; font-family: var(--font-sans); text-decoration: none; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); word-break: break-word;">
-            SCHEDULE YOUR MIGRAINE EVALUATION
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;flex-shrink:0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <p class="text-sm sm:text-base max-w-xl mx-auto leading-relaxed mb-6"
+       style="color: rgba(255,255,255,.85) !important; font-family: var(--font-sans);">
+        Avoid the cycle of daily pain relievers and unwanted side effects. Schedule a specialized neurological evaluation and verify your insurance for non-invasive <a href="/neurology/tms-for-migraine" style="color:#7ec7f8;text-decoration:underline;">TMS migraine therapy</a> with Dr. Ritesh Amin.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="/insurance"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all hover:opacity-95 shadow-lg cursor-pointer"
+           style="background: var(--color-gold); font-family: var(--font-sans); text-decoration: none;">
+            Verify Your Coverage Online
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
+        <a href="tel:+17323791797"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all border border-white/25 hover:bg-white/10"
+           style="font-family: var(--font-sans); text-decoration: none;">
+            Call (732) 379-1797
+        </a>
+    </div>
+    <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs" style="color: rgba(255,255,255,0.6);">
+        <span>✓ Edison &amp; Kendall Park Clinics</span>
+        <span>✓ In-Network Insurance Check</span>
+        <span>✓ Dual Neurology &amp; Psychiatry Care</span>
     </div>
 </div>
 
-<h2 id="conclusion">Conclusion: Overcoming Your Genetic Migraine Predisposition</h2>
+<h2 id="conclusion">Conclusion: Overcoming Hereditary Chronic Migraines</h2>
 <p>
-    So, <em>are chronic migraines genetic</em>? The science confirms that inherited genes shape brain excitability, but genetics alone do not dictate your daily life.
-</p>
-<p>
-    By identifying modifiable triggers, preventing medication overuse, and utilizing advanced neuromodulation like <a href="/neurology/tms-for-migraine.php">TMS therapy</a>, patients can significantly reduce migraine frequency and regain control.
-</p>
-<p>
-    If chronic migraines disrupt your life in Central New Jersey, reach out to <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> today to schedule your comprehensive evaluation.
+    <strong>So, are chronic migraines hereditary?</strong> The evidence confirms that inherited DNA plays a decisive role—between 40% and 60% of risk comes from family genetics—yet inheritance never guarantees a lifetime of disabling pain. By mapping your family history, identifying your migraine subtype, avoiding rebound medication cycles, and calming hyperactive neural networks with preventative treatments or TMS therapy, you can break the hereditary cycle and reclaim pain-free days.
 </p>
 
 <div class="post-faqs my-10">
     <div class="flex items-center gap-4 mb-8">
         <div class="post-rule"></div>
-        <h2 id="faqs" class="text-xl font-semibold tracking-wide uppercase" style="color:var(--color-gold);font-family:var(--font-sans);margin-top:0;">FAQ: Are Chronic Migraines Genetic?</h2>
+        <h2 id="faqs" class="text-xl font-semibold tracking-wide uppercase" style="color:var(--color-gold);font-family:var(--font-sans);margin-top:0;">FAQ: Are Chronic Migraines Hereditary?</h2>
     </div>
     <div class="post-faq-list" id="faqList">
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">1.</span> Are chronic migraines genetic or environmental?</span>
+                <span class="post-faq-question"><span class="step-num">1.</span> Are chronic migraines hereditary?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Chronic migraines involve both. Genetics establish baseline vulnerability (40% to 60% heritability) by creating hyperexcitable brain pathways. Environmental triggers—including stress, sleep loss, and medication overuse—interact with these genes to trigger active attacks.</p>
+                    <p>Yes. Research estimates that 40% to 60% of migraine susceptibility is hereditary. If one parent has migraines, a child has about a 50% chance of inheriting them; if both parents are affected, the risk climbs to roughly 70% to 75%.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">2.</span> What is the chance of passing migraines to my children?</span>
+                <span class="post-faq-question"><span class="step-num">2.</span> What specific genes are associated with migraines?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>If one parent has migraines, a child has about a 50% chance of developing them. If both parents suffer from migraines, the likelihood increases to approximately 70% to 75%.</p>
+                    <p>Rare Familial Hemiplegic Migraines stem from mutations in CACNA1A, ATP1A2, and SCN1A. Common chronic migraines involve over 120 polygenic loci including TRPM8, LRP1, MEF2D, PRDM16, PHACTR1, and CALCA (CGRP regulation).</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">3.</span> Is there a single "migraine gene"?</span>
+                <span class="post-faq-question"><span class="step-num">3.</span> How can you find out if your migraines are hereditary?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>For most people, no. Common migraines are polygenic, influenced by over 120 genetic variations. Only rare disorders like Familial Hemiplegic Migraine are caused by single-gene mutations (such as CACNA1A, ATP1A2, or SCN1A).</p>
+                    <p>Document a three-generation family headache history—including relatives who had "sinus" or "sick" headaches—and consult a neurologist. Consumer DNA kits cannot diagnose common polygenic migraines, while medical genetic panels are reserved for rare hemiplegic or atypical aura cases.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">4.</span> Why are chronic migraines more common in women?</span>
+                <span class="post-faq-question"><span class="step-num">4.</span> Are all types of migraines hereditary?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Migraines affect adult women three times more frequently than men, primarily due to estrogen fluctuations that alter neurovascular reactivity and serotonin levels in genetically sensitive neural networks.</p>
+                    <p>No. Familial Hemiplegic Migraine and migraine with aura carry particularly strong hereditary links, while common migraine without aura involves polygenic risk plus environmental triggers. Sporadic hemiplegic migraine and trauma-induced headaches are not inherited from parents.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">5.</span> Can genetic chronic migraines be prevented?</span>
+                <span class="post-faq-question"><span class="step-num">5.</span> Why are hereditary chronic migraines more common in women?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Yes. While you cannot alter your DNA, treatments like CGRP inhibitors, lifestyle management, and FDA-cleared Transcranial Magnetic Stimulation (TMS) raise the migraine threshold and substantially reduce monthly attack frequency.</p>
+                    <p>Adult women experience migraines three times more often than men because estrogen shifts directly interact with inherited neurovascular sensitivity and serotonin pathways.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">6.</span> How does TMS therapy treat genetic migraines?</span>
+                <span class="post-faq-question"><span class="step-num">6.</span> Can hereditary chronic migraines be prevented or managed?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>TMS uses targeted magnetic pulses to interrupt cortical spreading depression and restore balanced cortical excitability, reducing central pain sensitization without systemic drug side effects.</p>
+                    <p>Yes. While DNA cannot be altered, CGRP inhibitors, avoiding acute painkiller overuse, sleep regulation, and FDA-cleared TMS neuromodulation raise your migraine threshold and significantly cut monthly headache days.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">7.</span> What is Medication Overuse Headache (MOH)?</span>
+                <span class="post-faq-question"><span class="step-num">7.</span> How does TMS therapy help hereditary chronic migraines?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Medication Overuse Headache occurs when acute pain relievers (triptans, NSAIDs, opioids) are taken more than 10 to 15 days per month, causing rebound headaches that transform episodic migraines into chronic daily pain.</p>
+                    <p>Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without systemic drug side effects.</p>
                 </div>
             </div>
         </div>
         <div class="post-faq-item">
             <button class="post-faq-trigger" aria-expanded="false">
-                <span class="post-faq-question"><span class="step-num">8.</span> When should you see a neurologist for chronic migraines?</span>
+                <span class="post-faq-question"><span class="step-num">8.</span> Where can I get evaluated for hereditary chronic migraines in NJ?</span>
                 <svg class="post-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Consult a specialist like Dr. Ritesh Amin if you experience headaches more than 4 days per month, if medications fail to help, or if headaches occur alongside vision changes, motor weakness, anxiety, or depression.</p>
+                    <p>Dr. Ritesh Amin, MD provides comprehensive neurological evaluations and personalized migraine treatment plans—including TMS therapy—in Edison and Kendall Park, NJ. Call (732) 379-1797 to schedule.</p>
                 </div>
             </div>
         </div>
     </div>
     <p class="text-sm text-center mt-8 mb-12" style="color:var(--color-text-light);">
-        Have questions about genetic migraines and treatment options in Edison or Kendall Park, NJ?
-        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
+        Have questions about hereditary chronic migraines and treatment options in Edison or Kendall Park, NJ?
+        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation with Dr. Ritesh Amin →</a>
     </p>
 </div>
 HTML;
 
 $date_fmt = date('F j, Y', strtotime($date));
+$canonical_url = 'https://drriteshamin.com/blog/are-chronic-migraines-genetic';
+$word_count = str_word_count(strip_tags($content));
 
 // Article Schema
 $article_schema = [
@@ -409,16 +339,23 @@ $article_schema = [
     "@type" => "BlogPosting",
     "mainEntityOfPage" => [
         "@type" => "WebPage",
-        "@id" => "https://drriteshamin.com/blog/are-chronic-migraines-genetic.php"
+        "@id" => $canonical_url
     ],
     "headline" => $title,
     "description" => $excerpt,
     "image" => "https://drriteshamin.com" . $hero_image,
+    "wordCount" => $word_count,
+    "keywords" => "are chronic migraines hereditary, are migraines hereditary, specific genes associated with migraines, how can you find out if your migraines are hereditary, are all types of migraines hereditary, migraine genetics Edison NJ",
+    "about" => [
+        "@type" => "MedicalCondition",
+        "name" => "Migraine",
+        "sameAs" => "https://en.wikipedia.org/wiki/Migraine"
+    ],
     "author" => [
         "@type" => "Person",
         "name" => "Dr. Ritesh Amin",
         "jobTitle" => "Board-Certified Psychiatrist & Neuromodulation Specialist",
-        "url" => "https://drriteshamin.com/dr-ritesh-amin.php"
+        "url" => "https://drriteshamin.com/dr-ritesh-amin"
     ],
     "publisher" => [
         "@type" => "Organization",
@@ -429,7 +366,7 @@ $article_schema = [
         ]
     ],
     "datePublished" => $date . "T08:00:00+00:00",
-    "dateModified" => $date . "T08:00:00+00:00"
+    "dateModified" => "2026-12-07T08:00:00+00:00"
 ];
 
 // FAQ Schema
@@ -439,73 +376,75 @@ $faq_schema = [
     "mainEntity" => [
         [
             "@type" => "Question",
-            "name" => "Are chronic migraines genetic or environmental?",
+            "name" => "Are chronic migraines hereditary?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Chronic migraines involve both. Genetics establish baseline vulnerability (40% to 60% heritability) by creating hyperexcitable brain pathways. Environmental triggers—including stress, sleep loss, and medication overuse—interact with these genes to trigger active attacks."
+                "text" => "Yes. Research estimates that 40% to 60% of migraine susceptibility is hereditary. If one parent has migraines, a child has about a 50% chance of inheriting them; if both parents are affected, the risk climbs to roughly 70% to 75%."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "What is the chance of passing migraines to my children?",
+            "name" => "What specific genes are associated with migraines?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "If one parent has migraines, a child has about a 50% chance of developing them. If both parents suffer from migraines, the likelihood increases to approximately 70% to 75%."
+                "text" => "Rare Familial Hemiplegic Migraines stem from mutations in CACNA1A, ATP1A2, and SCN1A. Common chronic migraines involve over 120 polygenic loci including TRPM8, LRP1, MEF2D, PRDM16, PHACTR1, and CALCA (CGRP regulation)."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "Is there a single \"migraine gene\"?",
+            "name" => "How can you find out if your migraines are hereditary?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "For most people, no. Common migraines are polygenic, influenced by over 120 genetic variations. Only rare disorders like Familial Hemiplegic Migraine are caused by single-gene mutations (such as CACNA1A, ATP1A2, or SCN1A)."
+                "text" => "Document a three-generation family headache history—including relatives who had 'sinus' or 'sick' headaches—and consult a neurologist. Consumer DNA kits cannot diagnose common polygenic migraines, while medical genetic panels are reserved for rare hemiplegic or atypical aura cases."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "Why are chronic migraines more common in women?",
+            "name" => "Are all types of migraines hereditary?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Migraines affect adult women three times more frequently than men, primarily due to estrogen fluctuations that alter neurovascular reactivity and serotonin levels in genetically sensitive neural networks."
+                "text" => "No. Familial Hemiplegic Migraine and migraine with aura carry particularly strong hereditary links, while common migraine without aura involves polygenic risk plus environmental triggers. Sporadic hemiplegic migraine and trauma-induced headaches are not inherited from parents."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "Can genetic chronic migraines be prevented?",
+            "name" => "Why are hereditary chronic migraines more common in women?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Yes. While you cannot alter your DNA, treatments like CGRP inhibitors, lifestyle management, and FDA-cleared Transcranial Magnetic Stimulation (TMS) raise the migraine threshold and substantially reduce monthly attack frequency."
+                "text" => "Adult women experience migraines three times more often than men because estrogen shifts directly interact with inherited neurovascular sensitivity and serotonin pathways."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "How does TMS therapy treat genetic migraines?",
+            "name" => "Can hereditary chronic migraines be prevented or managed?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "TMS uses targeted magnetic pulses to interrupt cortical spreading depression and restore balanced cortical excitability, reducing central pain sensitization without systemic drug side effects."
+                "text" => "Yes. While DNA cannot be altered, CGRP inhibitors, avoiding acute painkiller overuse, sleep regulation, and FDA-cleared TMS neuromodulation raise your migraine threshold and significantly cut monthly headache days."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "What is Medication Overuse Headache (MOH)?",
+            "name" => "How does TMS therapy help hereditary chronic migraines?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Medication Overuse Headache occurs when acute pain relievers (triptans, NSAIDs, opioids) are taken more than 10 to 15 days per month, causing rebound headaches that transform episodic migraines into chronic daily pain."
+                "text" => "Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without systemic drug side effects."
             ]
         ],
         [
             "@type" => "Question",
-            "name" => "When should you see a neurologist for chronic migraines?",
+            "name" => "Where can I get evaluated for hereditary chronic migraines in NJ?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Consult a specialist like Dr. Ritesh Amin if you experience headaches more than 4 days per month, if medications fail to help, or if headaches occur alongside vision changes, motor weakness, anxiety, or depression."
+                "text" => "Dr. Ritesh Amin, MD provides comprehensive neurological evaluations and personalized migraine treatment plans—including TMS therapy—in Edison and Kendall Park, NJ. Call (732) 379-1797 to schedule."
             ]
         ]
     ]
 ];
 
-$page_title = 'Are Chronic Migraines Genetic? Causes & Risk Factors';
+$page_title = $title;
 $page_desc  = $excerpt;
+$page_type  = 'article';
+$og_image   = 'https://drriteshamin.com' . $hero_image;
 $body_class = 'bg-beige-dark';
 
 $extra_css = '
@@ -558,6 +497,7 @@ $extra_css = '
             gap: 0;
         }
         .post-toc-sidebar { display: none; }
+        .post-toc-mobile { display: block !important; }
     }
     @media (min-width: 901px) {
         .post-toc-mobile { display: none; }
@@ -624,7 +564,7 @@ $extra_css = '
     .post-toc-drawer-links a.active { background: rgba(37,111,168,.08); color: var(--color-gold); }
 
     .post-content-wrap {
-        max-width: 720px;
+        max-width: 760px;
         width: 100%;
         min-width: 0;
         box-sizing: border-box;
@@ -665,12 +605,6 @@ $extra_css = '
         font-size: clamp(1.05rem, 2.5vw + 0.3rem, 1.25rem);
         font-weight: 600; color: var(--color-midnight);
         margin: 1.75rem 0 .65rem; line-height: 1.3;
-    }
-    .step-num {
-        font-family: var(--font-sans);
-        font-weight: 700;
-        color: var(--color-midnight);
-        margin-right: .3rem;
     }
     .post-body p {
         font-size: clamp(0.95rem, 1.5vw + 0.2rem, 1.05rem);
@@ -771,7 +705,7 @@ include dirname(__DIR__) . '/header.php';
     <!-- Background image -->
     <?php if ($hero_image) : ?>
     <div class="post-hero-bg" style="position:absolute;inset:0;z-index:0;">
-        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Medical visualization of human brain neural pathways and golden DNA double helix representing genetic causes and risk factors of chronic migraines" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;" />
+        <img src="<?= htmlspecialchars($hero_image) ?>" alt="Medical visualization of neural pathways and DNA double helix representing hereditary chronic migraines" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;" />
         <div style="position:absolute;inset:0;background:linear-gradient(175deg,rgba(11,25,44,.84) 0%,rgba(11,25,44,.72) 50%,rgba(11,25,44,.92) 100%);"></div>
     </div>
     <?php else : ?>
@@ -865,13 +799,13 @@ include dirname(__DIR__) . '/header.php';
                 <div class="post-share rounded-2xl p-4 sm:p-6 mb-12 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5" style="box-sizing:border-box;width:100%;max-width:100%;">
                     <div class="flex-1">
                         <p class="text-xs font-semibold tracking-widest uppercase mb-1" style="color:var(--color-text-light);">Share this article</p>
-                        <p class="text-sm" style="color:var(--color-text-light);">Know someone struggling with severe, hereditary migraines? Share this clinical guide to genetics, causes, and treatment options.</p>
+                        <p class="text-sm" style="color:var(--color-text-light);">Know someone struggling with severe, hereditary chronic migraines? Share this clinical guide to inheritance, genes, and treatment options.</p>
                     </div>
                     <div class="flex items-center gap-3">
-                        <a href="https://twitter.com/intent/tweet?text=Are+Chronic+Migraines+Genetic%3F&url=https://drriteshamin.com/blog/are-chronic-migraines-genetic.php" target="_blank" rel="noopener" class="w-10 h-10 rounded-full flex items-center justify-center transition-all hover:-translate-y-0.5 hover:shadow-md" style="background:rgba(37,111,168,.1);color:var(--color-gold);" aria-label="Share on X">
+                        <a href="https://twitter.com/intent/tweet?text=<?= urlencode($title) ?>&url=<?= urlencode($canonical_url) ?>" target="_blank" rel="noopener" class="w-10 h-10 rounded-full flex items-center justify-center transition-all hover:-translate-y-0.5 hover:shadow-md" style="background:rgba(37,111,168,.1);color:var(--color-gold);" aria-label="Share on X">
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                         </a>
-                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://drriteshamin.com/blog/are-chronic-migraines-genetic.php" target="_blank" rel="noopener" class="w-10 h-10 rounded-full flex items-center justify-center transition-all hover:-translate-y-0.5 hover:shadow-md" style="background:rgba(37,111,168,.1);color:var(--color-gold);" aria-label="Share on LinkedIn">
+                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=<?= urlencode($canonical_url) ?>" target="_blank" rel="noopener" class="w-10 h-10 rounded-full flex items-center justify-center transition-all hover:-translate-y-0.5 hover:shadow-md" style="background:rgba(37,111,168,.1);color:var(--color-gold);" aria-label="Share on LinkedIn">
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
                         </a>
                     </div>
@@ -883,11 +817,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Physician specializing in interventional neuromodulation, chronic migraine protocols, neuropsychiatry, and treatment-resistant brain disorders in Edison and Kendall Park, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Physician specializing in interventional neuromodulation, chronic migraine protocols, neuropsychiatry, and treatment-resistant brain disorders in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -903,7 +837,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your Chronic Migraine Evaluation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Consult directly with Dr. Ritesh Amin to discover if FDA-cleared neuromodulation and personalized neurological care can quiet your migraine pathways and restore your daily life in Central NJ.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

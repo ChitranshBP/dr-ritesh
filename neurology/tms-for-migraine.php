@@ -497,7 +497,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also explore <a href="/blog/are-chronic-migraines-genetic.php" class="underline hover:text-white">Are Chronic Migraines Genetic?</a>, <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a>, and <a href="/neurology/tms-for-parkinsons-symptoms.php" class="underline hover:text-white">TMS for Parkinson's</a>.</p>
+            <p class="text-sm text-white/50 mt-6">Also explore <a href="/blog/are-chronic-migraines-genetic" class="underline hover:text-white">Are Chronic Migraines Hereditary?</a>, <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a>, and <a href="/neurology/tms-for-parkinsons-symptoms.php" class="underline hover:text-white">TMS for Parkinson's</a>.</p>
         </div>
     </section>
 
