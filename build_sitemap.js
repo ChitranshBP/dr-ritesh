@@ -7,7 +7,8 @@ const TODAY = new Date().toISOString().replace(/\.\d{3}Z$/, '+00:00');
 
 const EXCLUDED_FILES = new Set([
   'header.php', 'footer.php', '_locations-tab.php', '_reviews-partial.php',
-  'service-template.php', 'generate_locations.py', 'generate_pages.py',
+  '_ai-summary-partial.php', '_consultation-form-partial.php', '_tms-cta-banner.php',
+  'router.php', 'service-template.php', 'generate_locations.py', 'generate_pages.py',
   'generate_seo_pages.py', 'build_sitemap.py', 'apply_changes.py',
   'apply_internal_links.php', 'apply_internal_links.py', 'copy_images.py',
   'fix_colors.py', 'make_unique_content.py', 'move_about.py',
