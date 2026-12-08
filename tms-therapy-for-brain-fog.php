@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Therapy for Brain Fog & Cognitive Restoration NJ | Dr. Amin";
-$page_desc = "Clear mental cloudiness, improve working memory, and sharpen focus with TMS therapy in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.";
+$page_title = "TMS Therapy for Brain Fog in NJ | Cognitive Care | Dr. Amin";
+$page_desc = "Clear mental cloudiness, boost working memory, and sharpen focus with TMS at 35-37 Progress St in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -10,14 +10,14 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/tms-therapy-for-brain-fog#webpage",
       "url": "https://drriteshamin.com/tms-therapy-for-brain-fog",
-      "name": "TMS Therapy for Brain Fog & Cognitive Restoration NJ | Dr. Amin",
-      "description": "Clear mental cloudiness, improve working memory, and sharpen focus with TMS therapy in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.",
+      "name": "TMS Therapy for Brain Fog in NJ | Cognitive Care | Dr. Amin",
+      "description": "Clear mental cloudiness, boost working memory, and sharpen focus with TMS at 35-37 Progress St in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "Transcranial Magnetic Stimulation (TMS)",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Clear mental cloudiness, improve working memory, and sharpen focus with TMS therapy in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.",
-        "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
+        "description": "Clear mental cloudiness, boost working memory, and sharpen focus with TMS at 35-37 Progress St in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.",
+        "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore cognitive clarity."
       },
       "author": {
         "@type": "Physician",
@@ -35,12 +35,44 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-nj"
       },
       "about": {
         "@type": "Place",
         "name": "New Jersey"
       }
+    },
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://drriteshamin.com/#clinic-nj",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry NJ",
+      "telephone": "+1-732-379-1797",
+      "location": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Edison Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "35-37 Progress St, Suite AA5",
+            "addressLocality": "Edison",
+            "addressRegion": "NJ",
+            "postalCode": "08820",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "MedicalClinic",
+          "name": "Kendall Park Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3086 NJ-27 #10",
+            "addressLocality": "Kendall Park",
+            "addressRegion": "NJ",
+            "postalCode": "08824",
+            "addressCountry": "US"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -54,7 +86,13 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Transcranial Magnetic Stimulation (TMS)",
+          "name": "Neurology TMS",
+          "item": "https://drriteshamin.com/neurology-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TMS Therapy for Brain Fog",
           "item": "https://drriteshamin.com/tms-therapy-for-brain-fog"
         }
       ]
@@ -122,12 +160,12 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Brain Fog & Cognitive Enhancement';
-$ai_summary_answer = '<strong>TMS Therapy for Brain Fog & Cognitive Enhancement</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Clear mental cloudiness, improve working memory, and sharpen focus with TMS therapy in Edison, NJ. Dr. Ritesh Amin, MD. Call (732) 379-1797.';
+$ai_summary_answer = '<strong>TMS Therapy for Brain Fog &amp; Cognitive Enhancement</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist &amp; Neurologist) at our Edison (35-37 Progress St, Suite AA5) and Kendall Park (3086 NJ-27 #10), NJ clinics.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy for Brain Fog & Cognitive Enhancement',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Typical Session' => '20-minute outpatient TMS session',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Same-Week Consultations',
 ];
@@ -140,7 +178,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <span class="text-xs font-bold uppercase tracking-widest text-gold mb-3 block">Clinical Overview</span>
                 <h2 class="text-3xl md:text-4xl font-serif text-midnight mb-6 leading-tight">Activating the Dorsolateral Prefrontal Cortex (DLPFC)</h2>
                 <div class="prose max-w-none text-slate-700 text-base md:text-lg leading-relaxed space-y-5">
-                    <p>Brain fog is a frustrating symptom characterized by mental sluggishness, forgetfulness, lack of concentration, and difficulty processing information. Whether stemming from depression, chronic stress, or neurological trauma, brain fog can severely impair personal and professional performance. TMS therapy directly stimulates the brain's executive control center to restore sharp cognitive function.</p>
+                    <p>Brain fog is a frustrating symptom characterized by mental sluggishness, forgetfulness, lack of concentration, and difficulty processing information. Whether stemming from <a href="/tms-for-depression" class="text-gold font-semibold underline">depression</a>, chronic stress, or <a href="/neurology/tms-for-alzheimers-dementia" class="text-gold font-semibold underline">cognitive impairment</a>, brain fog can severely impair personal and professional performance. TMS therapy directly stimulates the brain's executive control center to restore sharp cognitive function.</p>
                     <p>The DLPFC is the command hub for high-level executive functioning, working memory, attention, and decision-making. In individuals suffering from brain fog, fMRI scans show diminished blood flow and hypometabolism in this region. High-frequency TMS stimulates synaptic plasticity and dopamine signaling, clearing mental sluggishness and boosting cognitive processing speed.</p>
                 </div>
             </div>
@@ -174,7 +212,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                     <h3 class="text-2xl font-serif font-bold text-gold-light mb-4">Board-Certified Care</h3>
                     <p class="text-white/80 text-sm leading-relaxed mb-6">Under the direct leadership of Dr. Ritesh Amin, MD, every treatment protocol is individualized to your anatomical mapping and diagnostic history.</p>
                     <div class="border-t border-white/10 pt-6 space-y-3 text-xs text-white/70">
-                        <p>📍 Edison Medical Center, Edison, NJ</p>
+                        <p>📍 35-37 Progress St, Suite AA5, Edison, NJ 08820</p>
                         <p>📞 Phone: <a href="tel:+17323791797" class="text-gold-light font-semibold hover:underline">(732) 379-1797</a></p>
                         <p>🕒 Mon - Fri: 9:00 AM – 5:00 PM</p>
                     </div>

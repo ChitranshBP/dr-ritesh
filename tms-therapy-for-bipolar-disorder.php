@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS for Bipolar Depression in NJ | Dr. Ritesh Amin \u2013 Edison";
-$page_desc = "Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.";
+$page_title = "TMS Therapy for Bipolar Disorder in NJ | Dr. Ritesh Amin";
+$page_desc = "Evidence-based TMS therapy for Bipolar I and II depression in Edison (35-37 Progress St) and Kendall Park, NJ without inducing manic switching. (732) 379-1797.";
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -10,14 +10,14 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/tms-therapy-for-bipolar-disorder#webpage",
       "url": "https://drriteshamin.com/tms-therapy-for-bipolar-disorder",
-      "name": "TMS for Bipolar Depression in NJ | Dr. Ritesh Amin \\u2013 Edison",
-      "description": "Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.",
+      "name": "TMS Therapy for Bipolar Disorder in NJ | Dr. Ritesh Amin",
+      "description": "Evidence-based TMS therapy for Bipolar I and II depression in Edison (35-37 Progress St) and Kendall Park, NJ without inducing manic switching. (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
-        "name": "Transcranial Magnetic Stimulation (TMS)",
+        "name": "Transcranial Magnetic Stimulation (TMS) for Bipolar Disorder",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.",
-        "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
+        "description": "Evidence-based TMS therapy for Bipolar I and II depression in Edison (35-37 Progress St) and Kendall Park, NJ without inducing manic switching. (732) 379-1797.",
+        "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex alongside mood-stabilizing care."
       },
       "author": {
         "@type": "Physician",
@@ -35,12 +35,44 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-nj"
       },
       "about": {
         "@type": "Place",
         "name": "New Jersey"
       }
+    },
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://drriteshamin.com/#clinic-nj",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry NJ",
+      "telephone": "+1-732-379-1797",
+      "location": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Edison Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "35-37 Progress St, Suite AA5",
+            "addressLocality": "Edison",
+            "addressRegion": "NJ",
+            "postalCode": "08820",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "MedicalClinic",
+          "name": "Kendall Park Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3086 NJ-27 #10",
+            "addressLocality": "Kendall Park",
+            "addressRegion": "NJ",
+            "postalCode": "08824",
+            "addressCountry": "US"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -54,7 +86,13 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Transcranial Magnetic Stimulation (TMS)",
+          "name": "Psychiatry TMS",
+          "item": "https://drriteshamin.com/psychiatry-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TMS for Bipolar Disorder in NJ",
           "item": "https://drriteshamin.com/tms-therapy-for-bipolar-disorder"
         }
       ]
@@ -80,7 +118,7 @@ include __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-6xl relative z-10">
             <div class="max-w-4xl mx-auto text-center reveal">
                 <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest text-gold-light border border-gold/30 bg-gold/10 mb-6">Mood Disorder Care</span>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">TMS Therapy for Bipolar Depression in New Jersey</h1>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">TMS Therapy for Bipolar Disorder in New Jersey</h1>
                 <p class="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed mb-8">Lifting depressive phases in Bipolar I and II disorder safely without triggering manic episodes.</p>
                 <div class="flex flex-wrap justify-center gap-4 mb-10">
                     <a href="#consultation-form" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base">Verify Insurance &amp; Book TMS Consultation</a>
@@ -121,13 +159,13 @@ include __DIR__ . '/header.php';
 
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
-$ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Bipolar Depression in New Jersey';
-$ai_summary_answer = '<strong>TMS Therapy for Bipolar Depression in New Jersey</strong> is offered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Safe, evidence-based TMS therapy for bipolar depression without inducing manic switching. Board-certified psychiatric care in Edison, NJ. (732) 379-1797.';
+$ai_summary_title = 'Quick Clinical Answers: TMS Therapy for Bipolar Disorder in New Jersey';
+$ai_summary_answer = '<strong>TMS Therapy for Bipolar Disorder in New Jersey</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison (35-37 Progress St, Suite AA5) and Kendall Park (3086 NJ-27 #10), NJ clinics without inducing manic switching.';
 $ai_summary_facts = [
-    'Clinical Focus' => 'TMS Therapy for Bipolar Depression in New Jersey',
+    'Clinical Focus' => 'TMS Therapy for Bipolar Disorder in New Jersey',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Typical Session' => '20-minute outpatient TMS session',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Same-Week Consultations',
 ];
@@ -141,7 +179,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <h2 class="text-3xl md:text-4xl font-serif text-midnight mb-6 leading-tight">Safe Mood Stabilization Without Manic Switching</h2>
                 <div class="prose max-w-none text-slate-700 text-base md:text-lg leading-relaxed space-y-5">
                     <p>Treating the depressive phase of Bipolar Disorder is one of the most complex challenges in psychiatry. Traditional antidepressant pills carry a high risk of triggering hypomanic or manic switches, rapid cycling, or mixed states. Transcranial Magnetic Stimulation (TMS) provides a proven, targeted way to lift bipolar depression safely without chemical instability.</p>
-                    <p>Extensive clinical literature demonstrates that when administered under close psychiatric supervision alongside existing mood-stabilizing medications (such as lithium or lamotrigine), TMS has an exceptionally low rate of manic switching (< 1%), comparable to placebo. It allows patients to break free from prolonged depressive episodes that medications could not resolve.</p>
+                    <p>Extensive clinical literature demonstrates that when administered under close psychiatric supervision alongside existing mood-stabilizing medications (such as lithium or lamotrigine), TMS has an exceptionally low rate of manic switching (< 1%), comparable to placebo. Learn more about our <a href="/psychiatry/tms-for-bipolar-depression" class="text-gold font-semibold underline">Edison bipolar depression TMS protocol</a>.</p>
                 </div>
             </div>
         </div>
@@ -174,7 +212,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                     <h3 class="text-2xl font-serif font-bold text-gold-light mb-4">Board-Certified Care</h3>
                     <p class="text-white/80 text-sm leading-relaxed mb-6">Under the direct leadership of Dr. Ritesh Amin, MD, every treatment protocol is individualized to your anatomical mapping and diagnostic history.</p>
                     <div class="border-t border-white/10 pt-6 space-y-3 text-xs text-white/70">
-                        <p>📍 Edison Medical Center, Edison, NJ</p>
+                        <p>📍 35-37 Progress St, Suite AA5, Edison, NJ 08820</p>
                         <p>📞 Phone: <a href="tel:+17323791797" class="text-gold-light font-semibold hover:underline">(732) 379-1797</a></p>
                         <p>🕒 Mon - Fri: 9:00 AM – 5:00 PM</p>
                     </div>

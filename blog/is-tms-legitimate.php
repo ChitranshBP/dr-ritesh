@@ -1,56 +1,77 @@
 <?php
 /**
  * Blog Post — Is TMS Legitimate?
+ * URL slug: /blog/is-tms-legitimate
+ * Focus keyword: is tms therapy legitimate
  */
 
-$title      = 'Is TMS Therapy Legitimate? Science, FDA Approval, and Clinical Evidence';
+$title      = 'Is TMS Therapy Legitimate? Science, Proof & How It Works';
 $category   = 'TMS Therapy';
 $date       = '2026-06-12';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-tms-legitimate.png';
-$excerpt    = 'Curious if TMS is a legitimate medical treatment? Explore clinical evidence, FDA clearances, and real patient outcomes with Dr. Amin.';
+$excerpt    = 'Is TMS therapy legitimate? Explore FDA clearances, sham-controlled clinical trials, how TMS works step by step, and insurance coverage in NJ. (732) 379-1797.';
 $read_time  = 8;
 
 $content = <<<'HTML'
 <h2 id="introduction">Is TMS Therapy Legitimate? Understanding the Question</h2>
 <p>
-    In the search for effective mental health treatments, it is natural to ask: <strong>is TMS therapy legitimate?</strong> With a growing number of wellness trends and off-label therapies marketed online, skepticism is healthy. Patients struggling with treatment-resistant depression, severe anxiety, or other mental health conditions deserve to know if <a href="/psychiatry/tms-for-treatment-resistant-depression.php">Transcranial Magnetic Stimulation (TMS)</a> is a scientifically backed medical procedure or merely an overhyped technology.
+    In the search for effective mental health treatments, it is natural to ask: <strong>is TMS therapy legitimate?</strong> With a growing number of unverified wellness trends marketed online, healthy skepticism is essential. Patients living with treatment-resistant depression, severe anxiety, or OCD deserve to know whether <a href="/psychiatry/tms-for-treatment-resistant-depression">Transcranial Magnetic Stimulation (TMS)</a> is a scientifically proven medical procedure.
 </p>
 <p>
-    The short answer is yes. TMS is a highly legitimate, FDA-cleared, and scientifically validated medical treatment. It is recommended by the American Psychiatric Association (APA) and is widely covered by major health insurance companies because of its proven clinical efficacy. In this detailed guide, we will examine the neurobiology, clinical trial statistics, FDA history, and safety data that substantiate TMS therapy.
+    <strong>The short answer is yes.</strong> TMS is an FDA-cleared, evidence-based psychiatric treatment endorsed by the American Psychiatric Association (APA) and covered by Medicare and major commercial insurers because of its strong clinical track record. Below, we break down what TMS therapy is, why medical authorities recognize it as legitimate, and how treatment works step by step.
 </p>
 
-<h2 id="what-is-tms">What Exactly is Transcranial Magnetic Stimulation?</h2>
+<h2 id="what-is-tms">What Is TMS Therapy?</h2>
 <p>
-    To understand why TMS is considered a legitimate medical science, it is helpful to look at how it works. TMS is a non-invasive neuromodulation therapy that uses a magnetic coil to deliver targeted electromagnetic pulses to specific areas of the brain. 
+    <strong>Transcranial Magnetic Stimulation (TMS) is a non-invasive, drug-free neuromodulation treatment that uses MRI-strength magnetic pulses to stimulate underactive mood networks in the brain.</strong>
 </p>
 <p>
-    Unlike medications that circulate throughout the entire body, TMS is highly localized. It target areas of the brain that are underactive in individuals with depression—specifically the <strong>dorsolateral prefrontal cortex (DLPFC)</strong>. These magnetic pulses safely pass through the skull to stimulate nerve cells, prompting them to release essential neurotransmitters like serotonin, norepinephrine, and dopamine. Over a series of sessions, this process helps rebuild neural pathways and restores balance to the brain's emotional networks.
+    Unlike oral antidepressants that circulate systemically throughout the bloodstream, TMS acts directly on a targeted brain region—most commonly the <strong>left dorsolateral prefrontal cortex (DLPFC)</strong>, which regulates mood and executive function. By delivering gentle, focused magnetic pulses through an outpatient treatment coil, TMS depolarizes neurons, promotes neurotransmitter release (serotonin, norepinephrine, and dopamine), and strengthens healthy neural pathways without anesthesia, sedation, or systemic side effects.
 </p>
 <blockquote>
-    <p><strong>A Drug-Free Approach:</strong> Because TMS is a localized physical intervention, it does not cause the systemic side effects typically associated with antidepressants, such as weight gain, nausea, fatigue, or sexual dysfunction.</p>
+    <p><strong>A Drug-Free, Outpatient Approach:</strong> Because TMS works physically at the circuit level without systemic medication, patients avoid antidepressant side effects such as weight gain, fatigue, stomach upset, or sexual dysfunction.</p>
 </blockquote>
+
+<h2 id="why-tms-is-legitimate">Why is TMS Considered a Legitimate Treatment?</h2>
+<p>
+    Unlike experimental wellness gadgets, TMS meets every benchmark of mainstream, evidence-based medicine:
+</p>
+<ul>
+    <li><strong>Multiple FDA Clearances:</strong> The U.S. Food and Drug Administration cleared TMS for Major Depressive Disorder in 2008 and later expanded clearances to Obsessive-Compulsive Disorder (OCD), anxious depression, and smoking cessation.</li>
+    <li><strong>Superiority Over Sham (Placebo) Controls:</strong> Double-blind randomized trials compare active TMS against "sham" coils that mimic the sound and scalp tapping sensation without delivering brain stimulation. Active TMS consistently outperforms sham stimulation, and post-treatment fMRI and PET scans confirm measurable metabolic and connectivity changes in mood circuitry.</li>
+    <li><strong>Endorsement by Major Psychiatric Bodies:</strong> Both the American Psychiatric Association (APA) and the National Institute for Health and Care Excellence (NICE) recognize TMS as an established intervention when medications fall short.</li>
+    <li><strong>Broad Commercial &amp; Medicare Insurance Coverage:</strong> Health insurers—including Horizon BCBS of NJ, Aetna, Cigna, UnitedHealthcare, and Medicare Part B—cover <a href="/tms-for-depression">TMS for depression</a> because it satisfies strict clinical medical-necessity criteria. Review details in our guides on <a href="/blog/is-tms-therapy-covered-by-insurance">TMS insurance coverage</a> and <a href="/blog/how-much-does-tms-cost-with-insurance">TMS cost with insurance</a>.</li>
+</ul>
+
+<h2 id="how-tms-works">How TMS Therapy Works (Step by Step)</h2>
+<p>
+    Understanding the clinical workflow helps patients see how structured, medically supervised TMS therapy actually is:
+</p>
+<ul>
+    <li><strong>Step 1: Psychiatric Evaluation &amp; Safety Screening:</strong> <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> reviews your diagnosis, prior medication trials, and medical safety criteria to verify <a href="/blog/who-is-a-good-candidate-for-tms-therapy">TMS candidacy</a>.</li>
+    <li><strong>Step 2: Personalized Brain Mapping:</strong> On your first session, Dr. Amin measures your individual motor threshold—determining the exact coil coordinates and magnetic pulse intensity tailored to your brain.</li>
+    <li><strong>Step 3: Daily Outpatient Sessions (About 20 Minutes):</strong> You sit comfortably awake while a padded coil rests lightly against your scalp. Pulses feel like light tapping, and you can listen to music or relax with zero sedation.</li>
+    <li><strong>Step 4: Neuroplasticity Over 36 Sessions:</strong> Over roughly 6 weeks (5 visits per week plus a taper), repeated stimulation builds lasting synaptic strength, lifting depressive symptoms safely—and you drive yourself right back to work or home after every session.</li>
+</ul>
 
 <h2 id="clinical-evidence">The Scientific and Clinical Evidence Behind TMS</h2>
 <p>
-    The legitimacy of any medical treatment rests on its clinical data. TMS has been the subject of extensive global research, including numerous double-blind, randomized controlled trials (RCTs).
+    The legitimacy of TMS rests on decades of peer-reviewed clinical studies and real-world registry data:
 </p>
 <h3 id="clinical-outcomes">Efficacy and Success Rates</h3>
-<p>
-    In clinical trials and real-world studies, TMS has shown remarkable success rates, especially for individuals who have failed to find relief with traditional therapies:
-</p>
 <ul>
-    <li><strong>Response Rates:</strong> Approximately 50% to 60% of patients with treatment-resistant depression experience a significant reduction in their depressive symptoms (a 50% or greater decrease on standard clinical scales).</li>
-    <li><strong>Remission Rates:</strong> Roughly 30% to 35% of patients achieve complete remission, meaning their symptoms resolve entirely.</li>
-    <li><strong>Durability:</strong> Long-term follow-up studies show that most responders maintain their improvements for a year or longer after completing a standard course. If symptoms return, a repeat course of TMS is highly effective and safe.</li>
+    <li><strong>Response Rates:</strong> Roughly 50% to 60% of patients with treatment-resistant depression achieve a clinically meaningful reduction in depressive symptoms (50% or greater drop on standardized depression scales).</li>
+    <li><strong>Remission Rates:</strong> Approximately 30% to 35% of treatment-resistant patients achieve full remission—complete or near-complete resolution of symptoms.</li>
+    <li><strong>Long-Term Durability:</strong> Follow-up studies show many responders maintain benefits for 12 months or longer, and follow-up maintenance or repeat courses remain safe and effective if symptoms re-emerge.</li>
 </ul>
 <p>
-    When compared to the likelihood of finding relief from a third or fourth trial of antidepressant medications (which drops below 7% according to the landmark <a href="https://en.wikipedia.org/wiki/STAR*D" rel="nofollow noindex" target="_blank">STAR*D Study</a>), TMS represents a major therapeutic breakthrough for treatment-resistant patients.
+    Compared to switching to a third or fourth oral antidepressant—where remission odds drop below 7% in the landmark NIMH <a href="https://en.wikipedia.org/wiki/STAR*D" target="_blank" rel="noopener">STAR*D trial</a>—TMS delivers markedly higher relief for medication-resistant depression and co-occurring symptoms like <a href="/blog/does-tms-help-with-anxiety">anxiety disorders</a>.
 </p>
 
 <h2 id="fda-clearance">FDA Approvals and Medical Milestones of TMS</h2>
 <p>
-    One of the clearest indicators of medical legitimacy is clearance by the Food and Drug Administration (FDA). TMS is not an experimental concept; it is an established medical protocol with a long history of clearances:
+    Regulatory clearance by the FDA confirms both clinical efficacy and strict device safety standards:
 </p>
 <table style="width:100%; border-collapse: collapse; margin-bottom: 1.5rem;">
     <thead>
@@ -62,78 +83,49 @@ $content = <<<'HTML'
     <tbody>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.1);">
             <td style="padding: 0.5rem; font-weight: bold; color: var(--color-text);">2008</td>
-            <td style="padding: 0.5rem; color: var(--color-text);">Initial FDA approval of TMS for treatment-resistant Major Depressive Disorder (MDD).</td>
+            <td style="padding: 0.5rem; color: var(--color-text);">Initial FDA clearance of TMS for treatment-resistant Major Depressive Disorder (MDD).</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.1);">
             <td style="padding: 0.5rem; font-weight: bold; color: var(--color-text);">2018</td>
-            <td style="padding: 0.5rem; color: var(--color-text);">FDA clearance for Obsessive-Compulsive Disorder (OCD) using deep TMS.</td>
+            <td style="padding: 0.5rem; color: var(--color-text);">FDA clearance for Obsessive-Compulsive Disorder (OCD) using Deep TMS.</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.1);">
             <td style="padding: 0.5rem; font-weight: bold; color: var(--color-text);">2020</td>
-            <td style="padding: 0.5rem; color: var(--color-text);">FDA clearance for smoking cessation and addiction treatment protocols.</td>
+            <td style="padding: 0.5rem; color: var(--color-text);">FDA clearance for short-term smoking cessation protocols.</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.1);">
-            <td style="padding: 0.5rem; font-weight: bold; color: var(--color-text);">2022+</td>
-            <td style="padding: 0.5rem; color: var(--color-text);">Growing recognition for anxiety, PTSD, and neurological recovery protocols.</td>
+            <td style="padding: 0.5rem; font-weight: bold; color: var(--color-text);">2021+</td>
+            <td style="padding: 0.5rem; color: var(--color-text);">Expanded FDA clearance for anxious depression and adolescent MDD protocols, alongside active <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">neuromodulation research</a> for PTSD and neurological recovery.</td>
         </tr>
     </tbody>
 </table>
-<p>
-    Additionally, scientific bodies such as the National Institute for Health and Care Excellence (NICE) and the American Psychiatric Association support the use of <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" rel="nofollow noindex" target="_blank">Transcranial Magnetic Stimulation</a> as a first-line alternative when standard medical regimens fail.
-</p>
 
 <h2 id="tms-vs-ect">TMS vs. ECT: Clearing Up a Common Confusion</h2>
 <p>
-    Because both are brain stimulation therapies, many patients confuse TMS with Electroconvulsive Therapy (ECT), historically referred to as "shock therapy." This confusion often fuels anxiety about the treatment's safety and legitimacy.
-</p>
-<p>
-    However, TMS and ECT are fundamentally different:
+    Many patients initially confuse TMS with Electroconvulsive Therapy (ECT), once called "shock therapy." Although both treat severe depression, they work very differently:
 </p>
 <ul>
-    <li><strong>Anesthesia:</strong> ECT requires general anesthesia and muscle relaxants. TMS requires no sedation; you are awake, talking, or reading during the session.</li>
-    <li><strong>Mechanism:</strong> ECT passes electrical current through the brain to induce a therapeutic seizure. TMS uses magnetic fields to stimulate targeted neurons without inducing seizures.</li>
-    <li><strong>Side Effects:</strong> ECT carries risks of short-term memory loss and cognitive impairment. TMS has no cognitive side effects, and patients can drive themselves home immediately after treatment.</li>
+    <li><strong>Anesthesia:</strong> ECT requires general anesthesia and muscle relaxants. TMS requires zero sedation—you remain fully awake and alert throughout.</li>
+    <li><strong>Mechanism:</strong> ECT uses electrical current to trigger a controlled seizure. TMS delivers focused magnetic fields without inducing seizures.</li>
+    <li><strong>Side Effects:</strong> ECT can cause short-term memory loss and confusion. TMS causes no memory impairment, and you can drive yourself home right away.</li>
 </ul>
 
-<h2 id="tms-vs-placebo">Is TMS a Placebo? What Sham-Controlled Studies Reveal</h2>
+<h2 id="why-choose-dr-amin">Choosing a Board-Certified Specialist for TMS in NJ</h2>
 <p>
-    To isolate the true biological effects of TMS, clinical studies compare active TMS with "sham" TMS. In sham trials, patients sit in the same chair, hear the same tapping noise, and feel a similar scalp sensation, but no actual magnetic field penetrates the brain.
-</p>
-<p>
-    These studies consistently demonstrate that active TMS is vastly superior to sham treatments, indicating that the patient improvements are driven by physical neural changes rather than a placebo effect. Modern neuroimaging scans (like fMRI and PET scans) also show visible changes in brain metabolism and network connectivity after a course of active TMS.
-</p>
-
-<h2 id="insurance-coverage">Insurance Coverage as a Marker of Medical Legitimacy</h2>
-<p>
-    In the United States, health insurance companies generally do not cover experimental or unproven therapies. The fact that almost all major commercial plans, including Aetna, Cigna, Blue Cross Blue Shield, UnitedHealthcare, Medicare, and Medicaid, cover <a href="/tms-for-depression.php">TMS for depression</a> is one of the strongest proofs of its legitimacy.
-</p>
-<p>
-    Coverage requires documenting medical necessity, which typically means showing that standard medications and psychotherapy have failed to provide relief. If you are wondering about the authorization process, you can read our complete guide on <a href="/blog/how-much-does-tms-cost-with-insurance.php">how much does TMS cost with insurance</a> to understand criteria and coverage.
-</p>
-<p>
-    Furthermore, many clinics explore its secondary benefits for co-occurring symptoms, such as <a href="/blog/does-tms-help-with-anxiety.php">whether TMS helps with anxiety disorders</a> or PTSD.
-</p>
-
-<h2 id="why-choose-dr-amin">Choosing a Board-Certified Specialist for TMS in Edison, NJ</h2>
-<p>
-    While TMS is a legitimate and safe medical tool, its success depends heavily on the expertise of the clinic administering it. A high-quality treatment plan requires precise brain mapping, individualized dosing calibration, and psychiatric oversight.
-</p>
-<p>
-    At the practice of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Edison, NJ, we combine clinical expertise with state-of-the-art technology to offer:
+    Results with TMS depend on accurate diagnostic evaluation, individualized cortical mapping, and physician supervision. At <a href="/areas-we-serve/tms-therapy-edison-nj">Edison (35-37 Progress St)</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park (3086 NJ-27 #10)</a>, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> provides:
 </p>
 <ul>
-    <li>A detailed diagnostic review to ensure you are a safe candidate.</li>
-    <li>Advanced medical mapping to calibrate exact motor thresholds.</li>
-    <li>A comfortable, private setting where you can relax during your 20-minute sessions.</li>
-    <li>Seamless integration with other psychiatric services, such as medication management or therapy.</li>
+    <li><strong>Board-Certified Psychiatric Evaluation:</strong> Direct diagnostic assessment to ensure TMS (or alternatives like <a href="/what-is-spravato">Spravato®</a>) fits your neurobiology.</li>
+    <li><strong>Precision Motor-Threshold Mapping:</strong> Individualized coil placement calibrated to your exact cortical target.</li>
+    <li><strong>Comfortable 20-Minute Outpatient Visits:</strong> Quiet private treatment suites with full insurance prior-authorization support.</li>
 </ul>
 
 <h2 id="conclusion">The Bottom Line: Is TMS Therapy Worth It?</h2>
 <p>
-    If you are feeling stuck in your mental health journey, traditional treatments have let you down, or medication side effects are too severe to tolerate, TMS therapy is a highly legitimate option to explore. Supported by decades of clinical science, regulatory clearances, and medical consensus, it offers a safe path toward long-term remission.
+    When multiple antidepressants have fallen short or caused intolerable side effects, TMS therapy stands out as a proven, FDA-cleared, and insurance-backed medical treatment. Decades of controlled trials confirm real, lasting relief without cognitive impairment or systemic medication side effects.
 </p>
 <p>
-    Ready to learn more? <a href="/contact.php">Schedule a consultation with Dr. Ritesh Amin in Edison, NJ</a> today to discuss your symptoms and determine if TMS is the right step for your recovery.
+    Call <a href="tel:+17323791797">(732) 379-1797</a> or <a href="/contact">schedule a TMS consultation with Dr. Ritesh Amin</a> in Edison or Kendall Park, NJ to learn whether TMS is right for your recovery.
 </p>
 HTML;
 
@@ -142,7 +134,7 @@ HTML;
 // ──────────────────────────────────────────────────────
 
 $date_fmt   = date('F j, Y', strtotime($date));
-$page_title = 'Is TMS Therapy Legitimate? Science & FDA Data | Dr. Amin';
+$page_title = 'Is TMS Therapy Legitimate? FDA Proof & How It Works in NJ';
 $page_desc  = $excerpt;
 $body_class = 'bg-beige-dark';
 $extra_css  = '
@@ -467,11 +459,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-xl font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div>
-                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a></p>
+                        <p class="font-semibold text-base mb-1" style="color:var(--color-midnight);"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato.php">Spravato</a>, and advanced neuromodulation for treatment-resistant depression in Edison, NJ.
+                            <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in TMS therapy, <a href="/what-is-spravato">Spravato®</a>, and advanced neuromodulation for treatment-resistant depression in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
 
@@ -479,7 +471,7 @@ include dirname(__DIR__) . '/header.php';
                 <div class="post-faqs">
                     <div class="flex items-center gap-4 mb-8">
                         <div class="post-rule"></div>
-                        <h2 class="text-xl font-semibold tracking-wide uppercase" style="color:var(--color-gold);font-family:var(--font-sans);">Common Questions</h2>
+                        <h2 id="faqs" class="text-xl font-semibold tracking-wide uppercase" style="color:var(--color-gold);font-family:var(--font-sans);">Common Questions</h2>
                     </div>
                     <div class="post-faq-list" id="faqList">
                         <div class="post-faq-item">
@@ -551,7 +543,7 @@ include dirname(__DIR__) . '/header.php';
                     </div>
                     <p class="text-sm text-center mt-8" style="color:var(--color-text-light);">
                         Have more questions?
-                        <a href="/contact.php" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
+                        <a href="/contact" class="font-semibold" style="color:var(--color-gold);">Schedule a consultation →</a>
                     </p>
                 </div>
 
@@ -564,12 +556,18 @@ include dirname(__DIR__) . '/header.php';
 <section class="py-16 px-6" style="background:var(--color-midnight);">
     <div class="max-w-3xl mx-auto text-center">
         <div class="post-rule mx-auto mb-6"></div>
-        <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Continue Reading</h2>
-        <p class="mb-8" style="color:rgba(255,255,255,.5);">Explore more articles on psychiatric treatments and mental wellness.</p>
-        <a href="/blog" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
-           style="background:var(--color-gold);font-family:var(--font-sans);">
-            View All Articles
-        </a>
+        <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);">Schedule a TMS Therapy Consultation in NJ</h2>
+        <p class="mb-8" style="color:rgba(255,255,255,.65);">Meet with board-certified psychiatrist Dr. Ritesh Amin in Edison or Kendall Park to review your treatment history and find out if FDA-cleared TMS therapy fits your needs.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg"
+               style="background:var(--color-gold);font-family:var(--font-sans);">
+                Book Consultation
+            </a>
+            <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight"
+               style="font-family:var(--font-sans);">
+                Call (732) 379-1797
+            </a>
+        </div>
     </div>
 </section>
 
@@ -658,7 +656,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "@type": "BlogPosting",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://drriteshamin.com/blog/<?= basename(__FILE__) ?>"
+    "@id": "https://drriteshamin.com/blog/is-tms-legitimate"
   },
   "headline": <?= json_encode($title) ?>,
   "description": <?= json_encode($excerpt) ?>,
@@ -666,7 +664,8 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
   "author": {
     "@type": "Person",
     "name": "Dr. Ritesh Amin",
-    "url": "https://drriteshamin.com/dr-ritesh-amin.php"
+    "jobTitle": "Board-Certified Psychiatrist",
+    "url": "https://drriteshamin.com/dr-ritesh-amin"
   },
   "publisher": {
     "@type": "MedicalOrganization",
@@ -677,7 +676,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
     }
   },
   "datePublished": <?= json_encode($date . 'T08:00:00+00:00') ?>,
-  "dateModified": <?= json_encode($date . 'T08:00:00+00:00') ?>
+  "dateModified": "2026-12-08T08:00:00+00:00"
 }
 </script>
 

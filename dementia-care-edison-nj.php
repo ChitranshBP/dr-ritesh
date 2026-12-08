@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Dementia & Alzheimer\'s Care in Edison, NJ | Dr. Amin';
-$page_desc = 'Supportive dementia and Alzheimer\'s care in Edison, NJ. Dr. Ritesh Amin uses non-invasive neuromodulation to support memory & cognition.';
+$page_desc = 'Supportive dementia & Alzheimer\'s care at 35-37 Progress St in Edison, NJ with non-invasive TMS by Dr. Ritesh Amin. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -10,8 +10,8 @@ $page_schema_json = <<<'SCHEMA'
             "@type": "MedicalWebPage",
             "@id": "https://drriteshamin.com/dementia-care-edison-nj#webpage",
             "url": "https://drriteshamin.com/dementia-care-edison-nj",
-            "name": "Dementia & Alzheimer's Care in Edison, NJ | Neuromodulation Therapy",
-            "description": "Supportive dementia and Alzheimer's care services in Edison, NJ. Dr. Ritesh Amin applies innovative, non-invasive neuromodulation to support memory & cognitive retention.",
+            "name": "Dementia & Alzheimer's Care in Edison, NJ | Dr. Ritesh Amin",
+            "description": "Supportive dementia & Alzheimer's care at 35-37 Progress St in Edison, NJ with non-invasive TMS by Dr. Ritesh Amin. Call (732) 379-1797.",
             "about": {
                 "@type": "MedicalCondition",
                 "name": "Alzheimer's Disease, Mild Cognitive Impairment (MCI) & Vascular Dementia"
@@ -21,17 +21,42 @@ $page_schema_json = <<<'SCHEMA'
                 "name": "Dr. Ritesh Amin, MD"
             },
             "provider": {
-                "@type": "Physician",
-                "name": "Dr. Ritesh Amin, MD",
-                "medicalSpecialty": ["Psychiatry", "Neuromodulation"],
+                "@type": "MedicalClinic",
+                "name": "Dr. Ritesh Amin, MD — Edison Clinic",
+                "medicalSpecialty": ["Psychiatry", "Neurology"],
                 "telephone": "+1-732-379-1797",
                 "address": {
                     "@type": "PostalAddress",
+                    "streetAddress": "35-37 Progress St, Suite AA5",
                     "addressLocality": "Edison",
                     "addressRegion": "NJ",
+                    "postalCode": "08820",
                     "addressCountry": "US"
                 }
             }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://drriteshamin.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "TMS Therapy in Edison, NJ",
+                    "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Dementia & Alzheimer's Care in Edison, NJ",
+                    "item": "https://drriteshamin.com/dementia-care-edison-nj"
+                }
+            ]
         },
         {
             "@type": "FAQPage",
@@ -158,12 +183,12 @@ include __DIR__ . '/header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Supportive Dementia & Alzheimer\'s Care Services in Edison, NJ';
-$ai_summary_answer = '<strong>Supportive Dementia & Alzheimer\'s Care Services in Edison, NJ</strong> is provided by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Supportive dementia and Alzheimer';
+$ai_summary_answer = '<strong>Dementia &amp; Alzheimer\'s Care in Edison, NJ</strong> is provided at <a href="/areas-we-serve/tms-therapy-edison-nj" class="text-gold underline font-semibold">35-37 Progress St, Edison, NJ</a> by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> using <a href="/neurology/tms-for-alzheimers-dementia" class="text-gold underline font-semibold">non-invasive TMS neuromodulation</a> to support memory retention and behavioral stability.';
 $ai_summary_facts = [
-    'Specialty & Focus' => 'Supportive Dementia & Alzheimer\'s Care Services in Edison, NJ',
+    'Specialty & Focus' => 'Supportive Dementia & Alzheimer\'s Care in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'FDA & Clinical Status' => 'FDA-Cleared & Evidence-Based Protocols',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
 ];
@@ -287,8 +312,8 @@ include __DIR__ . '/_ai-summary-partial.php';
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                         </span>
                         <div>
-                            <div class="text-xs uppercase font-semibold text-gray-500">Clinic Location</div>
-                            <div class="text-sm font-bold text-midnight">Edison, NJ (Middlesex County)</div>
+                            <div class="text-xs uppercase font-semibold text-gray-500">Edison Clinic Address</div>
+                            <div class="text-sm font-bold text-midnight">35-37 Progress St, Suite AA5, Edison, NJ 08820</div>
                         </div>
                     </div>
 

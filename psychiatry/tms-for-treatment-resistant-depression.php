@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Treatment-Resistant Depression | Dr. Amin';
-$page_desc  = 'Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.';
+$page_title = 'TMS for Treatment-Resistant Depression NJ | Dr. Ritesh Amin';
+$page_desc  = 'FDA-cleared TMS therapy for Treatment-Resistant Depression (TRD) at 35-37 Progress St in Edison, NJ. Insurance accepted. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }
@@ -75,13 +75,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression#webpage",
       "url": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression",
-      "name": "TMS Therapy for Treatment-Resistant Depression | Dr. Ritesh Amin – Edison, NJ",
-      "description": "Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.",
+      "name": "TMS for Treatment-Resistant Depression NJ | Dr. Ritesh Amin",
+      "description": "FDA-cleared TMS therapy for Treatment-Resistant Depression (TRD) at 35-37 Progress St in Edison, NJ. Insurance accepted. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Treatment-Resistant Depression in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.",
+        "description": "FDA-cleared TMS therapy for Treatment-Resistant Depression (TRD) at 35-37 Progress St in Edison, NJ. Insurance accepted. Call (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -100,11 +100,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry (Edison)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
       }
     },
     {
@@ -119,6 +133,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Psychiatry TMS",
+          "item": "https://drriteshamin.com/psychiatry-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Treatment-Resistant Depression in Edison, NJ",
           "item": "https://drriteshamin.com/psychiatry/tms-for-treatment-resistant-depression"
         }
@@ -168,9 +188,10 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Treatment-Resistant Depression in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Treatment-Resistant Depression in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Treatment-Resistant Depression (TRD) in Edison, NJ. Offering new hope when multiple medications and therapies have failed.';
+$ai_summary_answer = '<strong>TMS for Treatment-Resistant Depression in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison (35-37 Progress St, Suite AA5) and Kendall Park, NJ clinics for patients who have not improved after multiple antidepressants.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Treatment-Resistant Depression in Edison, NJ',
+    'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
@@ -214,7 +235,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/tms-device-patient.png" alt="Patient receiving TMS therapy" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
                 <div>
                     <p>Medications work chemically, traveling through the bloodstream to bathe the entire brain (and body) in neurotransmitters. If a patient’s specific depressive neuro-circuitry isn't responsive to these global chemical shifts, the patient won't get better.</p>
-                    <p><a href="/psychiatry-tms-therapy.php" class="text-gold underline">TMS works electromagnetically</a>. It bypasses the digestive system and the blood-brain barrier completely. By using focused magnetic pulses, TMS directly stimulates the neurons in the prefrontal cortex—the exact physical location where depression is rooted.</p>
+                    <p><a href="/psychiatry-tms-therapy" class="text-gold underline">TMS works electromagnetically</a>. It bypasses the digestive system and the blood-brain barrier completely. By using focused magnetic pulses, TMS directly stimulates the neurons in the prefrontal cortex—the exact physical location where depression is rooted.</p>
                 </div>
             </div>
 
@@ -261,7 +282,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <div class="bi-card">
                         <div class="bi-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
                         <h4>Spravato Synergy</h4>
-                        <p>As an interventional psychiatrist, Dr. Amin can combine TMS with <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (Esketamine) to aggressively treat rigid TRD.</p>
+                        <p>As an interventional psychiatrist, Dr. Amin can combine TMS with <a href="/what-is-spravato" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (Esketamine) to aggressively treat rigid TRD.</p>
                     </div>
                 </div>
             </div>
@@ -318,9 +339,9 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <h2 class="text-[2rem] md:text-[2.5rem] leading-tight font-serif font-bold mb-6 text-white">Meet Dr. Ritesh Amin, MD</h2>
                     <h3 class="text-xl text-[#c1d9f8] mb-8 font-light border-b border-white/10 pb-6">Board Certified Psychiatrist</h3>
                     <p class="text-lg text-white/80 leading-relaxed mb-6">
-                        Having witnessed countless patients lose hope after cycling through dozens of medications, Dr. Amin specializes specifically in Treatment-Resistant Depression. He operates as an expert in Interventional Psychiatry—using advanced tools like TMS, Ketamine, and <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> to aggressively and successfully manage diseases that others have given up on.
+                        Having witnessed countless patients lose hope after cycling through dozens of medications, Dr. Amin specializes specifically in Treatment-Resistant Depression. He operates as an expert in Interventional Psychiatry—using advanced tools like TMS, Ketamine, and <a href="/what-is-spravato" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> to aggressively and successfully manage diseases that others have given up on.
                     </p>
-                    <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
+                    <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
                         Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
                 </div>
@@ -394,7 +415,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                     </button>
                     <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
                         <div class="p-6 pt-0 text-gray-600 leading-relaxed">
-                            Yes, in severe cases of TRD, Dr. Amin may utilize both modalities. TMS builds long-term neural pathways, while <a href="/what-is-spravato.php" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (esketamine) can provide rapid, acute relief from severe depressive symptoms.
+                            Yes, in severe cases of TRD, Dr. Amin may utilize both modalities. TMS builds long-term neural pathways, while <a href="/what-is-spravato" class="text-white underline font-semibold hover:text-gold-light">Spravato</a> (esketamine) can provide rapid, acute relief from severe depressive symptoms.
                         </div>
                     </div>
                 </div>
@@ -419,12 +440,12 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
         <div class="container mx-auto px-4 max-w-4xl text-center reveal relative z-10">
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Don't Accept Depression As Normal</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Find Your Breakthrough</h2>
-            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">It's time to try a treatment that works differently. Contact <a href="/dr-ritesh-amin.php" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin</a> to discover if TMS is the right path forward for your TRD.</p>
+            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">It's time to try a treatment that works differently. Contact <a href="/dr-ritesh-amin" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin</a> to discover if TMS is the right path forward for your TRD.</p>
             <div class="flex flex-wrap justify-center gap-4 mt-2">
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also learn about <a href="/psychiatry/tms-for-ocd.php" class="underline hover:text-white">TMS for OCD</a> and <a href="/psychiatry/tms-for-bipolar-depression.php" class="underline hover:text-white">TMS for Bipolar Depression</a>.
+            <p class="text-sm text-white/50 mt-6">Also explore <a href="/tms-for-depression" class="underline hover:text-white">TMS for Depression Overview</a>, <a href="/psychiatry/tms-for-major-depression" class="underline hover:text-white">Major Depression</a>, <a href="/psychiatry/tms-for-ocd" class="underline hover:text-white">OCD</a>, and <a href="/psychiatry/tms-for-bipolar-depression" class="underline hover:text-white">Bipolar Depression</a>.
         </div>
     </section>
 

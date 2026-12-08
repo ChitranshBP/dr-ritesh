@@ -1,110 +1,89 @@
 <?php
 /**
- * Blog Post — Does TMS Cause Memory Loss? Side Effects Explained
- * Target Primary Keyword: Does TMS Cause Memory Loss
+ * Blog Post — Does TMS Therapy Cause Memory Loss? Side Effects Explained
+ * Target Primary Keyword: Does TMS Therapy Cause Memory Loss
  * Date: October 26, 2026
  */
 
-$title      = 'Does TMS Cause Memory Loss? Side Effects Explained';
+$title      = 'Does TMS Therapy Cause Memory Loss? Side Effects Explained';
 $category   = 'TMS Therapy & Brain Health';
 $date       = '2026-10-26';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-does-tms-cause-memory-loss.jpg';
-$excerpt    = 'Learn whether TMS therapy can cause memory loss, understand its potential side effects, and explore treatment options with Dr. Ritesh Amin.';
-$read_time  = 9;
+$excerpt    = 'Learn whether TMS therapy causes memory loss, why patients confuse TMS with ECT, and how TMS therapy protects cognitive clarity. (732) 379-1797.';
+$read_time  = 7;
 
 $content = <<<'HTML'
-<h2 id="does-tms-cause-memory-loss-answer">Does TMS Cause Memory Loss? Quick Clinical Answer</h2>
+<h2 id="does-tms-therapy-cause-memory-loss">Does TMS Therapy Cause Memory Loss? Quick Clinical Answer</h2>
 <p>
-    <strong>No, TMS therapy does not cause memory loss.</strong> Decades of extensive clinical trials, FDA clearances, and neuropsychological research confirm that Transcranial Magnetic Stimulation (TMS) produces zero adverse effects on short-term memory, long-term recall, autobiographical memory, or overall cognitive processing.
+    <strong>No, TMS therapy does not cause memory loss.</strong> Decades of clinical trials, FDA clearances, and neuropsychological studies confirm that Transcranial Magnetic Stimulation (TMS) therapy produces zero adverse effects on short-term recall, long-term memory, autobiographical memory, or overall cognitive speed.
 </p>
 <p>
-    In fact, the opposite is frequently observed: <strong>many patients experience measurable cognitive improvements following TMS</strong>. Severe major depression, chronic anxiety, and neurological burnout often cause "depressive pseudodementia"—a condition characterized by mental fogginess, forgetfulness, and slowed information processing. By stimulating dormant neural pathways and promoting neuroplasticity, TMS lifts depression and frequently sharpens working memory, concentration, and mental clarity.
+    In fact, many patients notice sharper focus and mental clarity once treatment relieves their underlying mood symptoms. Severe depression and chronic anxiety frequently create "depressive pseudodementia"—brain fog, forgetfulness, and slowed concentration—that begins lifting as healthy prefrontal brain activity returns.
 </p>
 <p>
-    Under the care of experienced physicians like <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a> in Central New Jersey, patients discover that TMS offers a targeted, non-pharmacological route to emotional relief without the cognitive dulling, sedation, or memory impairments common to other interventions.
+    Under the care of dual board-certified psychiatrist and neurologist <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> at our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison, NJ</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park, NJ</a> clinics, TMS therapy provides targeted symptom relief without sedation, cognitive blunting, or memory impairment.
 </p>
 
-<h2 id="why-patients-worry-tms-vs-ect">Why Patients Worry About Memory Loss: TMS vs. ECT</h2>
+<h2 id="why-patients-confuse-tms-with-ect">Why Patients Often Confuse TMS with ECT Memory Loss</h2>
 <p>
-    The most common reason prospective patients ask whether TMS therapy causes memory loss stems from confusion between <strong>Transcranial Magnetic Stimulation (TMS)</strong> and <strong>Electroconvulsive Therapy (ECT)</strong>. Although both are brain stimulation treatments, their mechanisms, protocols, and safety profiles are fundamentally different:
+    The single biggest reason patients worry about memory loss before starting <strong>TMS therapy</strong> is confusion with <strong>Electroconvulsive Therapy (ECT)</strong>. Because both are brain stimulation treatments for severe depression, people often assume they carry the same side effects—but their mechanisms and safety profiles are fundamentally different:
 </p>
 
 <ul>
-    <li><strong>Electroconvulsive Therapy (ECT):</strong> ECT delivers electrical currents across electrodes on the scalp under general anesthesia and muscle relaxation. This current intentionally induces a brief generalized seizure. A well-known side effect is retrograde amnesia (loss of past memories) and temporary anterograde amnesia. Learn more in our comparison of <a href="/tms-therapy-vs-ect.php">TMS therapy vs. ECT</a>.</li>
-    <li><strong>Transcranial Magnetic Stimulation (TMS):</strong> TMS utilizes focused magnetic pulses—identical in physics to an MRI scan. TMS delivers pulses to precise millimeter targets on the cerebral cortex without passing electricity through the skull, without general anesthesia, and without triggering seizures. Patients remain awake and comfortable, able to converse or listen to music during each 19-to-37-minute session.</li>
+    <li><strong>Electroconvulsive Therapy (ECT):</strong> ECT passes broad electrical currents across the scalp under general anesthesia and muscle relaxants to intentionally trigger a generalized seizure. Because the electrical current affects widespread brain regions including the hippocampus, temporary or retrograde memory loss is a well-documented risk. See our full breakdown of <a href="/tms-therapy-vs-ect">TMS therapy vs. ECT</a>.</li>
+    <li><strong>Transcranial Magnetic Stimulation (TMS Therapy):</strong> TMS uses focused, MRI-strength magnetic pulses directed at a small area of the outer prefrontal cortex—without electricity, without anesthesia, and without inducing seizures. You remain fully awake and alert during each 20-minute outpatient visit, and memory centers in the deep temporal lobe are left undisturbed.</li>
 </ul>
 
 <p>
-    Because TMS is targeted solely to specific mood-regulating regions rather than diffusing across the brain, memory centers like the hippocampus are never exposed to electrical trauma. Authoritative medical resources like <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Wikipedia's Transcranial Magnetic Stimulation overview</a> and <a href="https://en.wikipedia.org/wiki/Electroconvulsive_therapy" target="_blank" rel="noopener">Electroconvulsive Therapy documentation</a> emphasize that the absence of memory disruption is why TMS was developed and granted FDA clearance.
+    Authoritative references such as <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Transcranial Magnetic Stimulation clinical literature</a> confirm that TMS therapy was developed specifically to deliver non-invasive antidepressant efficacy without the memory disruption or hospital recovery required by ECT.
 </p>
 
-<h2 id="how-tms-affects-cognitive-circuits">How TMS Interacts With Cognitive and Memory Circuits</h2>
+<h2 id="understanding-tms-therapy-brain-pathways">Understanding TMS Therapy &amp; How It Affects Brain Pathways</h2>
 <p>
-    To understand why TMS does not harm memory, consider the specific neural circuitry targeted during treatment:
+    To understand why TMS therapy protects memory rather than harming it, it helps to look at the exact brain circuits involved in mood regulation and executive function:
 </p>
 <p>
-    In major depressive disorder, bipolar depression, and anxiety, functional neuroimaging shows hypoactivity in the <strong>left dorsolateral prefrontal cortex (dlPFC)</strong>. The dlPFC controls executive function, motivation, emotional regulation, and working memory. When this region is underactive, the deeper limbic system (including the amygdala) becomes hyperactive, producing persistent sadness and cognitive fatigue.
-</p>
-<p>
-    During an evidence-based rTMS protocol:
+    In Major Depressive Disorder, treatment-resistant depression, and generalized anxiety, neuroimaging consistently shows reduced metabolic activity in the <strong>left dorsolateral prefrontal cortex (dlPFC)</strong>—the brain region responsible for mood balance, working memory, planning, and focus. When the dlPFC slows down, deeper limbic structures like the amygdala become overactive.
 </p>
 <ul>
-    <li><strong>Millimeter Precision:</strong> Magnetic pulses penetrate 2 to 3 centimeters beneath the skull, engaging only the surface pyramidal neurons of the dlPFC. Deeper memory structures in the temporal lobe are never directly stimulated.</li>
-    <li><strong>Synaptic Neuroplasticity:</strong> Magnetic pulses trigger Long-Term Potentiation (LTP), strengthening synaptic connections and stimulating <em>Brain-Derived Neurotrophic Factor (BDNF)</em> release to repair neural branching.</li>
-    <li><strong>Enhanced Connectivity:</strong> By re-establishing healthy communication between the prefrontal cortex and striatum, TMS normalizes processing speed and working memory capacity.</li>
+    <li><strong>Shallow, Targeted Penetration:</strong> TMS magnetic coils deliver pulses roughly 2 to 3 centimeters beneath the skull into the surface neurons of the dlPFC. Deep medial temporal memory centers (such as the hippocampus) are not exposed to disruptive electrical currents.</li>
+    <li><strong>Synaptic Neuroplasticity &amp; BDNF:</strong> Repeated pulses activate Long-Term Potentiation (LTP) and stimulate <em>Brain-Derived Neurotrophic Factor (BDNF)</em>, strengthening healthy synaptic connections across mood and cognitive networks.</li>
+    <li><strong>Frontolimbic Connectivity:</strong> Re-engaging prefrontal-limbic pathways helps restore emotional stability while improving attention, processing speed, and working memory. For a full safety review, read <a href="/blog/is-tms-therapy-safe">is TMS therapy safe</a>.</li>
+</ul>
+
+<h2 id="can-depression-cause-memory-problems">Can Depression Itself Cause Memory Problems Before Starting TMS?</h2>
+<p>
+    <strong>Yes—untreated depression and chronic anxiety frequently cause memory problems long before a patient ever considers TMS therapy.</strong> Elevated stress cortisol, poor sleep architecture, and reduced prefrontal activity directly interfere with concentration, working memory, and recall.
+</p>
+<p>
+    Patients starting <a href="/psychiatry/tms-for-major-depression">TMS therapy for depression</a> often arrive worried they are losing their memory because they experience:
+</p>
+<ul>
+    <li>Misplacing everyday items or forgetting appointments and conversations</li>
+    <li>Difficulty retaining what they just read or staying focused in meetings</li>
+    <li>Word-finding hesitations, slowed thinking, and persistent mental fog</li>
+    <li>Side-effect grogginess or emotional blunting from prior psychiatric medications</li>
 </ul>
 <p>
-    For deeper clinical details, read our guide on <a href="/blog/is-tms-therapy-safe.php">is TMS therapy safe for the brain</a>.
+    As a full course of TMS therapy lifts the depressive episode—including in <a href="/psychiatry/tms-for-treatment-resistant-depression">treatment-resistant depression</a>—many patients perform noticeably better on attention, verbal fluency, and executive memory tasks simply because depression's cognitive load is finally relieved.
 </p>
 
-<h2 id="can-tms-improve-memory">Can TMS Actually Improve Memory and Mental Clarity?</h2>
+<h2 id="key-benefits-of-tms-therapy">Key Benefits of TMS Therapy</h2>
 <p>
-    Rather than damaging memory, neuropsychological research shows that <strong>TMS therapy frequently improves cognitive performance</strong>. Untreated mood disorders impair cognitive health in measurable ways:
-</p>
-<p>
-    Chronic depression elevates cortisol levels, suppresses hippocampal neurogenesis, and shrinks dendritic spines. Patients commonly experience:
+    Beyond protecting memory, FDA-cleared TMS therapy offers several practical and clinical advantages over systemic medications and hospital-based procedures:
 </p>
 <ul>
-    <li>Misplacing items or forgetting scheduled appointments</li>
-    <li>Difficulty retaining recently read information</li>
-    <li>Inability to maintain concentration during meetings</li>
-    <li>Word-finding hesitations and persistent brain fog</li>
-</ul>
-<p>
-    When a course of <a href="/psychiatry/tms-for-major-depression.php">TMS for depression</a> resolves the depressive episode, the frontolimbic network regains balance. Standardized cognitive tests (such as the MoCA and Trail Making Tests) before and after TMS show:
-</p>
-<ul>
-    <li><strong>Improved Verbal Fluency:</strong> Faster and more effortless word recall.</li>
-    <li><strong>Expanded Working Memory:</strong> Greater ability to manage multiple pieces of information.</li>
-    <li><strong>Heightened Executive Function:</strong> Better planning, focus, and decision-making.</li>
-    <li><strong>Faster Processing Speed:</strong> Sharper mental agility in complex daily tasks.</li>
-</ul>
-<p>
-    Cognitive gains are equally evident in patients overcoming <a href="/blog/what-causes-treatment-resistant-depression.php">treatment-resistant depression</a>.
-</p>
-
-<h2 id="common-temporary-side-effects">Common and Temporary Side Effects of TMS Therapy</h2>
-<p>
-    While memory loss is not a side effect of TMS, patients should understand the genuine, temporary physiological responses that may occur:
-</p>
-<p>
-    Because TMS is non-systemic (it does not enter the bloodstream), it avoids the side effects of antidepressant pills—such as sexual dysfunction, weight gain, nausea, and emotional numbness. Read our full analysis of <a href="/tms-therapy-side-effects-safety.php">TMS side effects and safety profile</a>.
-</p>
-<p>
-    The documented side effects of TMS are mild, localized, and short-lived:
-</p>
-<ul>
-    <li><strong>Scalp Discomfort:</strong> Patients feel a localized tapping on the scalp beneath the coil. This sensation diminishes as the scalp desensitizes during the first 5 to 7 sessions.</li>
-    <li><strong>Mild Tension Headache:</strong> Roughly one-third of patients experience a mild headache after early sessions from superficial muscle activation. These respond quickly to over-the-counter pain relievers and resolve after week one.</li>
-    <li><strong>Facial Muscle Twitching:</strong> If pulses fringe facial nerves, slight temporary twitching of the eye or jaw may occur during pulses. Clinicians eliminate this by adjusting coil position.</li>
-    <li><strong>Transient Lightheadedness:</strong> A small fraction of patients feel brief dizziness when standing after a session, resolving in minutes.</li>
-    <li><strong>Seizure Risk (Extremely Rare):</strong> The seizure risk with TMS is under <strong>0.01% per session</strong> (less than 1 in 10,000)—lower than many antidepressant medications. Pre-screening ensures high safety.</li>
+    <li><strong>Zero Memory Loss or Cognitive Fog:</strong> Preserves short-term and autobiographical recall and often relieves depression-related brain fog.</li>
+    <li><strong>No Anesthesia &amp; Zero Downtime:</strong> Sessions require no sedation or IVs; you can drive yourself home or straight back to work immediately after every visit.</li>
+    <li><strong>Non-Systemic Treatment Profile:</strong> Because magnetic pulses act locally on targeted brain circuitry rather than circulating through the bloodstream, TMS avoids medication side effects like weight gain, nausea, sexual dysfunction, or daytime drowsiness.</li>
+    <li><strong>Mild, Temporary Side Effects Only:</strong> The most common real side effects are mild tapping discomfort on the scalp or a brief tension headache during week one, both of which typically fade quickly. See our <a href="/tms-therapy-side-effects-safety">TMS safety and side effects guide</a>.</li>
+    <li><strong>FDA-Cleared &amp; Insurance-Covered:</strong> Covered by Medicare, Horizon BCBS, Aetna, Cigna, UnitedHealthcare, and Oxford for qualifying depression and OCD patients. Explore <a href="/insurance">TMS insurance coverage</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who qualifies for TMS therapy</a>.</li>
 </ul>
 
 <h2 id="comparative-analysis-table">Comparative Analysis: Memory Impact Across Treatments</h2>
 <p>
-    Comparing TMS to other psychiatric interventions demonstrates why it is a leading choice for cognitive safety:
+    Comparing TMS therapy side-by-side with other psychiatric interventions highlights why it stands out for cognitive safety:
 </p>
 
 <div class="table-responsive my-6">
@@ -112,7 +91,7 @@ $content = <<<'HTML'
     <thead>
         <tr style="border-bottom: 2px solid var(--color-gold); text-align: left; background: rgba(37,111,168,.08);">
             <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Treatment Type</th>
-            <th style="padding: 0.85rem 1rem; color: var(--color-gold); font-family: var(--font-sans); font-size: 0.88rem; font-weight: bold;">Memory & Cognitive Impact</th>
+            <th style="padding: 0.85rem 1rem; color: var(--color-gold); font-family: var(--font-sans); font-size: 0.88rem; font-weight: bold;">Memory &amp; Cognitive Impact</th>
             <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Mechanism of Action</th>
             <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Anesthesia?</th>
             <th style="padding: 0.85rem 1rem; color: var(--color-midnight); font-family: var(--font-sans); font-size: 0.88rem;">Post-Session Downtime</th>
@@ -121,14 +100,14 @@ $content = <<<'HTML'
     <tbody>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
             <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">TMS Therapy</td>
-            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Zero memory loss; often enhances recall & focus</td>
+            <td style="padding: 0.8rem 1rem; color: #16a34a; font-weight: 600;">Zero memory loss; often enhances recall &amp; focus</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Focal magnetic pulses (LTP / BDNF activation)</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">No anesthesia (awake throughout)</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Zero downtime (drive immediately)</td>
         </tr>
         <tr style="border-bottom: 1px solid rgba(11,25,44,.08);">
             <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">ECT (Electroconvulsive)</td>
-            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Frequent retrograde amnesia & post-ictal confusion</td>
+            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Frequent retrograde amnesia &amp; post-ictal confusion</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Diffuse electrical current inducing generalized seizure</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Yes (general anesthesia)</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Hours of hospital recovery, cannot drive</td>
@@ -149,7 +128,7 @@ $content = <<<'HTML'
         </tr>
         <tr>
             <td style="padding: 0.8rem 1rem; font-weight: bold; color: var(--color-midnight);">Untreated Depression</td>
-            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Severe cognitive deficits, forgetfulness, hippocampal shrinkage</td>
+            <td style="padding: 0.8rem 1rem; color: #dc2626; font-weight: 600;">Cognitive deficits, forgetfulness, brain fog</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Cortisol neurotoxicity, reduced BDNF, neural hypoactivity</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">N/A</td>
             <td style="padding: 0.8rem 1rem; color: var(--color-text);">Chronic functional impairment</td>
@@ -157,32 +136,6 @@ $content = <<<'HTML'
     </tbody>
 </table>
 </div>
-
-<h2 id="clinical-evidence-cognitive-safety">Clinical Evidence on Cognitive Safety and Function</h2>
-<p>
-    Over the past twenty-five years, neuroscientists have evaluated TMS across extensive cognitive safety trials:
-</p>
-<ul>
-    <li><strong>Multi-Center Registry Trials:</strong> Multi-site clinical registry studies tracking thousands of TMS patients found zero evidence of cognitive deterioration. Patients assessed across delayed recall, cued recall, visual memory, and spatial orientation demonstrated stability or significant improvement.</li>
-    <li><strong>Testing in Older Adults:</strong> In older adults with late-life depression—a demographic vulnerable to cognitive decline—TMS relieved depression without inducing memory loss, distinguishing it markedly from ECT.</li>
-    <li><strong>Hippocampal Neurogenesis:</strong> Preclinical and MRI volumetric neuroimaging studies reveal that repetitive magnetic stimulation encourages neuroplastic branching in the hippocampus, counteracting the atrophy caused by prolonged emotional distress.</li>
-    <li><strong>Dual-Action Efficacy:</strong> Investigating comorbid anxiety, researchers found calming hyperactive cortical areas with low-frequency TMS reduced anxiety-induced distractibility, as documented in our reviews of <a href="/blog/does-tms-therapy-work-for-anxiety.php">TMS for anxiety</a> and <a href="/blog/does-tms-therapy-work-for-bipolar-disorder.php">TMS for bipolar depression</a>.</li>
-</ul>
-
-<h2 id="who-should-consider-tms">Who Should Consider TMS for Mood and Cognitive Recovery?</h2>
-<p>
-    If you or a loved one are experiencing persistent depression or anxiety that makes clear thinking difficult, TMS therapy may offer effective relief. Good candidates include individuals who:
-</p>
-<ul>
-    <li>Have not achieved satisfactory symptom relief from two or more standard antidepressant medications</li>
-    <li>Cannot tolerate systemic medication side effects, such as fatigue, weight gain, or emotional numbness</li>
-    <li>Worry about the memory risks associated with electroconvulsive therapy (ECT)</li>
-    <li>Require intact cognitive function for demanding careers, academic studies, or family care</li>
-    <li>Desire an outpatient treatment that allows driving oneself to and from appointments with zero downtime</li>
-</ul>
-<p>
-    Review candidacy details in our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy.php">who is a good candidate for TMS therapy</a> and explore <a href="/insurance.php">TMS insurance coverage guidelines</a>.
-</p>
 
 <!-- ── Strategic Mid-Article CTA Banner ── -->
 <div class="memory-cta-banner rounded-2xl p-6 sm:p-10 my-10 text-center relative overflow-hidden shadow-2xl"
@@ -203,11 +156,11 @@ $content = <<<'HTML'
 
     <p class="text-sm sm:text-base mb-6 max-w-xl mx-auto leading-relaxed"
        style="color: rgba(255,255,255,0.85); font-family: var(--font-sans);">
-        Don't let fears of memory loss keep you from proven depression relief. Schedule a consultation with Dr. Ritesh Amin in Edison, NJ to discover how non-invasive TMS can sharpen your mind and lift depressive fog.
+        Don't let fears of memory loss keep you from proven depression relief. Schedule a consultation with Dr. Ritesh Amin in Edison, NJ to discover how non-invasive TMS therapy can lift depressive fog without impairing memory.
     </p>
 
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-        <a href="/contact.php"
+        <a href="/contact"
            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-white transition-all hover:opacity-95 shadow-lg cursor-pointer"
            style="background: var(--color-gold); font-family: var(--font-sans);">
             Book Your Free Consultation
@@ -231,13 +184,10 @@ $content = <<<'HTML'
 
 <h2 id="conclusion">Protecting Your Memory While Restoring Your Life</h2>
 <p>
-    If concern over memory loss has made you hesitant to seek neuromodulation, you can rest assured that <strong>TMS does not cause memory loss</strong>. Unlike Electroconvulsive Therapy or sedating psychotropic medications, Transcranial Magnetic Stimulation is a precise outpatient treatment engineered to revitalize underactive neural circuits while preserving your cognitive faculties.
+    If fear of memory loss has kept you from exploring neuromodulation, the clinical evidence is clear: <strong>TMS therapy does not cause memory loss</strong>. Unlike ECT or sedating medications, Transcranial Magnetic Stimulation revitalizes underactive mood pathways while keeping your short-term and long-term memory completely intact.
 </p>
 <p>
-    By lifting the weight of treatment-resistant depression and anxiety, TMS frequently delivers the dual benefit of emotional renewal and enhanced mental clarity—allowing patients to reclaim their memory, focus, and overall quality of life.
-</p>
-<p>
-    Under the guidance of <a href="/dr-ritesh-amin.php">Dr. Ritesh Amin, MD</a>, patients in Middlesex County, Somerset County, and across Central New Jersey receive individualized neuromodulation protocols tailored to their unique brain health needs. Contact our clinic today to begin your path to wellness.
+    Under the guidance of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, patients across Edison (35-37 Progress St), Kendall Park (3086 NJ-27 #10), Middlesex County, and Central New Jersey receive personalized TMS therapy designed for lasting relief and sharper daily clarity.
 </p>
 
 <h2 id="faqs">Frequently Asked Questions About TMS and Memory</h2>
@@ -365,12 +315,12 @@ $article_schema = [
     'description'      => $excerpt,
     'image'            => 'https://drriteshamin.com' . $hero_image,
     'datePublished'    => '2026-10-26T08:00:00+00:00',
-    'dateModified'     => '2026-10-26T08:00:00+00:00',
+    'dateModified'     => '2026-12-07T08:00:00+00:00',
     'author'           => [
         '@type' => 'Person',
         'name'  => 'Dr. Ritesh Amin',
         'jobTitle' => 'Board-Certified Physician & TMS Specialist',
-        'url'   => 'https://drriteshamin.com/dr-ritesh-amin.php'
+        'url'   => 'https://drriteshamin.com/dr-ritesh-amin'
     ],
     'publisher'        => [
         '@type' => 'MedicalBusiness',
@@ -382,7 +332,7 @@ $article_schema = [
     ],
     'mainEntityOfPage' => [
         '@type' => 'WebPage',
-        '@id'   => 'https://drriteshamin.com/blog/does-tms-cause-memory-loss.php'
+        '@id'   => 'https://drriteshamin.com/blog/does-tms-cause-memory-loss'
     ]
 ];
 
@@ -458,8 +408,9 @@ $faq_schema = [
 ];
 
 $page_title       = $title;
+$page_desc        = $excerpt;
 $page_description = $excerpt;
-$canonical_url    = 'https://drriteshamin.com/blog/does-tms-cause-memory-loss.php';
+$canonical_url    = 'https://drriteshamin.com/blog/does-tms-cause-memory-loss';
 
 $extra_css = '
     html, body {
@@ -771,7 +722,7 @@ include dirname(__DIR__) . '/header.php';
             </div>
             <div class="text-left">
                 <p class="text-xs font-semibold text-white leading-none mb-0.5" style="font-family:var(--font-sans);">
-                    <a href="/dr-ritesh-amin.php" class="text-white hover:text-gold transition-colors"><?= htmlspecialchars($author) ?></a>
+                    <a href="/dr-ritesh-amin" class="text-white hover:text-gold transition-colors"><?= htmlspecialchars($author) ?></a>
                 </p>
                 <p class="text-xs leading-none" style="color:rgba(255,255,255,.5);font-family:var(--font-sans);">Dual Board-Certified Physician</p>
             </div>
@@ -832,11 +783,11 @@ include dirname(__DIR__) . '/header.php';
                         <span class="text-white text-lg font-bold" style="font-family:var(--font-serif);">RA</span>
                     </div>
                     <div class="flex-1 text-center sm:text-left">
-                        <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin.php" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
+                        <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin.php" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, cognitive brain health, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
+                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist specializing in clinical neuromodulation, cognitive brain health, treatment-resistant depression, and interventional mental health in Edison and Kendall Park, NJ.
                         </p>
-                        <a href="/dr-ritesh-amin.php" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
+                        <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
                 </div>
             </div>
@@ -851,7 +802,7 @@ include dirname(__DIR__) . '/header.php';
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Schedule Your TMS Cognitive Health Consultation</h2>
         <p class="mb-8" style="color:rgba(255,255,255,.6);">Speak directly with Dr. Ritesh Amin to discover how non-drug Transcranial Magnetic Stimulation can lift depressive fatigue and restore mental clarity without memory disruption at our Edison, NJ clinic.</p>
         <div class="flex flex-wrap justify-center gap-4">
-            <a href="/contact.php" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
+            <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
             </a>
             <a href="tel:+17323791797" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white border border-white/20 transition-all hover:bg-white hover:text-midnight" style="font-family:var(--font-sans);">

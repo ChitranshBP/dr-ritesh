@@ -9,77 +9,64 @@
  * Date: November 24, 2026
  */
 
-$title      = 'Can Depression Cause Weight Loss? The Connection';
-$meta_title = 'Can Depression Cause Weight Loss? The Connection';
+$title      = 'Can Depression Cause Weight Loss? Causes & Health Impact';
+$meta_title = 'Can Depression Cause Weight Loss? Health Impact & Relief';
 $category   = 'Depression & Physical Health';
 $date       = '2026-11-24';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-can-depression-cause-weight-loss.jpg';
 $hero_alt   = 'Adult reflecting by a window with a warm drink and fresh fruit, experiencing appetite shifts linked to depression';
-$excerpt    = 'Can depression cause weight loss? Discover how depression alters appetite, metabolism, and gut health, plus recovery care with Dr. Ritesh Amin in Edison, NJ.';
-$read_time  = 8;
+$excerpt    = 'Can depression cause weight loss? Learn depression types, gut-brain mechanisms, health risks, nutrition tips, and TMS care in Edison and Kendall Park, NJ.';
+$read_time  = 7;
 
 $content = <<<'HTML'
 <h2 id="can-depression-cause-weight-loss-answer">Can Depression Cause Weight Loss? The Direct Clinical Answer</h2>
 <p>
-    <strong>Yes, clinical depression frequently causes noticeable, unintended weight loss.</strong> Significant unintentional weight loss—or a marked decrease in appetite nearly every day—is officially recognized as a core diagnostic criterion for Major Depressive Disorder (MDD) in the DSM-5. While depression is often associated with emotional overeating, severe depressive episodes just as commonly suppress hunger entirely, resulting in rapid drops in body mass. For an authoritative clinical overview of depressive illness, consult <a href="https://en.wikipedia.org/wiki/Major_depressive_disorder" target="_blank" rel="noopener">Wikipedia's article on Major Depressive Disorder</a>.
+    <strong>Yes, clinical depression frequently causes noticeable, unintended weight loss.</strong> Losing more than 5% of body weight in a month—or experiencing a severe drop in appetite nearly every day—is an official DSM-5 diagnostic criterion for Major Depressive Disorder (MDD). While many people associate low mood with comfort eating, depressive episodes just as often shut down hunger signals, slow digestion, and reduce daily caloric intake.
 </p>
 <p>
-    Patients and loved ones often ask <strong>can depression cause weight loss</strong> because this physical change can feel abrupt and frightening. When persistent sadness is paired with loose clothing and total disinterest in food, individuals often fear an undetected organic disease is attacking their health.
-</p>
-<p>
-    The connection between depression and weight loss is biological. Major depression is a systemic neuropsychiatric condition that disrupts neuroendocrine signaling, metabolism, gut motility, and dopamine reward circuitry. When mood circuits falter, the biological drives governing appetite, digestion, and the satisfaction of eating shut down.
-</p>
-<p>
-    At our Edison, NJ clinic, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, a dual board-certified psychiatrist and neurologist, evaluates how mood disorders disrupt metabolic and neurological health. Dr. Amin helps patients across central New Jersey identify root causes and access advanced treatments—including non-invasive Transcranial Magnetic Stimulation (TMS)—to restore mood, appetite, and vitality.
+    At our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park, NJ</a> offices, dual board-certified psychiatrist and neurologist <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> evaluates both the medical and neurological roots of unexplained weight loss—guiding patients toward recovery with targeted psychiatric care and non-drug neuromodulation such as <a href="/tms-for-depression">TMS therapy for depression</a>.
 </p>
 
 <!-- ── Key Takeaways Box (AEO Answer Summary) ── -->
 <div class="tms-key-box">
     <p class="tms-key-label">Key Takeaways: Can Depression Cause Weight Loss?</p>
     <ul>
-        <li><strong>Diagnostic Criterion:</strong> Unintended weight loss exceeding 5% of body weight in a month is an established DSM-5 diagnostic sign of clinical depression.</li>
-        <li><strong>Neuroendocrine Stress:</strong> Chronic cortisol and CRF release overactivates sympathetic pathways, elevating resting calorie burn while blunting hunger.</li>
-        <li><strong>Reward Blunting (Anhedonia):</strong> Suppressed dopamine transmission in the striatum strips food of its natural flavor, pleasure, and motivational appeal.</li>
-        <li><strong>Gut-Brain Disruption:</strong> Over 90% of serotonin resides in the gut; depressive neurochemistry slows gastrointestinal motility, causing premature fullness and nausea.</li>
-        <li><strong>Executive Exhaustion:</strong> Depressive fatigue makes meal planning, grocery shopping, cooking, and eating feel physically overwhelming.</li>
-        <li><strong>Non-Drug Care:</strong> Non-invasive therapies like TMS stimulate prefrontal circuits, restoring appetite and energy without gastrointestinal or metabolic drug side effects.</li>
+        <li><strong>Diagnostic Criterion:</strong> Unintended weight loss (>5% in one month) or daily loss of appetite is an established DSM-5 sign of Major Depressive Disorder.</li>
+        <li><strong>Biological Drivers:</strong> High cortisol/CRF stress hormones suppress hunger while blunted dopamine removes pleasure from eating (anhedonia).</li>
+        <li><strong>Gut-Brain Slowing:</strong> Because over 90% of serotonin lives in the digestive tract, depression slows stomach emptying and causes early fullness or nausea.</li>
+        <li><strong>Health Risks &amp; Medical Screening:</strong> Rapid depletion causes muscle loss, vitamin deficiencies, and worsened fatigue—making lab tests essential to rule out thyroid or GI disease.</li>
+        <li><strong>Non-Drug Relief:</strong> FDA-cleared TMS restores mood, energy, and natural appetite without stomach upset or systemic medication side effects.</li>
     </ul>
 </div>
 
-<h2 id="biological-mechanisms-depression-weight-loss">The Biological Mechanisms: How Depression Triggers Weight Loss</h2>
+<h2 id="defining-depression-symptoms-types">Defining Depression: Symptoms and Types</h2>
 <p>
-    Understanding <strong>why depression causes weight loss</strong> requires examining the physiological cascades activated by chronic mood disorders:
+    <strong>Clinical depression (Major Depressive Disorder) is a systemic medical mood disorder affecting mood chemistry, sleep, cognition, digestion, and metabolism</strong>—not a temporary bout of sadness. As detailed in <a href="https://en.wikipedia.org/wiki/Major_depressive_disorder" target="_blank" rel="noopener">Wikipedia's clinical overview of Major Depressive Disorder</a>, a diagnosis requires persistent symptoms lasting at least two weeks that impair daily functioning:
 </p>
+<ul>
+    <li><strong>Core Emotional &amp; Cognitive Symptoms:</strong> Persistent low mood or emptiness, loss of interest or pleasure in activities (anhedonia), feelings of worthlessness, slowed thinking, and poor concentration.</li>
+    <li><strong>Physical &amp; Appetite Symptoms:</strong> Significant unintended weight loss or gain, insomnia or hypersomnia, chronic fatigue, psychomotor slowing, and unexplained aches.</li>
+</ul>
+<p>
+    Different depressive subtypes explain why appetite shifts vary from person to person:
+</p>
+<ul>
+    <li><strong>Melancholic Depression:</strong> Marked by severe early-morning waking, high HPA-axis stress hormones, profound loss of food enjoyment, and rapid weight loss.</li>
+    <li><strong>Atypical Depression:</strong> More often involves heavy fatigue, mood reactivity, carbohydrate cravings, and weight gain.</li>
+    <li><strong>Persistent &amp; Treatment-Resistant Depression (TRD):</strong> Long-standing depressive episodes that continue despite multiple oral antidepressants (<a href="/blog/what-causes-treatment-resistant-depression">what causes treatment-resistant depression</a>).</li>
+</ul>
 
-<h3 id="hpa-axis-and-cortisol">1. HPA Axis Hyperactivation and Cortisol Surge</h3>
+<h2 id="connection-depression-weight-loss">The Connection Between Depression and Weight Loss</h2>
 <p>
-    Major depression triggers a persistent fight-or-flight state. Under continuous psychological stress, the hypothalamic-pituitary-adrenal (HPA) axis releases Corticotropin-Releasing Factor (CRF) and cortisol into circulation.
+    <strong>The link between depression and weight loss is driven by overlapping neuroendocrine, digestive, and behavioral shifts:</strong>
 </p>
-<p>
-    Biologically, acute stress diverts energy away from digestion toward physical survival. When chronically sustained, CRF serves as a direct appetite suppressant. Simultaneously, elevated heart rate, muscle tension, and sympathetic arousal accelerate basal metabolic burn, causing the body to burn more calories even as food intake drops.
-</p>
-
-<h3 id="dopamine-reward-blunting">2. Anhedonia and Dopamine Reward Blunting</h3>
-<p>
-    Anhedonia—the inability to experience pleasure—is central to depression. Eating is naturally reinforced by dopamine reward pathways in the nucleus accumbens.
-</p>
-<p>
-    When depression downregulates dopamine signaling, food ceases to produce satisfaction. Patients often describe meals as tasting "like cardboard" or entirely unappealing. The intrinsic drive to eat dissolves, turning meals into an exhausting chore that requires conscious effort.
-</p>
-
-<h3 id="gut-brain-axis-and-motility">3. Gut-Brain Axis Disruption and Slowed Motility</h3>
-<p>
-    The brain and enteric nervous system communicate via the vagus nerve. Over 90% of serotonin—crucial for mood regulation—is produced in the digestive tract.
-</p>
-<p>
-    Depressive neurochemistry disrupts gastrointestinal motility. Stomach emptying can slow significantly (gastroparesis), producing feelings of early satiety, bloating, or nausea after only a few bites. In other individuals, autonomic distress triggers nervous stomach cramping, reinforcing an aversion to food.
-</p>
-
-<h3 id="systemic-inflammation">4. Systemic Pro-Inflammatory Cytokines</h3>
-<p>
-    Depression is characterized by elevated pro-inflammatory cytokines, including Interleukin-6 (IL-6) and Tumor Necrosis Factor-alpha (TNF-α). These immune messengers act on hypothalamic feeding centers, mimicking sickness-induced anorexia while accelerating peripheral muscle catabolism.
-</p>
+<ul>
+    <li><strong>HPA Axis Hyperactivation &amp; Cortisol Surge:</strong> Chronic fight-or-flight arousal releases Corticotropin-Releasing Factor (CRF) and cortisol—directly blunting hunger while raising resting calorie burn.</li>
+    <li><strong>Dopamine Reward Blunting (Anhedonia):</strong> Reduced dopamine signaling strips food of its flavor and reward; meals taste bland or "like cardboard."</li>
+    <li><strong>Gut-Brain Axis &amp; Slowed Motility:</strong> Over 90% of the body's serotonin operates in the enteric nervous system. Depressive neurochemistry slows stomach emptying, triggering premature fullness, bloating, or nausea after a few bites.</li>
+    <li><strong>Executive Exhaustion &amp; Social Withdrawal:</strong> Severe mental fatigue turns grocery shopping, cooking, and solitary mealtimes into overwhelming hurdles, leading to skipped meals.</li>
+</ul>
 
 <!-- ── Comparison Table: Depression vs Medical Causes vs Medication Side Effects ── -->
 <div class="table-responsive my-6">
@@ -88,7 +75,7 @@ $content = <<<'HTML'
             <tr style="background:var(--color-midnight); color:#ffffff;">
                 <th style="padding:14px 18px; font-size:0.85rem; text-transform:uppercase;">Clinical Attribute</th>
                 <th style="padding:14px 18px; font-size:0.85rem; text-transform:uppercase;">Depression Weight Loss</th>
-                <th style="padding:14px 18px; font-size:0.85rem; text-transform:uppercase;">Medical Endocrine Causes</th>
+                <th style="padding:14px 18px; font-size:0.85rem; text-transform:uppercase;">Medical / Endocrine Causes</th>
                 <th style="padding:14px 18px; font-size:0.85rem; text-transform:uppercase;">Medication Side Effects</th>
             </tr>
         </thead>
@@ -96,56 +83,41 @@ $content = <<<'HTML'
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Appetite Status</td>
                 <td style="padding:12px 18px;">Severe appetite loss, food feels tasteless, anhedonia</td>
-                <td style="padding:12px 18px;">Often increased appetite (hyperthyroidism, diabetes) with weight loss</td>
-                <td style="padding:12px 18px;">Chemically suppressed hunger, nausea, or early fullness</td>
+                <td style="padding:12px 18px;">Often increased hunger (hyperthyroidism, diabetes) with weight drops</td>
+                <td style="padding:12px 18px;">Chemically blunted hunger, early nausea, or fullness</td>
             </tr>
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Core Signs</td>
-                <td style="padding:12px 18px;">Persistent sadness, hopeless thoughts, psychomotor slowing, insomnia</td>
+                <td style="padding:12px 18px;">Persistent sadness, hopelessness, insomnia, low drive</td>
                 <td style="padding:12px 18px;">Heat intolerance, tremors, excessive thirst, localized pain</td>
-                <td style="padding:12px 18px;">Onset correlates with starting or increasing specific drug doses</td>
+                <td style="padding:12px 18px;">Begins shortly after starting or raising medication dose</td>
             </tr>
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
-                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Cooking Drive</td>
-                <td style="padding:12px 18px;">Executive exhaustion, inability to cook, skipping meals due to apathy</td>
-                <td style="padding:12px 18px;">Normal cognitive drive to cook, but metabolic hyper-consumption</td>
-                <td style="padding:12px 18px;">Intact executive function, but feeling full quickly or nauseous</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
-                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Diagnostic Evaluation</td>
-                <td style="padding:12px 18px;">Psychiatric interview, PHQ-9 score, neurological review</td>
-                <td style="padding:12px 18px;">Metabolic panel, TSH/Free T4, CBC, HbA1c, imaging</td>
-                <td style="padding:12px 18px;">Pharmacological review of stimulants, Wellbutrin, or GLP-1 agonists</td>
+                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Diagnostic Workup</td>
+                <td style="padding:12px 18px;">Psychiatric interview, PHQ-9, neurological assessment</td>
+                <td style="padding:12px 18px;">TSH/Free T4, CBC, CMP, HbA1c, GI screening</td>
+                <td style="padding:12px 18px;">Review of SSRIs, bupropion, stimulants, or GLP-1s</td>
             </tr>
             <tr>
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Resolution Path</td>
                 <td style="padding:12px 18px;">Targeted mood care, psychotherapy, TMS neuromodulation</td>
-                <td style="padding:12px 18px;">Correction of thyroid, gastrointestinal, or oncologic disease</td>
-                <td style="padding:12px 18px;">Medication cross-tapering or non-drug alternatives</td>
+                <td style="padding:12px 18px;">Direct thyroid, gastrointestinal, or medical management</td>
+                <td style="padding:12px 18px;">Medication adjustment or drug-free TMS care</td>
             </tr>
         </tbody>
     </table>
 </div>
 
-<h2 id="behavioral-and-cognitive-factors">Behavioral and Cognitive Factors: The Daily Realities of Depression</h2>
+<h2 id="impact-on-health">The Impact of Depression-Related Weight Loss on Health</h2>
 <p>
-    Beyond neuroendocrine shifts, depression disrupts daily routines. Weight loss is frequently driven by the practical cognitive challenges of living with a severe mood disorder:
+    <strong>Unaddressed, depression-driven weight loss creates a harmful cycle that worsens both physical health and mood symptoms:</strong>
 </p>
-
-<h3 id="executive-dysfunction-and-fatigue">Executive Dysfunction and Meal Preparation Fatigue</h3>
-<p>
-    Preparing a balanced meal requires complex executive functioning: deciding what to eat, grocery shopping, cooking, washing dishes, and chewing. For someone battling severe depression, energy reserves are depleted simply getting out of bed. The mental friction of cooking often leads to skipped meals, leaving patients without food for 18 to 24 hours.
-</p>
-
-<h3 id="altered-sensory-perception">Altered Sensory Perception and Dysgeusia</h3>
-<p>
-    Depression dampens olfactory and taste bud responsiveness, making favorite dishes taste bitter, bland, or metallic. When food no longer smells or tastes appealing, physiological digestive salivation fails to initiate, making every swallow feel dry and burdensome.
-</p>
-
-<h3 id="social-isolation">Social Isolation and Solitary Dining</h3>
-<p>
-    Eating is inherently social. People naturally consume more balanced meals when dining with family or friends. Depression causes profound social withdrawal; spending days alone in bed removes the social cues that prompt regular mealtimes.
-</p>
+<ul>
+    <li><strong>Muscle Loss &amp; Physical Weakness:</strong> Elevated cortisol and pro-inflammatory cytokines (IL-6, TNF-α) alongside low protein intake accelerate lean muscle breakdown, leaving patients weak and dizzy.</li>
+    <li><strong>Micronutrient Deficiencies:</strong> Falling intake of iron, vitamin B12, folate, vitamin D, and omega-3s impairs neurotransmitter production—deepening brain fog, lethargy, and depression severity.</li>
+    <li><strong>Weakened Immunity &amp; Electrolyte Strain:</strong> Caloric restriction increases infection susceptibility, orthostatic hypotension (lightheadedness when standing), and irregular sleep-wake fatigue.</li>
+    <li><strong>Important Medical Rule-Out:</strong> Never assume weight loss is "only depression" without basic physician lab tests (TSH/Free T4 for hyperthyroidism, CBC, metabolic panel/HbA1c, celiac/GI workup, and age-appropriate screenings when loss exceeds 10% of body weight).</li>
+</ul>
 
 <!-- ── Strategic Mid-Article CTA Card ── -->
 <div class="rounded-2xl p-6 sm:p-10 my-10 text-center relative overflow-hidden shadow-2xl"
@@ -159,11 +131,11 @@ $content = <<<'HTML'
     </div>
     <p class="font-sans text-xl sm:text-2xl font-bold mb-3 tracking-tight"
         style="font-family: var(--font-sans); color: #ffffff !important; margin-top: 0; line-height: 1.25; word-break: break-word;">
-        Struggling with Severe Depression &amp; Appetite Loss?
+        Struggling With Severe Depression &amp; Appetite Loss?
     </p>
     <p class="text-sm sm:text-base mb-6 max-w-xl mx-auto leading-relaxed"
        style="color: rgba(255,255,255,0.85); font-family: var(--font-sans);">
-        Avoid the hassle of long hold times. Our billing team will verify your mental health insurance benefits, explain your copay for non-invasive treatments like TMS, and handle prior authorization paperwork directly.
+        Our NJ billing team checks your mental health benefits upfront, explains copays for non-invasive TMS and physician care, and handles prior authorization paperwork directly.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
         <a href="/insurance"
@@ -179,86 +151,41 @@ $content = <<<'HTML'
         </a>
     </div>
     <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs" style="color: rgba(255,255,255,0.6);">
-        <span>✓ In-Network with Major Insurers</span>
+        <span>✓ In-Network With Major Insurers</span>
         <span>✓ Free Benefits Check</span>
         <span>✓ Prior Authorization Handled</span>
     </div>
 </div>
 
-<h2 id="medical-red-flags-ruling-out-other-causes">Medical Red Flags: Ruling Out Underlying Organic Illnesses</h2>
-<p>
-    Because unintended weight loss can signal serious systemic diseases, a comprehensive medical and psychiatric evaluation is essential. A physician must never assume depression is the sole cause until organic conditions are ruled out.
-</p>
-<p>
-    As a dual board-certified neurologist and psychiatrist, <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> recommends a thorough differential workup, including:
-</p>
-<ul>
-    <li><strong>Thyroid Panel (TSH, Free T4):</strong> Hyperthyroidism accelerates metabolism, causes rapid weight loss, and mimics depression with anxiety and insomnia.</li>
-    <li><strong>Complete Blood Count (CBC) &amp; Inflammatory Markers:</strong> Identifies occult infections, severe anemia, or autoimmune conditions.</li>
-    <li><strong>Comprehensive Metabolic Panel (CMP) &amp; HbA1c:</strong> Assesses liver and kidney function, electrolyte stability, and screens for diabetes.</li>
-    <li><strong>Gastrointestinal Serologies:</strong> Celiac disease, Crohn’s, or malabsorption syndromes cause nutrient loss and secondary mood symptoms.</li>
-    <li><strong>Occult Malignancy Screenings:</strong> Unexplained weight loss exceeding 10% of body weight demands screening to exclude oncological processes.</li>
-</ul>
-
-<h2 id="the-psychiatric-medication-dilemma">The Psychiatric Medication Dilemma: Weight Loss vs. Weight Gain</h2>
-<p>
-    When addressing depression and weight changes, pharmaceuticals present a complex balance:
-</p>
-<ul>
-    <li><strong>Bupropion (Wellbutrin):</strong> Often suppresses appetite and causes modest weight loss, which may worsen weight reduction in depleted patients.</li>
-    <li><strong>SSRIs &amp; SNRIs:</strong> Medications like fluoxetine or duloxetine can cause transient nausea and early appetite reduction during initial weeks.</li>
-    <li><strong>Mirtazapine (Remeron):</strong> Increases appetite but frequently causes significant daytime sedation and cognitive sluggishness.</li>
-</ul>
-<p>
-    Because medications often bring systemic side effects, many patients benefit from non-pharmacological brain stimulation.
-</p>
-
 <h2 id="how-tms-therapy-restores-appetite-and-vitality">How TMS Therapy Restores Natural Appetite Without Systemic Side Effects</h2>
 <p>
-    For individuals whose depression has not responded to antidepressants, or who cannot tolerate medication side effects, Transcranial Magnetic Stimulation (TMS) provides an FDA-cleared, non-invasive solution.
-</p>
-<p>
-    TMS delivers focused magnetic pulses to the Left Dorsolateral Prefrontal Cortex (L-DLPFC)—the brain region regulating mood and executive function:
+    Many oral antidepressants carry tricky nutritional trade-offs—bupropion or early SSRIs can suppress appetite further, while sedating alternatives like mirtazapine may trigger daytime grogginess. For patients seeking relief without gastrointestinal side effects, FDA-cleared <a href="/psychiatry/tms-for-major-depression">Transcranial Magnetic Stimulation (TMS)</a> stimulates the Left Dorsolateral Prefrontal Cortex (L-DLPFC) directly:
 </p>
 <ul>
-    <li><strong>Awakens Dopamine Pathways:</strong> Restores healthy signaling between the prefrontal cortex and striatum, reviving enjoyment of food.</li>
-    <li><strong>Relieves Anhedonia:</strong> As depression lifts, food regains its natural aroma, flavor, and sensory pleasure.</li>
-    <li><strong>Restores Executive Energy:</strong> Clears brain fog, providing the stamina needed to shop, cook, and maintain nutrition.</li>
-    <li><strong>Zero Gastrointestinal Side Effects:</strong> TMS produces no stomach upset, nausea, metabolic changes, or sexual dysfunction.</li>
+    <li><strong>Restores Dopamine &amp; Pleasure Signaling:</strong> Re-engages mood-reward circuitry so natural hunger and food enjoyment return as anhedonia lifts.</li>
+    <li><strong>Lifts Executive Fatigue:</strong> Clears cognitive fog, restoring energy for grocery shopping, cooking, and structured eating.</li>
+    <li><strong>Zero Stomach Upset:</strong> Works purely at the neural-circuit level with zero nausea, metabolic disruption, or systemic sedation.</li>
 </ul>
 <p>
-    To learn about recovery timelines, explore our guide on <a href="/blog/how-long-does-tms-therapy-last">how long does TMS therapy last</a>. For patients with resistant symptoms, review <a href="/blog/what-causes-treatment-resistant-depression">what causes treatment-resistant depression</a>.
+    Read our guides on <a href="/blog/how-long-does-tms-therapy-last">how long TMS therapy lasts</a>, <a href="/blog/how-to-get-evaluated-for-spravato-therapy">Spravato® evaluation</a>, and <a href="/blog/is-tms-therapy-covered-by-insurance">TMS insurance coverage</a>.
 </p>
 
 <h2 id="practical-strategies-to-protect-nutrition">Practical Strategies to Protect Nutrition During Depression</h2>
 <p>
-    While receiving treatment for depression, simple nutritional strategies can prevent dangerous weight loss:
+    While psychiatric treatment heals the underlying mood disorder, low-friction habits protect muscle mass and energy day to day:
 </p>
 <ul>
-    <li><strong>Prioritize Liquid Nutrition:</strong> High-calorie smoothies with protein powder, nut butters, milk, oats, and fruit provide dense calories without chewing fatigue.</li>
-    <li><strong>Adopt a "Grazing" Approach:</strong> Replace heavy meals with small, nutrient-dense snacks—nuts, cheese, or crackers—every two hours to avoid feeling uncomfortably full.</li>
-    <li><strong>Eliminate Meal Prep Friction:</strong> Stock ready-to-drink meal replacement shakes, frozen meals, and pre-cut produce to save cognitive energy.</li>
-    <li><strong>Set Scheduled Alarms:</strong> Because depression blunts natural hunger cues, gentle reminders every 3 to 4 hours ensure regular caloric intake.</li>
-    <li><strong>Mindful Breathing:</strong> Taking slow diaphragmatic breaths before meals calms sympathetic tension, helping digestive juices flow.</li>
+    <li><strong>Use Calorie-Dense Liquids:</strong> Smoothies blending protein powder, nut butter, oats, milk, and fruit supply steady nutrition when chewing feels exhausting.</li>
+    <li><strong>Graze Every 2–3 Hours:</strong> Small snacks—yogurt, nuts, cheese, or crackers—prevent nausea and early fullness triggered by large plates.</li>
+    <li><strong>Reduce Meal Prep Friction &amp; Set Reminders:</strong> Keep ready-to-eat options stocked and set gentle phone mealtime alarms until natural hunger cues recover.</li>
 </ul>
-
-<h2 id="psychiatric-care-dr-ritesh-amin-edison-nj">Comprehensive Psychiatric Care with Dr. Ritesh Amin in Edison, NJ</h2>
-<p>
-    Recovering from depression-related weight loss requires an integrated approach addressing brain biology and physical health. At our Edison, NJ practice, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> brings over two decades of dual board-certified clinical expertise to craft personalized treatment plans.
-</p>
-<p>
-    Dr. Amin provides thorough psychiatric assessments, diagnostic evaluations, and non-pharmacological treatments including TMS therapy and <a href="/blog/how-to-get-evaluated-for-spravato-therapy">Spravato (esketamine) therapy</a>.
-</p>
-<p>
-    Our practice accepts major insurance plans—including Horizon Blue Cross Blue Shield of New Jersey, Medicare, Aetna, Cigna, and UnitedHealthcare. Read our guide on <a href="/blog/is-tms-therapy-covered-by-insurance">is TMS therapy covered by insurance</a>. If you need a compassionate <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a>, contact our clinic today.
-</p>
 
 <h2 id="conclusion">Conclusion: Rebuilding Health, Appetite, and Vitality</h2>
 <p>
-    <strong>In summary, depression can unquestionably cause unintended weight loss through HPA axis overactivity, elevated cortisol, dopaminergic reward blunting, slowed gut motility, and cognitive fatigue.</strong> Recognizing that unintended weight loss is a biological symptom of a treatable medical condition is the first step toward recovery.
+    <strong>Depression can unmistakably trigger unintended weight loss through HPA-axis stress hormones, dopamine blunting, and slowed gut-brain motility.</strong> Once underlying medical conditions are excluded, targeted mood care restores appetite and prevents dangerous nutritional depletion.
 </p>
 <p>
-    You do not have to struggle through meals alone. With accurate medical diagnosis, psychiatric guidance, and innovative options like Transcranial Magnetic Stimulation, the neural pathways governing mood, hunger, and life satisfaction can heal.
+    Under <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> at our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison (35-37 Progress St)</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park (3086 NJ-27 #10)</a> offices, Horizon BCBS of NJ, Medicare, Aetna, Cigna, and UnitedHealthcare are accepted. Connect with a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a>, call <a href="tel:+17323791797">(732) 379-1797</a>, or <a href="/contact">book your consultation online</a>.
 </p>
 
 <h2 id="faqs">Frequently Asked Questions About Depression and Weight Loss</h2>
@@ -316,11 +243,11 @@ $article_schema = [
         'height' => 768
     ],
     'datePublished'    => '2026-11-24T08:00:00-05:00',
-    'dateModified'     => '2026-11-24T08:00:00-05:00',
+    'dateModified'     => '2026-12-08T08:00:00-05:00',
     'inLanguage'       => 'en-US',
     'articleSection'   => $category,
-    'keywords'         => 'can depression cause weight loss, depression weight loss, loss of appetite depression, why does depression cause weight loss, unexplained weight loss depression, depression appetite changes, severe depression and weight loss, gut-brain axis depression, psychiatrist near me Edison NJ',
-    'wordCount'        => 1993,
+    'keywords'         => 'can depression cause weight loss, defining depression symptoms and types, connection between depression and weight loss, impact of depression weight loss on health, gut-brain axis depression, TMS Edison NJ',
+    'wordCount'        => 1441,
     'about'            => [
         '@type'  => 'MedicalCondition',
         'name'   => 'Major depressive disorder',
@@ -776,7 +703,7 @@ include dirname(__DIR__) . '/header.php';
                     <div class="flex-1 text-center sm:text-left">
                         <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood disorders in Edison, NJ.
+                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood disorders in Edison and Kendall Park, NJ.
                         </p>
                         <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
@@ -791,7 +718,7 @@ include dirname(__DIR__) . '/header.php';
     <div class="max-w-3xl mx-auto text-center">
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Reclaim Your Vitality and Appetite with Comprehensive Care</h2>
-        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an individualized psychiatric and neurological evaluation with Dr. Ritesh Amin in Edison, NJ. We will assess your symptoms, verify your insurance benefits, and design an effective plan to restore your physical health and emotional joy.</p>
+        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an individualized psychiatric and neurological evaluation with Dr. Ritesh Amin in Edison or Kendall Park, NJ. We will assess your symptoms, verify your insurance benefits, and design an effective plan to restore your physical health and emotional joy.</p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation

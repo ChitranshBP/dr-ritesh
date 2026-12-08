@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS for Alzheimer\'s & Dementia | Dr. Ritesh Amin – Edison, NJ';
-$page_desc = 'Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\'s in Edison, NJ. Supporting memory and cognitive health.';
+$page_title = 'TMS for Alzheimer\'s & Memory Loss | Dr. Ritesh Amin';
+$page_desc = 'Non-invasive TMS therapy for Mild Cognitive Impairment and early Alzheimer\'s at 35-37 Progress St in Edison, NJ. Call Dr. Ritesh Amin at (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }
@@ -75,13 +75,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia",
-      "name": "TMS for Alzheimer\\",
-      "description": "Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\",
+      "name": "TMS for Alzheimer's & Memory Loss | Dr. Ritesh Amin",
+      "description": "Non-invasive TMS therapy for Mild Cognitive Impairment and early Alzheimer's at 35-37 Progress St in Edison, NJ. Call Dr. Ritesh Amin at (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Alzheimer's & Memory Loss in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\",
+        "description": "Non-invasive TMS therapy for Mild Cognitive Impairment and early Alzheimer's at 35-37 Progress St in Edison, NJ. Call Dr. Ritesh Amin at (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -100,11 +100,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Neurology (Edison)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
       }
     },
     {
@@ -119,6 +133,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Neurology TMS",
+          "item": "https://drriteshamin.com/neurology-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Alzheimer's & Memory Loss in Edison, NJ",
           "item": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia"
         }
@@ -168,9 +188,10 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Alzheimer\'s & Memory Loss in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\';
+$ai_summary_answer = '<strong>TMS for Alzheimer\'s &amp; Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison (35-37 Progress St, Suite AA5) and Kendall Park, NJ clinics for Mild Cognitive Impairment and early-stage Alzheimer\'s.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Alzheimer\'s & Memory Loss in Edison, NJ',
+    'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
@@ -269,7 +290,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
 
             <div class="bi-split reveal" style="grid-template-columns: 1.1fr 0.9fr; align-items: center;">
                 <div>
-                    <p>Cognitive decline is only one aspect of dementia. Up to 90% of patients will experience Behavioral and Psychological Symptoms of Dementia (BPSD), which include severe <a href="/psychiatry/tms-for-major-depression.php" class="text-gold underline">depression</a>, agitation, anxiety, and apathy. These symptoms are often the primary cause of caregiver burnout and nursing home placement.</p>
+                    <p>Cognitive decline is only one aspect of dementia. Up to 90% of patients will experience Behavioral and Psychological Symptoms of Dementia (BPSD), which include severe <a href="/psychiatry/tms-for-major-depression" class="text-gold underline">depression</a>, agitation, anxiety, and apathy. These symptoms are often the primary cause of caregiver burnout and nursing home placement.</p>
                     <p>Traditional psychiatric medications (like antipsychotics) often carry significant risks for elderly dementia patients, including increased confusion and fall risk. TMS offers a powerful, localized alternative. Because TMS is FDA-cleared for Depression and Anxiety, we can adapt these protocols to target the mood-regulating circuits in dementia patients, <strong>calming agitation and lifting mood without systemic side effects.</strong></p>
                 </div>
                 <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/alzheimers-behavioral.png" alt="Elderly patient looking peaceful after TMS therapy" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
@@ -373,7 +394,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <p class="text-lg text-white/80 leading-relaxed mb-6">
                         Navigating cognitive decline is vastly challenging for both the patient and their family. Dr. Amin approaches Alzheimer's and MCI with a compassionate, realistic, and science-driven mindset. He utilizes TMS not as a cure, but as a stabilizing tool to enhance the brain's remaining reserves and improve daily mood and function.
                     </p>
-                    <a href="/dr-ritesh-amin.php" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
+                    <a href="/dr-ritesh-amin" class="inline-flex items-center text-gold font-semibold hover:text-white transition-colors gap-2">
                         Read Full Biography <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
                 </div>
@@ -498,7 +519,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
             </div>
-            <p class="text-sm text-white/50 mt-6">Also explore <a href="/neurology/tms-for-stroke-recovery.php" class="underline hover:text-white">TMS for Stroke Recovery</a> and <a href="/neurology/tms-for-fibromyalgia.php" class="underline hover:text-white">TMS for Fibromyalgia</a>.
+            <p class="text-sm text-white/50 mt-6">Also explore <a href="/dementia-care-edison-nj" class="underline hover:text-white">Dementia Care in Edison</a>, <a href="/neurology/tms-for-stroke-recovery" class="underline hover:text-white">TMS for Stroke Recovery</a>, and <a href="/neurology/tms-for-fibromyalgia" class="underline hover:text-white">TMS for Fibromyalgia</a>.
         </div>
     </section>
 

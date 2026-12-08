@@ -1,6 +1,6 @@
 <?php
 $page_title = 'TMS for Major Depression in Kendall Park, NJ | Dr. Ritesh Amin';
-$page_desc = 'FDA-cleared TMS for Major Depression in Kendall Park, NJ on Route 27. Board-certified care with Dr. Amin. Call (732) 379-1797.';
+$page_desc = 'FDA-cleared TMS for Major Depression at 3086 NJ-27 #10 in Kendall Park, NJ. Board-certified care by Dr. Ritesh Amin. Insurance accepted. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '    .section-header.center { margin-bottom: 3rem; }
     .section-header .section-subtitle { margin-bottom: 0; }
@@ -65,12 +65,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/psychiatry/tms-for-major-depression-kendall-park-nj#webpage",
       "url": "https://drriteshamin.com/psychiatry/tms-for-major-depression-kendall-park-nj",
       "name": "TMS for Major Depression in Kendall Park, NJ | Dr. Ritesh Amin",
-      "description": "FDA-cleared TMS for Major Depression in Kendall Park, NJ at our dedicated medical office on Route 27. Board-certified care with Dr. Ritesh Amin. Call (732) 379-1797.",
+      "description": "FDA-cleared TMS for Major Depression at 3086 NJ-27 #10 in Kendall Park, NJ. Board-certified care by Dr. Ritesh Amin. Insurance accepted. (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Major Depression in Kendall Park, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "FDA-cleared TMS for Major Depression in Kendall Park, NJ at our dedicated medical office on Route 27. Board-certified care with Dr. Ritesh Amin. Call (732) 379-1797.",
+        "description": "FDA-cleared TMS for Major Depression at 3086 NJ-27 #10 in Kendall Park, NJ. Board-certified care by Dr. Ritesh Amin. Insurance accepted. (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -89,11 +89,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-kendall-park"
       },
       "about": {
         "@type": "Place",
         "name": "Kendall Park, NJ"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-kendall-park",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Neurology (Kendall Park)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3086 NJ-27 #10",
+        "addressLocality": "Kendall Park",
+        "addressRegion": "NJ",
+        "postalCode": "08824",
+        "addressCountry": "US"
       }
     },
     {
@@ -108,6 +122,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Kendall Park TMS Therapy",
+          "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-kendall-park-nj"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Major Depression in Kendall Park, NJ",
           "item": "https://drriteshamin.com/psychiatry/tms-for-major-depression-kendall-park-nj"
         }
@@ -161,11 +181,11 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Kendall Park, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Major Depression in Kendall Park, NJ';
-$ai_summary_answer = 'Patients in <strong>Kendall Park, NJ</strong> can receive <strong>TMS for Major Depression in Kendall Park, NJ</strong> with <a href="/dr-ritesh-amin.php" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Major Depression in Kendall Park, NJ at our dedicated medical office on Route 27. Board-certified care with Dr. Ritesh Amin. Call (732) 379-1797.';
+$ai_summary_answer = 'Patients in <strong>Kendall Park, NJ</strong> receive <strong>FDA-cleared TMS for Major Depression</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) right at our Kendall Park (3086 NJ-27 #10) and Edison (35-37 Progress St) offices.';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Major Depression in Kendall Park, NJ',
-    'Service Area' => 'Kendall Park, New Jersey',
-    'Proximity & Access' => 'In-Town Clinic Location (0-3 mins)',
+    'Kendall Park Office' => '3086 NJ-27 #10, Kendall Park, NJ 08824',
+    'Proximity & Access' => 'On Route 27 in Kendall Park • Free Parking',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
