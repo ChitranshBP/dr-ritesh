@@ -358,6 +358,13 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'does-tms-cause-memory-loss';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://medlineplus.gov/memory.html' => 'MedlinePlus: Memory',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $article_schema = [
     '@context'         => 'https://schema.org',
     '@type'            => 'BlogPosting',

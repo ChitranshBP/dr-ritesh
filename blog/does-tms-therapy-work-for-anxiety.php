@@ -370,6 +370,13 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'does-tms-therapy-work-for-anxiety';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/anxiety-disorders' => 'National Institute of Mental Health: Anxiety Disorders',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $date_fmt = date('F j, Y', strtotime($date));
 
 // Article Schema

@@ -5,7 +5,7 @@
                 <!-- Brand Column -->
                 <div class="footer-brand">
                     <a href="/" class="logo mb-6 inline-block">
-                        <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="footer-logo" width="660" height="209" loading="lazy">
+                        <img src="/assets/logo/Dr-Ritesh-Amin-white.webp" alt="Dr. Ritesh Amin" class="footer-logo" width="660" height="209" loading="lazy">
                     </a>
                     <p class="text-white/60 mt-4 leading-relaxed font-light text-sm">Providing advanced, compassionate care and innovative TMS therapy for individuals in New Jersey seeking profound mental wellness.</p>
                     <div class="mt-6 space-y-2 text-sm font-light">
@@ -95,6 +95,8 @@
                     <ul>
                         <li><a href="/conditions">Conditions We Treat</a></li>
                         <li><a href="/treatments">Treatments We Offer</a></li>
+                        <li><a href="/mental-health-treatment-edison-nj">Mental Health Treatment in Edison</a></li>
+                        <li><a href="/holistic-psychiatry-nj">Holistic Psychiatry</a></li>
                         <li><a href="/insurance">Insurance & Financing</a></li>
                         <li><a href="/faq">Patient FAQs</a></li>
                         <li><a href="/contact">Physician Referral</a></li>

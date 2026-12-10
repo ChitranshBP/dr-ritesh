@@ -241,6 +241,13 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'can-you-make-a-full-recovery-from-a-stroke';
+$page_sources = [
+    'https://www.ninds.nih.gov/health-information/disorders/stroke' => 'National Institute of Neurological Disorders and Stroke: Stroke',
+    'https://medlineplus.gov/strokerehabilitation.html' => 'MedlinePlus: Stroke Rehabilitation',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // ──────────────────────────────────────────────────────
 //  DO NOT EDIT BELOW — renders the page automatically
 // ──────────────────────────────────────────────────────

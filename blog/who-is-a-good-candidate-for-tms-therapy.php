@@ -270,6 +270,14 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'who-is-a-good-candidate-for-tms-therapy';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd' => 'National Institute of Mental Health: Obsessive-Compulsive Disorder',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // ──────────────────────────────────────────────────────
 //  DO NOT EDIT BELOW — renders the page automatically
 // ──────────────────────────────────────────────────────

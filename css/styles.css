@@ -4042,3 +4042,11 @@ html {
 
 
 
+
+/* Phones: keep small labels readable (12px floor) */
+@media (max-width: 767px) {
+    .dd-label-sub, .trust-stat-label, .service-tag, .service-card-idx, .about-cred-tag,
+    .hero-stat-lbl, .hero-name-vert, .text-\[10px\], .text-\[11px\] {
+        font-size: 12px !important;
+    }
+}

@@ -264,6 +264,13 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About Depression and Weight Loss</h2>
 HTML;
 
+$reviewed_slug = 'can-depression-cause-weight-loss';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://medlineplus.gov/depression.html' => 'MedlinePlus (U.S. National Library of Medicine): Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Can depression cause rapid weight loss?',
      'Yes. Severe depressive episodes can trigger rapid, unintended weight loss. High stress hormones (cortisol and CRF) combined with severe loss of appetite (anhedonia) and slowed digestive motility can cause noticeable weight loss over several weeks.'],

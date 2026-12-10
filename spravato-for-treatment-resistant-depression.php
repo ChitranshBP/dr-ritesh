@@ -300,4 +300,11 @@ foreach ($faqs as [$q, $a]): ?>
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://medlineplus.gov/druginfo/meds/a619017.html' => 'MedlinePlus: Esketamine Nasal Spray',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

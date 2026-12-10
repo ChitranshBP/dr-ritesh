@@ -413,4 +413,12 @@ include __DIR__ . '/_ai-summary-partial.php';
 </section>
 
 <?php include __DIR__ . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd' => 'National Institute of Mental Health: Post-Traumatic Stress Disorder',
+    'https://www.ptsd.va.gov/understand/what/index.asp' => 'U.S. Department of Veterans Affairs, National Center for PTSD: What Is PTSD?',
+    'https://medlineplus.gov/posttraumaticstressdisorder.html' => 'MedlinePlus: Post-Traumatic Stress Disorder',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

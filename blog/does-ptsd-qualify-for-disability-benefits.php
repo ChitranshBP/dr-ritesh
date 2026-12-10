@@ -240,6 +240,14 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About PTSD and Disability Benefits</h2>
 HTML;
 
+$reviewed_slug = 'does-ptsd-qualify-for-disability-benefits';
+$page_sources = [
+    'https://www.ptsd.va.gov/understand/what/index.asp' => 'U.S. Department of Veterans Affairs, National Center for PTSD: What Is PTSD?',
+    'https://www.eeoc.gov/laws/guidance/depression-ptsd-other-mental-health-conditions-workplace-your-legal-rights' => 'U.S. EEOC: Depression, PTSD and Other Mental Health Conditions in the Workplace',
+    'https://www.ada.gov/topics/intro-to-ada/' => 'ADA.gov: Introduction to the Americans with Disabilities Act',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Can you get disability for PTSD?',
      'Yes. You can get disability benefits for PTSD if your symptoms are severe enough to prevent you from working and are supported by medical records. The Social Security Administration evaluates PTSD under Listing 12.15, and the VA provides disability compensation for service-connected PTSD.'],

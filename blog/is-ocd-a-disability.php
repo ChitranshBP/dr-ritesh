@@ -224,6 +224,14 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About OCD and Disability</h2>
 HTML;
 
+$reviewed_slug = 'is-ocd-a-disability';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd' => 'National Institute of Mental Health: Obsessive-Compulsive Disorder',
+    'https://www.eeoc.gov/laws/guidance/depression-ptsd-other-mental-health-conditions-workplace-your-legal-rights' => 'U.S. EEOC: Depression, PTSD and Other Mental Health Conditions in the Workplace',
+    'https://www.ada.gov/topics/intro-to-ada/' => 'ADA.gov: Introduction to the Americans with Disabilities Act',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Is OCD legally considered a disability in the United States?',
      'Yes. Under the Americans with Disabilities Act (ADA) and Section 504 of the Rehabilitation Act, OCD is legally recognized as a mental health disability if it substantially limits one or more major life activities, such as working, concentrating, or caring for oneself.'],

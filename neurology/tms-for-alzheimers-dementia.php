@@ -737,4 +737,11 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.nia.nih.gov/health/alzheimers-and-dementia' => 'National Institute on Aging: Alzheimer\'s Disease and Dementia',
+    'https://medlineplus.gov/memory.html' => 'MedlinePlus: Memory',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

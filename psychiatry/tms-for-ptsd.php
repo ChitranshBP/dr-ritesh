@@ -696,4 +696,12 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd' => 'National Institute of Mental Health: Post-Traumatic Stress Disorder',
+    'https://www.ptsd.va.gov/understand/what/index.asp' => 'U.S. Department of Veterans Affairs, National Center for PTSD: What Is PTSD?',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

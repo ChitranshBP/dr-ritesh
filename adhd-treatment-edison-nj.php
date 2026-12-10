@@ -425,4 +425,11 @@ include __DIR__ . '/_ai-summary-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd' => 'National Institute of Mental Health: ADHD',
+    'https://medlineplus.gov/attentiondeficithyperactivitydisorder.html' => 'MedlinePlus: Attention Deficit Hyperactivity Disorder',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

@@ -697,4 +697,12 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
 </section>
 
 <?php include dirname(__DIR__) . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd' => 'National Institute of Mental Health: Obsessive-Compulsive Disorder',
+    'https://medlineplus.gov/obsessivecompulsivedisorder.html' => 'MedlinePlus: Obsessive-Compulsive Disorder',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

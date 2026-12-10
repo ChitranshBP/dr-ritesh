@@ -73,5 +73,9 @@ $faqs = [
 ];
 
 // Include the master service template
+$page_sources = [
+    'https://medlineplus.gov/druginfo/meds/a619017.html' => 'MedlinePlus: Esketamine Nasal Spray',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
 include 'service-template.php';
 ?>

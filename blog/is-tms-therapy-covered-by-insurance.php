@@ -240,6 +240,13 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About TMS Therapy Insurance Coverage</h2>
 HTML;
 
+$reviewed_slug = 'is-tms-therapy-covered-by-insurance';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Is TMS therapy covered by health insurance?',
      'Yes. Transcranial Magnetic Stimulation (TMS) is covered by major health plans—including Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Oxford—as well as Medicare Part B for treatment-resistant Major Depressive Disorder when medical necessity criteria are satisfied.'],

@@ -19,7 +19,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
 <html lang="en">
 
 <head>
-    <script src="/js/consent.js"></script>
+    <script src="/js/consent.js?v=20261208"></script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -214,7 +214,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     <link rel="icon" type="image/png" href="/assets/Dr.-Ritesh-Amin-favicon.png">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=20261203">
+    <link rel="stylesheet" href="/css/styles.css?v=20261208">
 
     <!-- Tailwind CSS Play CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -286,8 +286,8 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
         <div class="container nav-container">
             <!-- Logo -->
             <a href="/" class="logo">
-                <img src="/assets/logo/Dr.-Ritesh-Amin-main.png" alt="Dr. Ritesh Amin" class="logo-main" width="660" height="209">
-                <img src="/assets/logo/Dr-Ritesh-Amin-white.png" alt="Dr. Ritesh Amin" class="logo-white" width="660" height="209">
+                <img src="/assets/logo/Dr.-Ritesh-Amin-main.webp" alt="Dr. Ritesh Amin" class="logo-main" width="660" height="209">
+                <img src="/assets/logo/Dr-Ritesh-Amin-white.webp" alt="Dr. Ritesh Amin" class="logo-white" width="660" height="209">
             </a>
 
             <!-- Desktop nav links -->

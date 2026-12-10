@@ -231,6 +231,13 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About TMS Therapy Duration</h2>
 HTML;
 
+$reviewed_slug = 'how-long-does-tms-therapy-last';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['How long does a daily TMS therapy session last?',
      'A standard daily TMS session lasts between 19 and 37 minutes for conventional rTMS, or just 3 to 10 minutes for intermittent Theta Burst Stimulation (iTBS). Because no sedation is required, you can immediately resume your normal daily routine.'],

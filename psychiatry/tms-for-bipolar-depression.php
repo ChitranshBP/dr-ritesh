@@ -699,4 +699,12 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/bipolar-disorder' => 'National Institute of Mental Health: Bipolar Disorder',
+    'https://medlineplus.gov/bipolardisorder.html' => 'MedlinePlus: Bipolar Disorder',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

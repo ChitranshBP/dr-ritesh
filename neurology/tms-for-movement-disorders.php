@@ -844,4 +844,12 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://medlineplus.gov/movementdisorders.html' => 'MedlinePlus: Movement Disorders',
+    'https://www.ninds.nih.gov/health-information/disorders/dystonia' => 'National Institute of Neurological Disorders and Stroke: Dystonia',
+    'https://www.ninds.nih.gov/health-information/disorders/tremor' => 'National Institute of Neurological Disorders and Stroke: Tremor',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

@@ -217,6 +217,14 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About TMS and Depression Fluctuations</h2>
 HTML;
 
+$reviewed_slug = 'can-tms-therapy-make-depression-worse';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://medlineplus.gov/depression.html' => 'MedlinePlus (U.S. National Library of Medicine): Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Can TMS therapy make depression worse permanently?',
      'No. Clinical research confirms that TMS does not cause permanent or long-term worsening of depression. It is an FDA-cleared, non-invasive therapy with an outstanding safety profile that produces durable improvements in mood and cognition.'],

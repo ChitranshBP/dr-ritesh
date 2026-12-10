@@ -413,4 +413,11 @@ include __DIR__ . '/_ai-summary-partial.php';
 </section>
 
 <?php include __DIR__ . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms' => 'National Institute of Mental Health: Panic Disorder',
+    'https://medlineplus.gov/panicdisorder.html' => 'MedlinePlus: Panic Disorder',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

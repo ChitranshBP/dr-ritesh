@@ -91,6 +91,13 @@ $content = '
 </p>
 ';
 
+$reviewed_slug = 'can-ocd-get-worse-with-age';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd' => 'National Institute of Mental Health: Obsessive-Compulsive Disorder',
+    'https://medlineplus.gov/obsessivecompulsivedisorder.html' => 'MedlinePlus: Obsessive-Compulsive Disorder',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // ──────────────────────────────────────────────────────
 //  DO NOT EDIT BELOW — renders the page automatically
 // ──────────────────────────────────────────────────────

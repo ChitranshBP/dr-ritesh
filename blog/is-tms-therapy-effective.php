@@ -376,6 +376,14 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'is-tms-therapy-effective';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://medlineplus.gov/depression.html' => 'MedlinePlus (U.S. National Library of Medicine): Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 
 $canonical_url = 'https://drriteshamin.com/blog/is-tms-therapy-effective';
 

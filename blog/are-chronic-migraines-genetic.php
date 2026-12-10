@@ -401,6 +401,14 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'are-chronic-migraines-genetic';
+$page_sources = [
+    'https://medlineplus.gov/genetics/condition/migraine/' => 'MedlinePlus Genetics: Migraine',
+    'https://www.ninds.nih.gov/health-information/disorders/migraine' => 'National Institute of Neurological Disorders and Stroke: Migraine',
+    'https://medlineplus.gov/migraine.html' => 'MedlinePlus: Migraine',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $date_fmt = date('F j, Y', strtotime($date));
 
 // Article Schema

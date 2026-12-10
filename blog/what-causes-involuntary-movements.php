@@ -243,6 +243,14 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'what-causes-involuntary-movements';
+$page_sources = [
+    'https://medlineplus.gov/movementdisorders.html' => 'MedlinePlus: Movement Disorders',
+    'https://www.ninds.nih.gov/health-information/disorders/dystonia' => 'National Institute of Neurological Disorders and Stroke: Dystonia',
+    'https://www.ninds.nih.gov/health-information/disorders/tremor' => 'National Institute of Neurological Disorders and Stroke: Tremor',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // Render page layout
 $date_fmt   = date('F j, Y', strtotime($date));
 $page_title = 'What Causes Involuntary Movements? Types & Care | Dr. Amin';

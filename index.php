@@ -246,7 +246,7 @@ include 'header.php';
             <div class="services-track" id="servicesTrack">
                 <!-- Service Card 1 -->
                 <div class="service-card">
-                    <img src="assets/images/psychiatry_tms_therapy.png" alt="Psychiatry TMS therapy for depression, OCD and anxiety in Edison, NJ"
+                    <img src="assets/images/psychiatry_tms_therapy.webp" alt="Psychiatry TMS therapy for depression, OCD and anxiety in Edison, NJ"
                         class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Psychiatry</span>
@@ -266,7 +266,7 @@ include 'header.php';
 
                 <!-- Service Card 2 -->
                 <div class="service-card">
-                    <img src="assets/images/neurology_tms_therapy.png" alt="Neurology TMS therapy at Dr. Ritesh Amin's NJ clinics" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/neurology_tms_therapy.webp" alt="Neurology TMS therapy at Dr. Ritesh Amin's NJ clinics" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Neuromodulation</span>
                     <div class="service-content">
@@ -285,7 +285,7 @@ include 'header.php';
 
                 <!-- Service Card 3 -->
                 <div class="service-card">
-                    <img src="assets/images/spravato_treatment.png" alt="Spravato esketamine treatment for depression in New Jersey" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/spravato_treatment.webp" alt="Spravato esketamine treatment for depression in New Jersey" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Esketamine</span>
                     <div class="service-content">
@@ -304,7 +304,7 @@ include 'header.php';
 
                 <!-- Service Card 4 -->
                 <div class="service-card">
-                    <img src="assets/images/ketamine_therapy.png" alt="Physician-supervised ketamine therapy in Edison, NJ" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/ketamine_therapy.webp" alt="Physician-supervised ketamine therapy in Edison, NJ" class="service-img" width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Infusion Therapy</span>
                     <div class="service-content">
@@ -788,7 +788,7 @@ include 'header.php';
 
             <!-- Right: Large Clean Image -->
             <div class="tms-image-col reveal delay-1">
-                <img src="assets/images/magstim device.jpg" alt="Magstim TMS therapy system used at Dr. Ritesh Amin's practice" class="tms-oak-image" width="1200" height="675" loading="lazy">
+                <img src="assets/images/magstim-device-960.webp" srcset="assets/images/magstim-device-960.webp 960w, assets/images/magstim%20device.jpg 1200w" sizes="(max-width: 991px) 100vw, 50vw" alt="Magstim TMS therapy system used at Dr. Ritesh Amin's practice" class="tms-oak-image" width="1200" height="675" loading="lazy" decoding="async">
             </div>
 
         </div>
@@ -851,18 +851,12 @@ include 'header.php';
         <div class="wol-videos-row reveal delay-1">
             <div class="video-thumb-card"
                 onclick="openVideoModal('https://play.gumlet.io/embed/69bba3d6554f0fb510f67044?background=false&autoplay=true&loop=false&disable_player_controls=false')">
-                <iframe
-                    src="https://play.gumlet.io/embed/69bba3d6554f0fb510f67044?background=false&autoplay=false&loop=false&disable_player_controls=true&preload=true"
-                    class="video-thumb-iframe" tabindex="-1" title="Patient Story" referrerpolicy="origin"
-                    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;"></iframe>
+                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6554f0fb510f67044/thumbnail-1-0.png?format=auto" class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480" height="848" loading="lazy" decoding="async">
                 <div class="video-thumb-overlay"></div>
             </div>
             <div class="video-thumb-card"
                 onclick="openVideoModal('https://play.gumlet.io/embed/69bba3d6baa7d9f8a4d6f9eb?background=false&autoplay=true&loop=false&disable_player_controls=false')">
-                <iframe
-                    src="https://play.gumlet.io/embed/69bba3d6baa7d9f8a4d6f9eb?background=false&autoplay=false&loop=false&disable_player_controls=true&preload=true"
-                    class="video-thumb-iframe" tabindex="-1" title="Patient Story" referrerpolicy="origin"
-                    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;"></iframe>
+                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6baa7d9f8a4d6f9eb/thumbnail-1-0.png?format=auto" class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480" height="848" loading="lazy" decoding="async">
                 <div class="video-thumb-overlay"></div>
             </div>
         </div>

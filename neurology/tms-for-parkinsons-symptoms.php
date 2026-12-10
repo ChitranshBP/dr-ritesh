@@ -736,4 +736,11 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease' => 'National Institute of Neurological Disorders and Stroke: Parkinson\'s Disease',
+    'https://medlineplus.gov/movementdisorders.html' => 'MedlinePlus: Movement Disorders',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

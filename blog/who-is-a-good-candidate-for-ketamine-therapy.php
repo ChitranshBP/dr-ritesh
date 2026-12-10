@@ -253,6 +253,13 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'who-is-a-good-candidate-for-ketamine-therapy';
+$page_sources = [
+    'https://medlineplus.gov/druginfo/meds/a619017.html' => 'MedlinePlus: Esketamine Nasal Spray',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $date_fmt = date('F j, Y', strtotime($date));
 
 // Article Schema

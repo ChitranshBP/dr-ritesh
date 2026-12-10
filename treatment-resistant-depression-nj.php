@@ -311,4 +311,12 @@ foreach ($faqs as [$q, $a]): ?>
 </section>
 
 <?php include __DIR__ . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://medlineplus.gov/druginfo/meds/a619017.html' => 'MedlinePlus: Esketamine Nasal Spray',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

@@ -273,6 +273,13 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About Anxiety Progression</h2>
 HTML;
 
+$reviewed_slug = 'does-anxiety-get-worse-over-time';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/anxiety-disorders' => 'National Institute of Mental Health: Anxiety Disorders',
+    'https://medlineplus.gov/anxiety.html' => 'MedlinePlus: Anxiety',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Does anxiety get worse over time if left untreated?',
      'Yes. Without treatment, clinical anxiety typically worsens over time. Chronic stress continually reinforces fear circuits in the amygdala, while avoidance behaviors gradually restrict your daily activities, often leading to secondary depression or panic attacks.'],

@@ -268,6 +268,13 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About Spravato Evaluation</h2>
 HTML;
 
+$reviewed_slug = 'how-to-get-evaluated-for-spravato-therapy';
+$page_sources = [
+    'https://medlineplus.gov/druginfo/meds/a619017.html' => 'MedlinePlus: Esketamine Nasal Spray',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['How do I get evaluated for Spravato therapy?',
      'To get evaluated for Spravato, schedule an appointment with a certified REMS psychiatrist. The doctor will review your psychiatric history, past antidepressant trials, and cardiovascular health to confirm your eligibility for treatment-resistant depression.'],

@@ -369,6 +369,14 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'does-tms-therapy-work-for-bipolar-disorder';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/bipolar-disorder' => 'National Institute of Mental Health: Bipolar Disorder',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://medlineplus.gov/bipolardisorder.html' => 'MedlinePlus: Bipolar Disorder',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $date_fmt = date('F j, Y', strtotime($date));
 
 // Article Schema

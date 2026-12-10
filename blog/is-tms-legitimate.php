@@ -137,6 +137,13 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'is-tms-legitimate';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // ──────────────────────────────────────────────────────
 //  DO NOT EDIT BELOW — renders the page automatically
 // ──────────────────────────────────────────────────────

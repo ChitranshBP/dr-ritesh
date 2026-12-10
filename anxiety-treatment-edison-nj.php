@@ -427,4 +427,11 @@ include __DIR__ . '/_ai-summary-partial.php';
 </section>
 
 <?php include __DIR__ . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/anxiety-disorders' => 'National Institute of Mental Health: Anxiety Disorders',
+    'https://medlineplus.gov/anxiety.html' => 'MedlinePlus: Anxiety',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>

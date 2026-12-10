@@ -695,4 +695,11 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     </div>
 </section>
 
+<?php
+$page_sources = [
+    'https://www.ninds.nih.gov/health-information/disorders/stroke' => 'National Institute of Neurological Disorders and Stroke: Stroke',
+    'https://medlineplus.gov/strokerehabilitation.html' => 'MedlinePlus: Stroke Rehabilitation',
+];
+include __DIR__ . '/../_sources-partial.php';
+?>
 <?php include __DIR__ . '/../footer.php'; ?>

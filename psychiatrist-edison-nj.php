@@ -418,6 +418,8 @@ include __DIR__ . '/_ai-summary-partial.php';
         <ul class="grid sm:grid-cols-2 gap-3 text-base">
             <li><a href="/psychiatric-evaluation-edison-nj" class="text-gold font-semibold hover:underline">Psychiatric evaluation in Edison, NJ</a></li>
             <li><a href="/online-psychiatrist-nj" class="text-gold font-semibold hover:underline">Online psychiatrist for NJ adults (telehealth)</a></li>
+            <li><a href="/mental-health-treatment-edison-nj" class="text-gold font-semibold hover:underline">Mental health treatment in Edison, NJ</a></li>
+            <li><a href="/holistic-psychiatry-nj" class="text-gold font-semibold hover:underline">Holistic and interventional psychiatry</a></li>
             <li><a href="/psychiatrist-kendall-park-nj" class="text-gold font-semibold hover:underline">Psychiatrist in Kendall Park, NJ</a></li>
             <li><a href="/locations" class="text-gold font-semibold hover:underline">Our Edison and Kendall Park locations</a></li>
             <li><a href="/conditions" class="text-gold font-semibold hover:underline">All conditions we treat</a></li>

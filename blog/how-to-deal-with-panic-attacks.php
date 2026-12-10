@@ -289,6 +289,13 @@ $content = <<<'HTML'
 </div>
 HTML;
 
+$reviewed_slug = 'how-to-deal-with-panic-attacks';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms' => 'National Institute of Mental Health: Panic Disorder',
+    'https://medlineplus.gov/panicdisorder.html' => 'MedlinePlus: Panic Disorder',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 // ──────────────────────────────────────────────────────
 // DO NOT EDIT BELOW — renders the page automatically
 // ──────────────────────────────────────────────────────

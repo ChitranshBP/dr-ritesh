@@ -264,6 +264,14 @@ $content = <<<'HTML'
 <h2 id="faqs">Frequently Asked Questions About PTSD and Memory Loss</h2>
 HTML;
 
+$reviewed_slug = 'does-ptsd-cause-memory-loss';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd' => 'National Institute of Mental Health: Post-Traumatic Stress Disorder',
+    'https://www.ptsd.va.gov/understand/what/index.asp' => 'U.S. Department of Veterans Affairs, National Center for PTSD: What Is PTSD?',
+    'https://medlineplus.gov/memory.html' => 'MedlinePlus: Memory',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $faqs = [
     ['Does PTSD cause memory loss and forgetfulness?',
      'Yes. PTSD directly affects memory by altering the hippocampus and prefrontal cortex. Chronic stress hormones disrupt short-term memory encoding, verbal recall, and concentration, while hypervigilance creates pervasive cognitive brain fog.'],

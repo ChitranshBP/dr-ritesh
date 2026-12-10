@@ -219,6 +219,14 @@ $content = <<<'HTML'
 </p>
 HTML;
 
+$reviewed_slug = 'what-causes-treatment-resistant-depression';
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/depression' => 'National Institute of Mental Health: Depression',
+    'https://medlineplus.gov/depression.html' => 'MedlinePlus (U.S. National Library of Medicine): Depression',
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health: Brain Stimulation Therapies',
+];
+include dirname(__DIR__) . '/_blog-review.php';
+
 $date_fmt = date('F j, Y', strtotime($date));
 
 // Article Schema

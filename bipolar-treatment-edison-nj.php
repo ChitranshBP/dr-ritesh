@@ -413,4 +413,11 @@ include __DIR__ . '/_ai-summary-partial.php';
 </section>
 
 <?php include __DIR__ . '/_related-posts.php'; ?>
+<?php
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/bipolar-disorder' => 'National Institute of Mental Health: Bipolar Disorder',
+    'https://medlineplus.gov/bipolardisorder.html' => 'MedlinePlus: Bipolar Disorder',
+];
+include __DIR__ . '/_sources-partial.php';
+?>
 <?php include __DIR__ . '/footer.php'; ?>
