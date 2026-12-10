@@ -10,13 +10,13 @@ $category   = 'Ketamine & Depression';
 $date       = '2026-09-24';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-who-is-a-good-candidate-for-ketamine-therapy.png';
-$excerpt    = 'Wondering who is a good candidate for ketamine therapy? Explore qualifying psychiatric conditions, medical criteria, contraindications, and expert evaluation in Edison, NJ.';
+$excerpt    = 'Wondering who is a good candidate for ketamine therapy? Learn what ketamine therapy is used for, safety, IV vs. Spravato®, and care in Edison, NJ. (732) 379-1797.';
 $read_time  = 9;
 
 $content = <<<'HTML'
 <h2 id="quick-answer">Who Is a Good Candidate for Ketamine Therapy: Quick Answer</h2>
 <p>
-    <strong>A good candidate for ketamine therapy is an adult (typically aged 18 and older) diagnosed with severe, chronic, or treatment-resistant mood disorders</strong>—most commonly Major Depressive Disorder (MDD), bipolar depression, severe generalized anxiety disorder, post-traumatic stress disorder (PTSD), obsessive-compulsive disorder (OCD), or acute suicidal ideation—who has failed to achieve adequate symptom relief from at least two standard antidepressant medications or psychotherapy trials.
+    <strong>A good candidate for ketamine therapy is an adult (aged 18+) experiencing severe, chronic, or treatment-resistant mood disorders</strong>—including Major Depressive Disorder (MDD), bipolar depression, generalized anxiety disorder, PTSD, OCD, or acute suicidal ideation—who has not found sufficient relief from at least two standard antidepressants or psychotherapy.
 </p>
 <p>
     Ideal candidates are medically stable with well-managed blood pressure and have no active psychosis, schizophrenia, active mania, or untreated substance use disorders. Because ketamine bypasses traditional serotonin pathways to stimulate rapid neuroplasticity via glutamate, it offers an effective alternative for patients who feel "stuck." Under the medical direction of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, candidates undergo a comprehensive psychiatric evaluation to verify whether IV ketamine or <a href="/spravato-provider-near-me">Spravato® (esketamine)</a> is the right clinical approach.
@@ -51,17 +51,17 @@ $content = <<<'HTML'
     </div>
 </div>
 
-<h2 id="how-ketamine-works">How Ketamine Therapy Works in the Brain</h2>
+<h2 id="what-is-ketamine-therapy">What Is Ketamine Therapy?</h2>
 <p>
-    To understand <strong>who is a good candidate for ketamine therapy</strong>, it helps to understand its unique neurobiology. Traditional antidepressants (SSRIs and SNRIs) focus on monoamines like serotonin and norepinephrine. However, they frequently require 6 to 8 weeks to work, and nearly 30% to 40% of patients never achieve complete remission.
+    <strong>Ketamine therapy is a rapid-acting, physician-supervised psychiatric treatment that uses sub-anesthetic doses of ketamine (either intravenous racemic ketamine or FDA-approved intranasal Spravato® esketamine) to relieve severe, treatment-resistant mood disorders.</strong>
 </p>
 <p>
-    Ketamine operates through an entirely distinct mechanism. As documented in medical literature and summarized on <a href="https://en.wikipedia.org/wiki/Ketamine" target="_blank" rel="noopener">Wikipedia's medical entry on ketamine</a>, sub-anesthetic ketamine blocks <strong>NMDA glutamate receptors</strong>. This triggers a rapid release of glutamate, stimulating AMPA receptors and releasing <strong>Brain-Derived Neurotrophic Factor (BDNF)</strong>. This process—known as <em>synaptogenesis</em>—spurs the regrowth of damaged neural connections in the prefrontal cortex within hours, providing rapid relief for patients unresponsive to daily oral medications.
+    Unlike traditional daily SSRIs and SNRIs that work slowly on serotonin and leave 30% to 40% of patients without remission, sub-anesthetic ketamine acts on the brain's <strong>glutamate system</strong>. As summarized in <a href="https://en.wikipedia.org/wiki/Ketamine" target="_blank" rel="noopener">clinical literature on ketamine</a>, blocking NMDA receptors triggers a surge of glutamate and <strong>Brain-Derived Neurotrophic Factor (BDNF)</strong>—rapidly rebuilding damaged synaptic connections (<em>synaptogenesis</em>) in the prefrontal cortex within hours to days rather than weeks.
 </p>
 
-<h2 id="qualifying-conditions">Primary Qualifying Conditions: Who Qualifies for Ketamine Therapy?</h2>
+<h2 id="what-is-ketamine-used-for">What is ketamine therapy used for?</h2>
 <p>
-    Ketamine therapy is an advanced medical treatment indicated for patients who have not achieved adequate improvement through standard psychiatric options. The primary qualifying conditions include:
+    Clinicians prescribe ketamine therapy when first-line medications and psychotherapy fall short or when fast stabilization is clinically needed:
 </p>
 
 <h3 id="treatment-resistant-depression"><span class="step-num">1.</span> Treatment-Resistant Depression (TRD)</h3>
@@ -69,22 +69,22 @@ $content = <<<'HTML'
     The most common indication for ketamine therapy is <a href="/blog/what-causes-treatment-resistant-depression">treatment-resistant depression</a>. Clinically, TRD is defined as failing to achieve significant remission after two or more distinct antidepressant medications of adequate dose and duration. Ketamine delivers clinical improvement in up to 70% of TRD patients. Many individuals also evaluate complementary options such as <a href="/tms-for-depression">TMS therapy for depression</a> for long-term stabilization.
 </p>
 
-<h3 id="severe-anxiety-gad"><span class="step-num">2.</span> Severe Generalized Anxiety Disorder (GAD) &amp; Social Anxiety</h3>
+<h3 id="severe-anxiety-gad"><span class="step-num">2.</span> Severe Anxiety &amp; OCD</h3>
 <p>
     Anxiety frequently co-occurs with depression. When chronic worry, panic episodes, or social anxiety resist traditional medications, ketamine helps by dampening hyperactivity in the Default Mode Network (DMN)—the brain region associated with repetitive rumination. For related non-medication approaches, explore <a href="/tms-for-severe-anxiety">TMS for severe anxiety</a> and practical methods on <a href="/blog/how-to-deal-with-panic-attacks">how to deal with panic attacks</a>.
 </p>
 
 <h3 id="ptsd-trauma"><span class="step-num">3.</span> Post-Traumatic Stress Disorder (PTSD)</h3>
 <p>
-    PTSD is marked by flashbacks, intrusive memories, emotional numbness, and persistent hyperarousal. Ketamine creates a temporary window of heightened neuroplasticity and emotional calm, allowing patients to process traumatic memories with significantly diminished amygdala reactivity.
+    Ketamine dampens amygdala hyperarousal and creates a supportive neuroplastic window so patients with PTSD can process trauma alongside psychotherapy.
 </p>
 
-<h3 id="bipolar-depression"><span class="step-num">4.</span> Bipolar Depression (Depressive Phase)</h3>
+<h3 id="bipolar-depression"><span class="step-num">4.</span> Bipolar Depression &amp; Acute Suicidal Ideation</h3>
 <p>
-    Managing bipolar depression is challenging because conventional antidepressants can induce manic switching or rapid cycling. Under strict psychiatric supervision and alongside ongoing mood stabilizers, ketamine can lift bipolar depressive episodes without the elevated manic destabilization associated with standard SSRIs.
+    Under psychiatric supervision alongside ongoing mood stabilizers, ketamine can lift bipolar depressive episodes safely—and can sharply reduce acute suicidal thoughts within 2 to 24 hours.
 </p>
 
-<h3 id="suicidal-ideation"><span class="step-num">5.</span> Acute Suicidal Ideation &amp; Crisis Intervention</h3>
+<h3 id="chronic-pain-neuropathic"><span class="step-num">5.</span> Chronic Pain Syndromes with Co-Occurring Depression</h3>
 <p>
     A crucial benefit of ketamine is its rapid anti-suicidal efficacy. While oral pills can take weeks to take effect, research confirms that a single sub-anesthetic ketamine infusion can significantly reduce or eliminate active suicidal thoughts within 2 to 24 hours, providing rapid stabilization.
 </p>
@@ -141,23 +141,10 @@ $content = <<<'HTML'
     </div>
 </div>
 
-<h2 id="who-should-not-receive">Who Should NOT Receive Ketamine Therapy? (Contraindications)</h2>
-<p>
-    While ketamine has an established safety profile in medical environments, it is not appropriate for every patient. During your clinical screening with Dr. Ritesh Amin, we evaluate for key contraindications:
-</p>
-<ul>
-    <li><strong>Uncontrolled Stage II Hypertension or Aneurysm:</strong> Ketamine temporarily increases blood pressure and heart rate during administration. Patients with resting blood pressure exceeding 160/100 mmHg, unstable angina, recent heart attack, or vascular aneurysms must obtain medical clearance before treatment.</li>
-    <li><strong>Active Psychotic Disorders:</strong> Because ketamine is a dissociative compound, it can worsen thought disorganization, delusions, or hallucinations in individuals with schizophrenia, schizoaffective disorder, or active psychosis.</li>
-    <li><strong>Active Mania:</strong> Patients experiencing an active manic or hypomanic episode should not undergo ketamine infusions until their mood is stabilized.</li>
-    <li><strong>Active Substance Use Disorders:</strong> Candidates must be able to engage reliably with scheduled appointments. Active, untreated abuse of alcohol, cocaine, or illicit dissociative drugs requires stabilization before starting ketamine.</li>
-    <li><strong>Severe Liver Disease:</strong> Ketamine is cleared by hepatic enzymes. Patients with end-stage liver disease or acute hepatic failure may experience altered drug clearance.</li>
-    <li><strong>Pregnancy and Breastfeeding:</strong> Ketamine safety during pregnancy has not been established; therefore, pregnant or nursing women are not eligible for treatment.</li>
-</ul>
-
 <!-- ── Candidate Comparison Table ── -->
 <h2 id="candidate-comparison-table">Candidacy Comparison: Ketamine Infusions vs. Spravato® Esketamine</h2>
 <p>
-    Patients frequently ask whether they are better candidates for intravenous (IV) ketamine or FDA-approved Spravato® (esketamine nasal spray). Both target glutamate receptors, but their features differ:
+    Patients frequently ask whether they are better candidates for intravenous (IV) ketamine or FDA-approved Spravato® (esketamine nasal spray). Both target glutamate receptors, but their clinical profiles differ:
 </p>
 
 <div class="overflow-x-auto my-8">
@@ -187,8 +174,8 @@ $content = <<<'HTML'
             </tr>
             <tr style="background:#fcfdfe;">
                 <td class="p-4 font-semibold" style="color:var(--color-midnight);">FDA Status</td>
-                <td class="p-4">FDA-approved as anesthetic; off-label for psychiatric conditions</td>
-                <td class="p-4"><strong>FDA-Approved</strong> specifically for TRD and suicidal thoughts</td>
+                <td class="p-4">FDA-approved anesthetic; off-label for psychiatric conditions</td>
+                <td class="p-4"><strong>FDA-Approved</strong> specifically for TRD and MDD with suicidal thoughts</td>
             </tr>
             <tr>
                 <td class="p-4 font-semibold" style="color:var(--color-midnight);">Insurance Coverage</td>
@@ -197,8 +184,8 @@ $content = <<<'HTML'
             </tr>
             <tr style="background:#fcfdfe;">
                 <td class="p-4 font-semibold" style="color:var(--color-midnight);">Best Candidate Profile</td>
-                <td class="p-4">Patients desiring custom dosing titration, chronic pain relief, or rapid crisis intervention</td>
-                <td class="p-4">Patients seeking insurance coverage who prefer needle-free nasal administration</td>
+                <td class="p-4">Patients seeking custom weight-based dosing, chronic pain relief, or rapid crisis intervention</td>
+                <td class="p-4">Patients seeking insurance-covered care who prefer needle-free nasal administration</td>
             </tr>
         </tbody>
     </table>
@@ -208,34 +195,33 @@ $content = <<<'HTML'
     Dr. Amin offers both options in Edison, NJ. Learn more on our dedicated pages for <a href="/ketamine-infusion-near-me">ketamine infusions near you</a> and finding a certified <a href="/spravato-provider-near-me">Spravato provider near you</a>.
 </p>
 
-<h2 id="ketamine-vs-tms">Ketamine vs. TMS Therapy: Choosing the Right Treatment</h2>
+<h2 id="ketamine-vs-tms">Ketamine vs. TMS Therapy</h2>
 <p>
-    Patients with treatment-resistant depression frequently consider both ketamine and Transcranial Magnetic Stimulation (TMS). Key comparison points include:
+    Patients with treatment-resistant depression frequently consider both ketamine and Transcranial Magnetic Stimulation (<a href="/tms-therapy-nj">TMS therapy</a>). Key differences include:
 </p>
 <ul>
-    <li><strong>Biological Target:</strong> Ketamine works biochemically by modulating glutamate and triggering rapid BDNF production. TMS uses focused magnetic pulses to stimulate underactive neural circuits in the prefrontal cortex physically.</li>
-    <li><strong>Timeline of Effect:</strong> Ketamine offers rapid symptom relief within 24 to 48 hours. TMS works progressively over a structured 6-week daily outpatient schedule, retraining brain activity for lasting durability.</li>
-    <li><strong>Systemic Experience:</strong> TMS is 100% non-pharmacological, with no sedation, cognitive fog, or dissociation. Ketamine produces a mild, temporary dream-like dissociative state during the 40-minute infusion.</li>
-    <li><strong>Complementary Synergy:</strong> In advanced psychiatry, ketamine and TMS can be combined. Ketamine quickly opens a window of neuroplasticity, while TMS reinforces positive frontostriatal brain pathways.</li>
+    <li><strong>Biological Target:</strong> Ketamine acts biochemically by modulating NMDA glutamate receptors and triggering rapid BDNF release. TMS uses focused magnetic pulses to stimulate underactive neural circuits in the prefrontal cortex physically.</li>
+    <li><strong>Timeline of Effect:</strong> Ketamine offers rapid symptom relief, often within 24 to 48 hours. TMS works progressively over a structured 6-week outpatient schedule to strengthen mood circuits for lasting durability.</li>
+    <li><strong>Systemic Experience:</strong> TMS is 100% non-pharmacological with zero sedation, dissociation, or driving restrictions. Ketamine causes a temporary dream-like dissociation during treatment and requires a ride home.</li>
+    <li><strong>Complementary Synergy:</strong> Ketamine and TMS can also work together—ketamine quickly opens a window of neuroplasticity, while TMS reinforces healthy frontostriatal pathways.</li>
 </ul>
 <p>
     To evaluate TMS eligibility, read our clinical guide on <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a> and review our safety report on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe</a>.
 </p>
 
-<h2 id="evaluation-process">What to Expect During Your Ketamine Evaluation in Edison, NJ</h2>
+<h2 id="evaluation-process">What to Expect During Your Ketamine Evaluation</h2>
 <p>
     Determining whether you are a good candidate involves a thorough, safety-first evaluation led by board-certified psychiatrist <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>:
 </p>
 <ul>
-    <li><strong>Step 1: Psychiatric History &amp; Medication Review:</strong> We analyze your past antidepressant trials, therapy history, and current symptoms to confirm treatment-resistant criteria.</li>
-    <li><strong>Step 2: Medical &amp; Cardiovascular Screening:</strong> We check your resting vitals, evaluate cardiac history, and ensure blood pressure is safely regulated.</li>
-    <li><strong>Step 3: Personalized Treatment Plan:</strong> If you are an appropriate candidate, Dr. Amin customizes an induction protocol (typically 6 IV infusions over 2–3 weeks, or structured Spravato® sessions).</li>
-    <li><strong>Step 4: Monitored In-Clinic Experience:</strong> Treatments take place in a private, tranquil room with a reclining chair, dim lighting, and continuous pulse and blood pressure monitoring by clinical staff.</li>
+    <li><strong>Step 1: Psychiatric History &amp; Medication Review:</strong> We review past antidepressant trials, therapy history, and current symptom severity to verify clinical candidacy and TRD criteria.</li>
+    <li><strong>Step 2: Medical &amp; Cardiovascular Screening:</strong> We evaluate resting vitals, blood pressure stability, liver health, and current medications to rule out contraindications.</li>
+    <li><strong>Step 3: Insurance Check &amp; Personalized Plan:</strong> Our team assists with Spravato® prior authorizations or transparent IV ketamine pricing, and Dr. Amin tailors your induction protocol (typically 6 IV infusions over 2–3 weeks, or twice-weekly Spravato® visits).</li>
 </ul>
 
-<h2 id="why-choose-dr-amin">Why Choose Dr. Ritesh Amin for Ketamine Therapy in Central New Jersey</h2>
+<h2 id="what-happens-during-ketamine-therapy">What happens during ketamine therapy?</h2>
 <p>
-    Unlike commercial wellness spas, receiving ketamine therapy under board-certified psychiatric care guarantees comprehensive clinical safety and diagnostic precision. At Dr. Ritesh Amin's practice in Edison, NJ, patients receive:
+    Once cleared during your evaluation, knowing what happens step-by-step on treatment days helps you arrive calm and prepared:
 </p>
 <ul>
     <li><strong>Direct Physician Leadership:</strong> Every evaluation and treatment protocol is personally directed by a board-certified psychiatrist specializing in neuromodulation and complex mood disorders.</li>
@@ -244,9 +230,23 @@ $content = <<<'HTML'
     <li><strong>Convenient Central NJ Location:</strong> Our Edison office conveniently serves Middlesex, Somerset, Union, and Mercer County patients. Discover our <a href="/locations">locations</a> or connect with a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near you in Edison, NJ</a>.</li>
 </ul>
 
+<h2 id="is-ketamine-therapy-safe">Is ketamine therapy safe?</h2>
+<p>
+    <strong>Yes—when prescribed by a psychiatrist and delivered in a medically monitored clinic, ketamine therapy has a strong, well-studied safety record.</strong> Common side effects—such as mild dissociation, lightheadedness, temporary nausea, or a brief rise in blood pressure—peak during the session and fade rapidly afterward. To protect every patient, we screen out key contraindications:
+</p>
+<ul>
+    <li><strong>Uncontrolled Stage II Hypertension or Aneurysms:</strong> Resting blood pressure above 160/100 mmHg, unstable angina, or vascular aneurysms require cardiac clearance first because ketamine temporarily raises blood pressure.</li>
+    <li><strong>Active Psychosis or Active Mania:</strong> Individuals experiencing schizophrenia, schizoaffective disorder, or active manic episodes are not candidates until mood and thought stability are established.</li>
+    <li><strong>Active Untreated Substance Misuse or Severe Liver Disease:</strong> Active substance misuse or end-stage hepatic failure requires stabilization and medical clearance first.</li>
+    <li><strong>Pregnancy and Breastfeeding:</strong> Ketamine therapy is deferred during pregnancy and nursing.</li>
+</ul>
+<p>
+    Patients who prefer a completely non-pharmacological option with zero dissociation or driving restrictions can also explore <a href="/blog/who-is-a-good-candidate-for-tms-therapy">TMS therapy candidacy</a> and <a href="/blog/is-tms-therapy-safe">TMS safety guidelines</a>.
+</p>
+
 <h2 id="conclusion">Conclusion: Taking the Next Step Toward Restoring Your Mental Health</h2>
 <p>
-    Understanding <strong>who is a good candidate for ketamine therapy</strong> provides hope for those who have spent years cycling through ineffective oral medications. With its rapid neuroplastic mechanism and proven efficacy for treatment-resistant depression, ketamine offers a scientifically validated way forward.
+    Understanding <strong>who is a good candidate for ketamine therapy</strong>, what it treats, and what happens during care empowers you to look beyond years of ineffective daily medications. Under board-certified psychiatric leadership at our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison (35-37 Progress St)</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park (3086 NJ-27 #10)</a> offices, Dr. Ritesh Amin offers IV ketamine, insurance-covered Spravato®, and FDA-cleared TMS therapy under one roof.
 </p>
 <p>
     If you or a loved one in Central New Jersey are seeking expert psychiatric evaluation, contact the practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ today to schedule a confidential consultation.
@@ -288,7 +288,7 @@ $article_schema = [
         ]
     ],
     "datePublished" => $date,
-    "dateModified" => $date
+    "dateModified" => "2026-12-07"
 ];
 
 // FAQ Schema

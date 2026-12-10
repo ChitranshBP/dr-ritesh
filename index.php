@@ -1054,6 +1054,70 @@ include 'header.php';
 </script>
 
 <?php
+$homepage_faqs = [
+    [
+        'q' => 'What conditions does Dr. Ritesh Amin treat at his New Jersey practice?',
+        'a' => 'Dr. Ritesh Amin is an ABPN board-certified psychiatrist specializing in neuromodulation and interventional psychiatry. Our clinic treats <a href="/psychiatry-tms-therapy" class="text-gold underline hover:opacity-80">psychiatric conditions</a>—including major depressive disorder, treatment-resistant depression, generalized anxiety, OCD, PTSD, bipolar depression, ADHD, and panic disorder—as well as <a href="/neurology-tms-therapy" class="text-gold underline hover:opacity-80">neurological conditions</a> including traumatic brain injury, stroke recovery, chronic migraine, neuropathic pain, movement disorders, Parkinson\'s symptoms, and cognitive decline.'
+    ],
+    [
+        'q' => 'How do I know whether TMS therapy, Spravato, or Ketamine therapy is right for me?',
+        'a' => 'Every patient begins with an in-person psychiatric evaluation with Dr. Amin. Non-invasive TMS therapy uses targeted magnetic pulses to stimulate underactive mood circuits without systemic medication side effects, while FDA-approved <a href="/what-is-spravato" class="text-gold underline hover:opacity-80">Spravato</a> (esketamine nasal spray) and <a href="/what-is-ketamine-therapy" class="text-gold underline hover:opacity-80">ketamine therapy</a> offer rapid-acting relief for severe or treatment-resistant depression. Depending on your medical history, past medications, and symptom urgency, Dr. Amin may recommend one option or a personalized plan.'
+    ],
+    [
+        'q' => 'Who is a good candidate for TMS therapy, and do I have to stop my medications?',
+        'a' => 'Adults who continue experiencing symptoms despite antidepressant medications or talk therapy—or who cannot tolerate medication side effects—are often strong candidates for TMS. In most cases, you do not need to stop your current medications before starting TMS; Dr. Amin carefully coordinates your existing regimen throughout treatment.'
+    ],
+    [
+        'q' => 'Is TMS therapy covered by insurance in New Jersey?',
+        'a' => 'Yes. Most major commercial plans and Medicare cover TMS therapy and Spravato when medical necessity criteria are met. We accept major insurers including Aetna, Horizon BCBS, Cigna, UnitedHealthcare, Medicare, and AmeriHealth—learn more on our <a href="/insurance" class="text-gold underline hover:opacity-80">insurance coverage page</a> or request free insurance verification within 24 hours.'
+    ],
+    [
+        'q' => 'How long does a TMS treatment course take, and is there any downtime?',
+        'a' => 'Standard TMS sessions take 20–30 minutes and are typically scheduled five days a week over about 4–6 weeks, followed by a brief taper phase. Because TMS requires no anesthesia or sedation, you remain fully awake and can drive yourself to and from work or home immediately afterward.'
+    ],
+    [
+        'q' => 'How soon will I start feeling results from TMS or Spravato?',
+        'a' => 'Response timelines vary by treatment. Some patients receiving Spravato notice mood improvement within hours to days, whereas TMS builds neuroplastic changes gradually—many patients notice better sleep, energy, or mood between weeks 2 and 4 of a full course.'
+    ],
+    [
+        'q' => 'What does TMS feel like, and are there side effects?',
+        'a' => 'During a session, you will hear a clicking sound and feel a gentle tapping sensation on your scalp. Mild scalp tenderness or a brief headache can occur during the first few sessions and usually fades quickly; TMS does not cause weight gain, drowsiness, memory loss, or sexual side effects associated with many oral medications.'
+    ],
+    [
+        'q' => 'Where are your offices located, and how do I book an appointment?',
+        'a' => 'Dr. Amin sees patients in person at two convenient New Jersey offices: <a href="/areas-we-serve/tms-therapy-edison-nj" class="text-gold underline hover:opacity-80">Edison</a> (35-37 Progress St, Suite AA5) and <a href="/areas-we-serve/tms-therapy-kendall-park-nj" class="text-gold underline hover:opacity-80">Kendall Park</a> (3086 NJ-27 #10). You can verify your insurance below, schedule via our <a href="/contact" class="text-gold underline hover:opacity-80">contact page</a>, or call (732) 379-1797.'
+    ],
+];
+?>
+<!-- Frequently Asked Questions -->
+<section class="py-16 md:py-24 bg-white" id="faqs">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <div class="section-header center reveal mb-12">
+            <span class="eyebrow">Frequently Asked Questions</span>
+            <h2 class="section-title">Common Questions About TMS &amp; Psychiatric Care</h2>
+            <p class="section-subtitle">Answers about candidacy, insurance verification, session timelines, and our Edison &amp; Kendall Park clinics.</p>
+        </div>
+        <div class="bi-faq-accordion reveal delay-1 space-y-3">
+            <?php foreach ($homepage_faqs as $faq_item): ?>
+            <div class="bi-faq-item bg-beige-dark border border-gold/10 rounded-2xl overflow-hidden hover:border-gold/50 transition-colors">
+                <button type="button" class="bi-faq-header w-full flex items-center justify-between p-6 text-left cursor-pointer focus:outline-none">
+                    <h3 class="text-lg font-bold text-midnight font-serif"><?php echo htmlspecialchars($faq_item['q'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                    <span class="bi-faq-icon text-gold ml-4 shrink-0 transition-transform duration-300">
+                        <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+                    </span>
+                </button>
+                <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
+                    <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                        <?php echo $faq_item['a']; ?>
+                    </div>
+                </div>
+            </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
+<?php
 $form_eyebrow = 'Free Insurance Verification & Scheduling';
 $form_heading = 'Book Your TMS & Psychiatry Consultation in NJ';
 $form_subtext = 'Verify your insurance coverage within 24 hours and schedule an in-person evaluation in Edison or Kendall Park, NJ.';

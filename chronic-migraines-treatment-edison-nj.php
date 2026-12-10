@@ -10,8 +10,8 @@ $page_schema_json = <<<'SCHEMA'
             "@type": "MedicalWebPage",
             "@id": "https://drriteshamin.com/chronic-migraines-treatment-edison-nj#webpage",
             "url": "https://drriteshamin.com/chronic-migraines-treatment-edison-nj",
-            "name": "Chronic Migraines Treatment in Edison, NJ | Non-Invasive TMS Relief",
-            "description": "Break free from debilitating headache days with chronic migraines treatment in Edison, NJ. Dr. Ritesh Amin offers FDA-cleared neuromodulation to stop cortical depression.",
+            "name": "Chronic Migraine Treatment in Edison, NJ | Dr. Ritesh Amin",
+            "description": "FDA-cleared TMS neuromodulation for chronic migraines at 35-37 Progress St in Edison, NJ. Drug-free prevention by Dr. Ritesh Amin, MD. Call (732) 379-1797.",
             "about": {
                 "@type": "MedicalCondition",
                 "name": "Chronic Migraines, Cluster Headaches & Refractory Cephalea"
@@ -21,17 +21,42 @@ $page_schema_json = <<<'SCHEMA'
                 "name": "Dr. Ritesh Amin, MD"
             },
             "provider": {
-                "@type": "Physician",
-                "name": "Dr. Ritesh Amin, MD",
-                "medicalSpecialty": ["Psychiatry", "Neuromodulation"],
+                "@type": "MedicalClinic",
+                "name": "Dr. Ritesh Amin, MD — Edison Clinic",
+                "medicalSpecialty": ["Psychiatry", "Neurology"],
                 "telephone": "+1-732-379-1797",
                 "address": {
                     "@type": "PostalAddress",
+                    "streetAddress": "35-37 Progress St, Suite AA5",
                     "addressLocality": "Edison",
                     "addressRegion": "NJ",
+                    "postalCode": "08820",
                     "addressCountry": "US"
                 }
             }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://drriteshamin.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "TMS Therapy in Edison, NJ",
+                    "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Chronic Migraine Treatment in Edison, NJ",
+                    "item": "https://drriteshamin.com/chronic-migraines-treatment-edison-nj"
+                }
+            ]
         },
         {
             "@type": "FAQPage",
@@ -163,7 +188,7 @@ $ai_summary_facts = [
     'Specialty & Focus' => 'Non-Invasive Chronic Migraines Treatment in Edison, NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'FDA & Clinical Status' => 'FDA-Cleared & Evidence-Based Protocols',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
 ];
@@ -287,8 +312,8 @@ include __DIR__ . '/_ai-summary-partial.php';
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                         </span>
                         <div>
-                            <div class="text-xs uppercase font-semibold text-gray-500">Clinic Location</div>
-                            <div class="text-sm font-bold text-midnight">Edison, NJ (Middlesex County)</div>
+                            <div class="text-xs uppercase font-semibold text-gray-500">Edison Clinic Address</div>
+                            <div class="text-sm font-bold text-midnight">35-37 Progress St, Suite AA5, Edison, NJ 08820</div>
                         </div>
                     </div>
 

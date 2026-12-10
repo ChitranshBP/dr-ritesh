@@ -100,11 +100,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry (Edison)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
       }
     },
     {
@@ -119,6 +133,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Psychiatry TMS",
+          "item": "https://drriteshamin.com/psychiatry-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Anxiety in Edison, NJ",
           "item": "https://drriteshamin.com/psychiatry/tms-for-generalized-anxiety"
         }
@@ -171,6 +191,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Anxiety in Edison, NJ';
 $ai_summary_answer = '<strong>TMS for Anxiety in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. TMS therapy for anxious depression (FDA-cleared) and Generalized Anxiety Disorder (GAD) in Edison, NJ. Calming the overactive mind without sedation or medication side effects.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Anxiety in Edison, NJ',
+    'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

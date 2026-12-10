@@ -64,13 +64,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/neurology/tms-for-parkinsons-symptoms-kendall-park-nj#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-parkinsons-symptoms-kendall-park-nj",
-      "name": "TMS for Parkinson\\",
-      "description": "FDA-cleared TMS for Parkinson\\",
+      "name": "TMS for Parkinson's Symptoms in Kendall Park, NJ | Dr. Ritesh Amin",
+      "description": "Non-invasive TMS for Parkinson's motor and mood symptoms at 3086 NJ-27 #10 in Kendall Park, NJ with Dr. Ritesh Amin. Insurance accepted. (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Parkinson's Symptoms in Kendall Park, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "FDA-cleared TMS for Parkinson\\",
+        "description": "Non-invasive TMS for Parkinson's motor and mood symptoms at 3086 NJ-27 #10 in Kendall Park, NJ with Dr. Ritesh Amin. Insurance accepted. (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -89,11 +89,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-kendall-park"
       },
       "about": {
         "@type": "Place",
         "name": "Kendall Park, NJ"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-kendall-park",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Neurology (Kendall Park)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3086 NJ-27 #10",
+        "addressLocality": "Kendall Park",
+        "addressRegion": "NJ",
+        "postalCode": "08824",
+        "addressCountry": "US"
       }
     },
     {
@@ -108,6 +122,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Kendall Park TMS Therapy",
+          "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-kendall-park-nj"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Parkinson's Symptoms in Kendall Park, NJ",
           "item": "https://drriteshamin.com/neurology/tms-for-parkinsons-symptoms-kendall-park-nj"
         }
@@ -164,8 +184,8 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Parkinson\'s Symptoms in Ke
 $ai_summary_answer = 'Patients in <strong>Kendall Park, NJ</strong> can receive <strong>TMS for Parkinson\'s Symptoms in Kendall Park, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Parkinson\\';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Parkinson\'s Symptoms in Kendall Park, NJ',
-    'Service Area' => 'Kendall Park, New Jersey',
-    'Proximity & Access' => 'In-Town Clinic Location (0-3 mins)',
+    'Kendall Park Office' => '3086 NJ-27 #10, Kendall Park, NJ 08824',
+    'Proximity & Access' => 'On Route 27 in Kendall Park • Free Parking',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',

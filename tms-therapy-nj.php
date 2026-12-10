@@ -10,8 +10,8 @@ $page_schema_json = <<<'SCHEMA'
             "@type": "MedicalWebPage",
             "@id": "https://drriteshamin.com/tms-therapy-nj#webpage",
             "url": "https://drriteshamin.com/tms-therapy-nj",
-            "name": "TMS Therapy NJ | Leading TMS Treatment Center in New Jersey",
-            "description": "Top-rated TMS therapy in NJ. Dr. Ritesh Amin, MD leads Central New Jersey's premier TMS treatment center. FDA-cleared, Medicare & in-network insurance accepted.",
+            "name": "TMS Therapy NJ | FDA-Cleared Treatment | Dr. Ritesh Amin",
+            "description": "FDA-cleared TMS therapy in NJ by Dr. Ritesh Amin, MD at our Edison and Kendall Park clinics. Non-invasive depression, OCD, and anxiety care. (732) 379-1797.",
             "about": {
                 "@type": "MedicalCondition",
                 "name": "Depression, OCD, Anxiety & Neurological Disorders"
@@ -21,17 +21,69 @@ $page_schema_json = <<<'SCHEMA'
                 "name": "Dr. Ritesh Amin, MD"
             },
             "provider": {
-                "@type": "Physician",
-                "name": "Dr. Ritesh Amin, MD",
-                "medicalSpecialty": ["Psychiatry", "Neuromodulation"],
-                "telephone": "+1-732-379-1797",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Edison",
-                    "addressRegion": "NJ",
-                    "addressCountry": "US"
-                }
+                "@id": "https://drriteshamin.com/tms-therapy-nj#provider"
             }
+        },
+        {
+            "@type": "MedicalOrganization",
+            "@id": "https://drriteshamin.com/tms-therapy-nj#provider",
+            "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry NJ",
+            "url": "https://drriteshamin.com/tms-therapy-nj",
+            "medicalSpecialty": ["Psychiatry", "Neurology"],
+            "telephone": "+1-732-379-1797",
+            "location": [
+                {
+                    "@type": "MedicalClinic",
+                    "name": "Edison Clinic — Dr. Ritesh Amin, MD",
+                    "telephone": "+1-732-379-1797",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "35-37 Progress St, Suite AA5",
+                        "addressLocality": "Edison",
+                        "addressRegion": "NJ",
+                        "postalCode": "08820",
+                        "addressCountry": "US"
+                    }
+                },
+                {
+                    "@type": "MedicalClinic",
+                    "name": "Kendall Park Clinic — Dr. Ritesh Amin, MD",
+                    "telephone": "+1-732-379-1797",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "3086 NJ-27 #10",
+                        "addressLocality": "Kendall Park",
+                        "addressRegion": "NJ",
+                        "postalCode": "08824",
+                        "addressCountry": "US"
+                    }
+                }
+            ],
+            "areaServed": [
+                "New Jersey",
+                "Central New Jersey",
+                "Middlesex County, NJ",
+                "Somerset County, NJ",
+                "Mercer County, NJ",
+                "Union County, NJ"
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://drriteshamin.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "TMS Therapy NJ",
+                    "item": "https://drriteshamin.com/tms-therapy-nj"
+                }
+            ]
         },
         {
             "@type": "FAQPage",
@@ -66,7 +118,7 @@ $page_schema_json = <<<'SCHEMA'
             "name": "Where are your New Jersey TMS treatment centers located?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We have conveniently accessible facilities in Edison, NJ (serving Middlesex and Union counties) and Kendall Park, NJ (serving Somerset and Mercer counties), with dedicated ground-level parking."
+                "text": "We have two Central New Jersey offices: Edison, NJ (35-37 Progress St, Suite AA5, Edison, NJ 08820, serving Middlesex and Union counties) and Kendall Park, NJ (3086 NJ-27 #10, Kendall Park, NJ 08824, serving Somerset and Mercer counties), both with dedicated ground-level parking."
             }
         }
             ]
@@ -125,10 +177,10 @@ include __DIR__ . '/header.php';
     <div class="container mx-auto px-4 max-w-6xl relative z-10">
         <div class="max-w-3xl mx-auto text-center reveal">
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest text-gold-light border border-gold/30 bg-gold/10 mb-6">New Jersey TMS Treatment Center</span>
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">Advanced TMS Therapy in NJ | Premier Neuromodulation Center</h1>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight mb-6">FDA-Cleared TMS Therapy in New Jersey</h1>
             <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
             <p class="text-lg text-white/80 max-w-2xl mx-auto leading-relaxed mb-8">
-                Looking for the best TMS therapy in New Jersey? Board-certified specialist <a href="/dr-ritesh-amin" class="text-white underline font-semibold hover:text-gold-light  ">Dr. Ritesh Amin, MD</a> provides state-of-the-art Transcranial Magnetic Stimulation for depression, OCD, anxiety, and neurological recovery across Central NJ.
+                Board-certified specialist <a href="/dr-ritesh-amin" class="text-white underline font-semibold hover:text-gold-light">Dr. Ritesh Amin, MD</a> delivers evidence-based Transcranial Magnetic Stimulation (TMS) for depression, OCD, anxiety, and neurological recovery at our Edison and Kendall Park clinics in New Jersey.
             </p>
             <div class="flex flex-wrap justify-center gap-4 mt-8">
                 <a href="#consultation-form" class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base font-semibold">Verify Insurance &amp; Book TMS Consultation</a>
@@ -160,10 +212,10 @@ $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: Advanced TMS Therapy in NJ | Premier Neuromodulation Center';
 $ai_summary_answer = '<strong>Advanced TMS Therapy in NJ | Premier Neuromodulation Center</strong> is provided by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a>, an ABPN board-certified psychiatrist and neuromodulation specialist serving Edison and Central New Jersey. Top-rated TMS therapy in NJ. Dr. Ritesh Amin, MD leads Central New Jersey';
 $ai_summary_facts = [
-    'Specialty & Focus' => 'Advanced TMS Therapy in NJ | Premier Neuromodulation Center',
+    'Specialty & Focus' => 'FDA-Cleared TMS, Deep TMS & Accelerated Protocols in NJ',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'FDA & Clinical Status' => 'FDA-Cleared & Evidence-Based Protocols',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
 ];
@@ -174,13 +226,13 @@ include __DIR__ . '/_ai-summary-partial.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="reveal text-center">
             <span class="text-gold font-bold tracking-[2px] uppercase text-xs mb-2 block">Clinical Excellence</span>
-            <h2>New Jersey's Center of Excellence for Non-Invasive Brain Stimulation</h2>
-            <p class="bi-condition-lead mx-auto">Providing evidence-based outpatient care for patients in Edison, NJ and throughout Central New Jersey.</p>
+            <h2>FDA-Cleared Brain Stimulation Across New Jersey</h2>
+            <p class="bi-condition-lead mx-auto">Providing evidence-based outpatient care in Edison, Kendall Park, and across Central New Jersey.</p>
         </div>
         <div class="bi-split reveal">
             <div>
-                <p>Transcranial Magnetic Stimulation (TMS) is revolutionizing modern psychiatric and neurological care across New Jersey. As an FDA-cleared, non-invasive medical procedure, TMS utilizes MRI-strength magnetic pulses to stimulate specific, underactive neural circuits associated with clinical depression, obsessive-compulsive disorder (OCD), and chronic anxiety.</p>
-                <p>At our premier New Jersey centers in Edison and Kendall Park, Dr. Ritesh Amin utilizes the world's most advanced TMS platforms—including Magstim® and BrainsWay® Deep TMS. Every treatment protocol is personally customized to your brain anatomy and clinical profile, providing a safe, painless, drug-free path to sustained clinical remission.</p>
+                <p>Transcranial Magnetic Stimulation (TMS) is transforming psychiatric and neurological care across New Jersey. As an FDA-cleared, non-invasive medical procedure, TMS uses targeted MRI-strength magnetic pulses to stimulate underactive neural circuits linked to <a href="/psychiatry/tms-for-major-depression" class="text-gold font-semibold underline hover:text-midnight">major depression</a>, <a href="/psychiatry/tms-for-ocd" class="text-gold font-semibold underline hover:text-midnight">obsessive-compulsive disorder (OCD)</a>, and <a href="/psychiatry/tms-for-generalized-anxiety" class="text-gold font-semibold underline hover:text-midnight">generalized anxiety</a>.</p>
+                <p>At our New Jersey clinics in <a href="/areas-we-serve/tms-therapy-edison-nj" class="text-gold font-semibold underline hover:text-midnight">Edison</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj" class="text-gold font-semibold underline hover:text-midnight">Kendall Park</a>, Dr. Ritesh Amin delivers individualized standard rTMS, <a href="/deep-tms-therapy-nj" class="text-gold font-semibold underline hover:text-midnight">BrainsWay&reg; Deep TMS</a>, and <a href="/accelerated-tms-therapy-nj" class="text-gold font-semibold underline hover:text-midnight">accelerated TMS protocols</a> calibrated to your brain anatomy—offering a safe, drug-free path to lasting relief.</p>
                 <div class="mt-8 pt-6 border-t border-gray-200 flex flex-wrap gap-4 items-center">
                     <a href="#consultation-form" class="btn btn-primary text-sm py-3 px-6">Book an Evaluation</a>
                     <a href="tel:+17323791797" class="btn-call-outline">
@@ -201,7 +253,7 @@ include __DIR__ . '/_ai-summary-partial.php';
     <div class="container mx-auto px-4 max-w-6xl">
         <div class="reveal text-center">
             <span class="text-gold font-bold tracking-[2px] uppercase text-xs mb-2 block">Key Advantages</span>
-            <h2>Why Choose Dr. Ritesh Amin in Edison</h2>
+            <h2>Why Choose Dr. Ritesh Amin for TMS in NJ</h2>
             <p class="bi-condition-lead mx-auto">Individualized protocols focused on long-term symptom relief, safety, and vitality.</p>
         </div>
         <div class="bi-cards-grid reveal">
@@ -224,7 +276,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                 </div>
                 <h4>In-Network Insurance Support</h4>
-                <p>We verify your benefits directly with Medicare, Horizon BCBS, Aetna, Cigna, UnitedHealthcare, and Oxford with zero hassle.</p>
+                <p>We verify your benefits directly with Medicare, Horizon BCBS, Aetna, Cigna, UnitedHealthcare, and Oxford. <a href="/insurance" class="text-gold font-semibold underline hover:text-midnight">Check NJ coverage</a>.</p>
             </div>
         </div>
     </div>
@@ -266,7 +318,7 @@ include __DIR__ . '/_ai-summary-partial.php';
             <!-- Left Info Column -->
             <div class="lg:col-span-5 reveal">
                 <span class="text-gold font-bold tracking-[2px] uppercase text-xs mb-3 block">Direct Clinical Access</span>
-                <h2 class="text-3xl md:text-4xl font-serif text-midnight font-bold mb-4">Schedule Your Consultation in Edison, NJ</h2>
+                <h2 class="text-3xl md:text-4xl font-serif text-midnight font-bold mb-4">Schedule Your TMS Consultation in NJ</h2>
                 <p class="text-gray-600 leading-relaxed mb-6">
                     Take the first step toward lasting relief. Complete this confidential form to request an appointment with board-certified specialist Dr. Ritesh Amin, or check your insurance coverage.
                 </p>
@@ -287,8 +339,8 @@ include __DIR__ . '/_ai-summary-partial.php';
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                         </span>
                         <div>
-                            <div class="text-xs uppercase font-semibold text-gray-500">Clinic Location</div>
-                            <div class="text-sm font-bold text-midnight">Edison, NJ (Middlesex County)</div>
+                            <div class="text-xs uppercase font-semibold text-gray-500">NJ Clinic Locations</div>
+                            <div class="text-sm font-bold text-midnight">Edison (35-37 Progress St) &amp; Kendall Park (3086 NJ-27)</div>
                         </div>
                     </div>
 
@@ -389,7 +441,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 </button>
                 <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
                     <div class="p-6 pt-0 text-gray-600 leading-relaxed">
-                        We have conveniently accessible facilities in Edison, NJ (serving Middlesex and Union counties) and Kendall Park, NJ (serving Somerset and Mercer counties), with dedicated ground-level parking.
+                        We have two Central New Jersey offices: <a href="/areas-we-serve/tms-therapy-edison-nj" class="text-gold font-semibold underline hover:text-midnight">Edison, NJ</a> (35-37 Progress St, Suite AA5, serving Middlesex and Union counties) and <a href="/areas-we-serve/tms-therapy-kendall-park-nj" class="text-gold font-semibold underline hover:text-midnight">Kendall Park, NJ</a> (3086 NJ-27 #10, serving Somerset and Mercer counties), both with dedicated ground-level parking.
                     </div>
                 </div>
             </div>
@@ -403,7 +455,7 @@ include __DIR__ . '/_ai-summary-partial.php';
         <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Begin Your Care</span>
         <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Experience Expert Psychiatric &amp; Neuromodulation Care</h2>
         <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">
-            Contact Dr. Ritesh Amin's dedicated clinical team in Edison, NJ today to schedule your comprehensive consultation.
+            Contact Dr. Ritesh Amin's dedicated clinical team in Edison and Kendall Park, NJ today to schedule your comprehensive consultation.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg">Book Your TMS Consultation</a>

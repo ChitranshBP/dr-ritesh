@@ -9,78 +9,99 @@
  * Date: November 21, 2026
  */
 
-$title      = 'Is OCD a Disability? Legal Rights & Benefits Guide';
-$meta_title = 'Is OCD a Disability? Legal Rights & Benefits Guide';
+$title      = 'Is OCD a Disability? Symptoms, Diagnosis & Benefits Guide';
+$meta_title = 'Is OCD a Disability? Symptoms, SSDI & Treatment Guide';
 $category   = 'OCD & Mental Health';
 $date       = '2026-11-21';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-is-ocd-a-disability.jpg';
 $hero_alt   = 'Adult professional reflecting at a work desk while managing OCD symptoms and workplace demands';
-$excerpt    = 'Is OCD a disability? Learn how OCD qualifies under the ADA, SSA Blue Book criteria, SSDI benefits, and treatment options with Dr. Ritesh Amin in NJ.';
+$excerpt    = 'Is OCD a disability? Learn OCD symptoms, diagnosis, life impact, ADA/SSDI rules, and FDA-cleared TMS treatment with Dr. Ritesh Amin in NJ. (732) 379-1797.';
 $read_time  = 9;
 
 $content = <<<'HTML'
 <h2 id="is-ocd-a-disability-answer">Is OCD a Disability? The Direct Legal and Medical Answer</h2>
 <p>
-    <strong>Yes, Obsessive-Compulsive Disorder (OCD) is legally, medically, and clinically recognized as a disability.</strong> Under federal civil rights statutes, including the Americans with Disabilities Act (ADA) and Section 504 of the Rehabilitation Act, OCD is categorized as a mental impairment that substantially limits one or more major life activities—such as working, concentrating, sleeping, communicating, and managing daily responsibilities. For a medical overview, see <a href="https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder" target="_blank" rel="noopener">Wikipedia's article on Obsessive–Compulsive Disorder</a>.
+    <strong>Yes, Obsessive-Compulsive Disorder (OCD) is recognized legally, medically, and clinically as a disability.</strong> Under federal civil rights laws—including the Americans with Disabilities Act (ADA) and Section 504 of the Rehabilitation Act—OCD qualifies as a mental impairment when it substantially limits major life activities such as working, concentrating, communicating, or managing daily self-care.
 </p>
 <p>
-    Furthermore, the Social Security Administration (SSA) explicitly recognizes severe Obsessive-Compulsive Disorder as a qualifying condition for federal disability income programs, including Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI). When obsessive thoughts, compulsive rituals, and avoidance behaviors consume hours of each day and prevent an individual from sustaining Substantial Gainful Activity (SGA), OCD qualifies for monthly disability benefits.
-</p>
-<p>
-    However, recognizing that <strong>is OCD a disability</strong> does not mean everyone diagnosed with OCD is unable to work. Disability classification operates on a functional spectrum. While mild cases may only require minor workplace accommodations, severe, treatment-resistant OCD can be profoundly disabling. At our Edison, NJ clinic, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, a dual board-certified psychiatrist and neurologist, provides comprehensive psychiatric evaluations, functional capacity documentation, and advanced therapeutic interventions—including evidence-based medication management and FDA-cleared <a href="/psychiatry-tms-therapy">TMS therapy for OCD</a>.
+    For individuals whose symptoms prevent competitive full-time work, the Social Security Administration (SSA) also evaluates severe OCD for monthly SSDI and SSI disability benefits under <strong>Blue Book Listing 12.06</strong>. At our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park, NJ</a> offices, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> provides diagnostic evaluations, objective disability documentation, and advanced treatments including FDA-cleared <a href="/psychiatry/tms-for-ocd">TMS therapy for OCD</a>.
 </p>
 
 <!-- ── Key Takeaways Box (AEO Answer Summary) ── -->
 <div class="tms-key-box">
     <p class="tms-key-label">Key Takeaways: Is OCD a Disability?</p>
     <ul>
-        <li><strong>Legal Recognition:</strong> OCD is a protected disability under the Americans with Disabilities Act (ADA), entitling employees to reasonable accommodations.</li>
-        <li><strong>Social Security Disability:</strong> The SSA evaluates OCD under <strong>Listing 12.06 (Anxiety and Obsessive-Compulsive Disorders)</strong> in the official Blue Book.</li>
-        <li><strong>Severity Requirements:</strong> To receive SSDI or SSI, you must prove that uncontrollable obsessions or compulsions cause extreme or marked functional limitations in daily living and work tasks.</li>
-        <li><strong>Residual Functional Capacity (RFC):</strong> If your symptoms do not meet the Blue Book listing, you can qualify via a Medical-Vocational Allowance based on mental RFC limitations.</li>
-        <li><strong>Medical Evidence Is Decisive:</strong> Detailed longitudinal records from a board-certified psychiatrist detailing symptom severity, treatment resistance, and functional impairment are vital for approval.</li>
+        <li><strong>Legal Workplace Rights:</strong> OCD is protected under the ADA, entitling eligible employees to reasonable workplace accommodations.</li>
+        <li><strong>SSDI / SSI Qualification:</strong> Severe OCD is evaluated under SSA Listing 12.06 or through a Mental Residual Functional Capacity (RFC) assessment.</li>
+        <li><strong>DSM-5 Threshold:</strong> Diagnosis involves distressing obsessions and/or compulsions consuming more than one hour daily or impairing work, relationships, or self-care.</li>
+        <li><strong>Clinical Documentation Matters:</strong> Longitudinal psychiatrist notes and Y-BOCS severity scores strongly support disability or accommodation claims.</li>
+        <li><strong>Evidence-Based Relief:</strong> Exposure and Response Prevention (ERP), targeted SSRIs, and FDA-cleared Deep TMS help many patients regain daily freedom.</li>
     </ul>
 </div>
 
-<h2 id="ocd-under-the-ada">OCD and the Americans with Disabilities Act (ADA): Workplace Rights</h2>
+<h2 id="what-is-ocd">What Is OCD?</h2>
 <p>
-    Under Title I of the Americans with Disabilities Act (ADA), a disability is defined as a physical or mental impairment that substantially limits one or more major life activities. OCD qualifies as a psychiatric disability when intrusive thoughts, compulsive rituals, or mental checking behaviors interfere with vital functions like concentration, task persistence, emotional regulation, and social interaction:
+    <strong>Obsessive-Compulsive Disorder (OCD) is a chronic neuropsychiatric condition marked by recurring, unwanted intrusive thoughts (obsessions) and repetitive behaviors or mental rituals (compulsions) performed to neutralize anxiety.</strong> Unlike everyday perfectionism or liking a tidy desk, OCD involves distressing, time-consuming cycles that feel impossible to control—as summarized in <a href="https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder" target="_blank" rel="noopener">Wikipedia's clinical overview of Obsessive–Compulsive Disorder</a>.
 </p>
 
-<h3 id="reasonable-accommodations-for-ocd">Reasonable Accommodations for Employees with OCD</h3>
+<h2 id="causes-and-risk-factors">Causes and Risk Factors</h2>
 <p>
-    If your OCD impacts your job performance, employers with 15 or more employees are legally required under the ADA to provide reasonable workplace accommodations:
+    While no single gene or trigger explains every case, neuroimaging and clinical genetics show that OCD stems from converging biological and environmental factors:
 </p>
 <ul>
-    <li><strong>Flexible Scheduling:</strong> Modified start times or adjusted shifts to accommodate morning rituals, medical appointments, or medication side effects.</li>
-    <li><strong>Quiet Work Environments:</strong> Private workspaces, noise-canceling headphones, or partitioned desks to minimize environmental sensory triggers.</li>
-    <li><strong>Written Task Instructions:</strong> Clear, sequential written checklists and project guidelines to alleviate compulsive doubts regarding task completion.</li>
-    <li><strong>Remote or Hybrid Work:</strong> Telecommuting options that reduce contamination fears or public transit triggers while preserving productive output.</li>
-    <li><strong>Medical Leave:</strong> Structured time off under the Family and Medical Leave Act (FMLA) to complete intensive outpatient programs, Exposure and Response Prevention (ERP) therapy, or daily Transcranial Magnetic Stimulation (TMS).</li>
+    <li><strong>Brain Circuitry Dysfunction:</strong> Overactivity inside the <strong>Cortico-Striato-Thalamo-Cortical (CSTC)</strong> loop traps error-detection and threat signals, paired with imbalances in serotonin and glutamate neurotransmitters.</li>
+    <li><strong>Genetics &amp; Family History:</strong> Having a first-degree relative with OCD raises baseline risk, especially when symptoms emerge during childhood or early adulthood.</li>
+    <li><strong>Stress, Trauma &amp; Life Transitions:</strong> Major stress, trauma, or postpartum shifts can trigger or worsen symptom cycles alongside chronic anxiety (<a href="/blog/does-anxiety-get-worse-over-time">does anxiety get worse over time</a>).</li>
+    <li><strong>Post-Infectious Triggers (Pediatric):</strong> Rarely in children, autoimmune reactions following strep or similar infections (PANDAS/PANS) are linked to sudden obsessive-compulsive onset.</li>
+</ul>
+
+<h2 id="symptoms-of-ocd">Symptoms of OCD</h2>
+<p>
+    Most people with OCD experience both obsessions and compulsions, though either cluster can dominate:
+</p>
+<ul>
+    <li><strong>Common Obsessions (Intrusive Thoughts or Urges):</strong> Fears of germs or contamination; intense doubt over safety (stoves, locks, accidental harm); disturbing taboo or religious thoughts; and an overwhelming urge for exact symmetry or ordering.</li>
+    <li><strong>Common Compulsions (Physical or Mental Rituals):</strong> Excessive handwashing or cleaning; repetitive checking of doors, appliances, or work emails; rigid counting, tapping, or arranging; silent mental praying/reviewing; and constant reassurance-seeking from loved ones.</li>
+</ul>
+
+<h2 id="how-is-ocd-diagnosed">How Is OCD Diagnosed?</h2>
+<p>
+    Diagnosing OCD requires a structured clinical evaluation by a psychiatrist or licensed mental health specialist rather than a quick checklist:
+</p>
+<ul>
+    <li><strong>DSM-5 Diagnostic Criteria:</strong> Confirming persistent obsessions or compulsions that consume more than <strong>1 hour per day</strong> or cause marked distress and functional impairment—and are not explained solely by another substance or medical condition.</li>
+    <li><strong>Standardized Y-BOCS Scoring:</strong> Clinicians frequently score symptom severity using the <strong>Yale-Brown Obsessive Compulsive Scale (Y-BOCS)</strong> to establish mild, moderate, severe, or extreme baseline levels and track recovery objectively.</li>
+    <li><strong>Differential Screening:</strong> Distinguishing OCD from generalized anxiety disorder, obsessive-compulsive personality disorder (OCPD), depression, or tic disorders ensures accurate care and credible legal documentation.</li>
+</ul>
+
+<h2 id="how-ocd-affects-life">How OCD Affects a Person’s Life</h2>
+<p>
+    Severe OCD reaches far beyond private worry—reshaping daily routines, employment, and relationships:
+</p>
+<ul>
+    <li><strong>Work &amp; Academic Performance:</strong> Morning decontamination or checking rituals frequently cause chronic lateness, missed deadlines, slowed pace, or inability to hold full-time shifts.</li>
+    <li><strong>Relationships &amp; Family Strain:</strong> Loved ones often feel pulled into providing repeated reassurance or modifying household routines around rigid rules, creating exhaustion and conflict.</li>
+    <li><strong>Avoidance &amp; Physical Fatigue:</strong> Avoiding public spaces, driving, hospitals, or social events can shrink a person's world while hours of mental strain trigger insomnia and exhaustion.</li>
+</ul>
+
+<h2 id="ocd-under-the-ada">OCD and the Americans with Disabilities Act (ADA): Workplace Rights</h2>
+<p>
+    Under Title I of the ADA, an employer with 15 or more employees must provide reasonable workplace accommodations when documented OCD substantially limits concentration, task persistence, or workplace participation:
+</p>
+<ul>
+    <li><strong>Flexible Scheduling &amp; Medical Leave:</strong> Adjusted start times for morning routines or structured FMLA leave to attend intensive Exposure and Response Prevention (ERP) therapy or daily <a href="/psychiatry-tms-therapy">TMS sessions</a>.</li>
+    <li><strong>Quiet Workspace &amp; Written Tasks:</strong> Partitioned desks or noise-canceling headphones to lower distractions, plus clear written project checklists to ease repetitive doubt.</li>
+    <li><strong>Hybrid or Remote Options:</strong> Telecommuting arrangements when public transit or shared office spaces trigger severe contamination fears.</li>
 </ul>
 
 <h2 id="social-security-disability-for-ocd">Qualifying for Social Security Disability (SSDI &amp; SSI) with OCD</h2>
 <p>
-    While the ADA protects individuals who can continue working with reasonable modifications, the Social Security Administration provides monthly financial benefits for those whose OCD is so severe that they cannot sustain any competitive full-time employment:
+    When OCD prevents any sustained competitive work, the SSA evaluates claims under <strong>Blue Book Listing 12.06 (Anxiety and Obsessive-Compulsive Disorders)</strong>—or via a <strong>Mental Residual Functional Capacity (RFC)</strong> medical-vocational allowance proving off-task rituals (>15% of workday) or chronic absenteeism (>2 days/month). Compare this pathway with <a href="/blog/does-ptsd-qualify-for-disability-benefits">whether PTSD qualifies for disability benefits</a>.
 </p>
-
-<h3 id="blue-book-listing-12-06">The SSA "Blue Book" Listing 12.06 Criteria</h3>
 <p>
-    The SSA evaluates Obsessive-Compulsive Disorder under <strong>Listing 12.06: Anxiety and Obsessive-Compulsive Disorders</strong>. To meet this listing, an applicant must satisfy both <strong>Paragraph A</strong> and either <strong>Paragraph B</strong> or <strong>Paragraph C</strong>:
+    <strong>Medical Proof Required:</strong> Strong claims include 12+ months of longitudinal psychiatric records, Y-BOCS severity scores, documented adherence to SSRIs/clomipramine and ERP therapy, and a formal clinician-completed RFC statement. Under Listing 12.06, applicants document medical obsessions/compulsions (Paragraph A) alongside extreme limitation in one—or marked limitation in two—core areas (understanding/applying information, interacting with others, concentrating/maintaining pace, and managing oneself) or two+ years of serious, persistent illness.
 </p>
-<ul>
-    <li><strong>Paragraph A (Medical Documentation):</strong> Involuntary, time-consuming preoccupation with intrusive, unwanted thoughts (obsessions) or repetitive behaviors/mental acts (compulsions) performed according to rigid rules.</li>
-    <li><strong>Paragraph B (Functional Limitations):</strong> Extreme limitation of one, or marked (severe) limitation of two, of the following functional areas:
-        <ol>
-            <li><strong>Understanding, remembering, or applying information:</strong> following complex multi-step instructions and learning new procedures.</li>
-            <li><strong>Interacting with others:</strong> collaborating with coworkers, responding appropriately to supervisors, and managing workplace friction.</li>
-            <li><strong>Concentrating, persisting, or maintaining pace:</strong> completing tasks without repetitive interruptions at competitive speed.</li>
-            <li><strong>Adapting or managing oneself:</strong> regulating emotions, maintaining hygiene, showing up reliably on time, and handling workplace stress.</li>
-        </ol>
-    </li>
-    <li><strong>Paragraph C (Serious and Persistent Disorder):</strong> A documented history spanning at least 2 years with ongoing medical treatment and marginal adjustment (where minimal changes cause decompensation).</li>
-</ul>
 
 <!-- ── Comparison Table: Legal & Disability Frameworks for OCD ── -->
 <div class="table-responsive my-6">
@@ -103,40 +124,24 @@ $content = <<<'HTML'
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Social Security Disability (SSDI)</td>
                 <td style="padding:12px 18px;">Social Security Administration</td>
-                <td style="padding:12px 18px;">Listing 12.06 or RFC proving inability to perform any SGA</td>
+                <td style="padding:12px 18px;">Listing 12.06 or RFC proving inability to perform SGA</td>
                 <td style="padding:12px 18px;">Monthly monetary disability benefits + Medicare eligibility</td>
             </tr>
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Supplemental Security Income (SSI)</td>
                 <td style="padding:12px 18px;">Social Security Administration</td>
-                <td style="padding:12px 18px;">Same medical criteria as SSDI, tailored for low income and assets</td>
+                <td style="padding:12px 18px;">Same medical criteria as SSDI, tailored for low income/assets</td>
                 <td style="padding:12px 18px;">Monthly financial support + Medicaid coverage</td>
             </tr>
             <tr>
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">VA Disability Compensation</td>
                 <td style="padding:12px 18px;">U.S. Dept of Veterans Affairs</td>
-                <td style="padding:12px 18px;">Service-connected OCD rated under 38 CFR § 4.130 (0% to 100%)</td>
+                <td style="padding:12px 18px;">Service-connected OCD rated under 38 CFR § 4.130 (0%–100%)</td>
                 <td style="padding:12px 18px;">Tax-free monthly disability compensation + VA medical care</td>
             </tr>
         </tbody>
     </table>
 </div>
-
-<h2 id="mental-rfc-for-ocd">Qualifying via Mental Residual Functional Capacity (RFC)</h2>
-<p>
-    The majority of Social Security disability approvals for psychiatric conditions do not strictly match the technical wording of Blue Book listings on paper. Instead, claims are granted through a <strong>Mental Residual Functional Capacity (RFC)</strong> evaluation.
-</p>
-<p>
-    A Mental RFC assessment determines the maximum work-related activities you can still perform. If your treating psychiatrist documents that your OCD causes you to:
-</p>
-<ul>
-    <li>Be off-task for more than 15% of an 8-hour workday due to compulsive rituals or intrusive thoughts;</li>
-    <li>Miss more than two days of work per month consistently because of severe anxiety surges or exhaustion;</li>
-    <li>Struggle to interact appropriately with supervisors or coworkers due to avoidance behaviors;</li>
-</ul>
-<p>
-    A Vocational Expert will testify that there are no competitive jobs existing in significant numbers that you can sustain, resulting in a favorable disability ruling through a <strong>Medical-Vocational Allowance</strong>. Compare this process with our guide on <a href="/blog/does-ptsd-qualify-for-disability-benefits">does PTSD qualify for disability benefits</a>.
-</p>
 
 <!-- ── Strategic Mid-Article CTA Card ── -->
 <div class="rounded-2xl p-6 sm:p-10 my-10 text-center relative overflow-hidden shadow-2xl"
@@ -154,7 +159,7 @@ $content = <<<'HTML'
     </p>
     <p class="text-sm sm:text-base mb-6 max-w-xl mx-auto leading-relaxed"
        style="color: rgba(255,255,255,0.85); font-family: var(--font-sans);">
-        Avoid the hassle of complex mental health insurance claims. Our dedicated team verifies your coverage for advanced OCD treatments like Deep TMS, details your copay, and manages documentation directly.
+        Our NJ billing team verifies coverage for advanced OCD care like Deep TMS, clarifies copays, and handles prior authorization paperwork directly.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
         <a href="/insurance"
@@ -170,55 +175,28 @@ $content = <<<'HTML'
         </a>
     </div>
     <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs" style="color: rgba(255,255,255,0.6);">
-        <span>✓ In-Network with Major Insurers</span>
+        <span>✓ In-Network With Major Insurers</span>
         <span>✓ Free Benefits Check</span>
         <span>✓ Prior Authorization Handled</span>
     </div>
 </div>
 
-<h2 id="medical-evidence-needed-for-ocd-disability">Essential Medical Evidence Needed to Prove OCD Disability</h2>
+<h2 id="treatment-options-and-when-to-seek-help">Treatment Options for OCD &amp; When to Seek Doctor Help</h2>
 <p>
-    The Social Security Administration denies the majority of initial disability claims due to insufficient objective clinical documentation. To build a strong OCD disability claim, you need thorough longitudinal medical records:
+    Even severe, long-standing OCD responds meaningfully when neurocircuitry and behavior are addressed together:
 </p>
 <ul>
-    <li><strong>Longitudinal Treatment Records:</strong> Consistent clinical records spanning at least 12 months with a licensed psychiatrist, detailing specific obsessions, compulsions, and response to clinical interventions.</li>
-    <li><strong>Standardized Rating Scales:</strong> Formal evaluations utilizing standardized psychometric tools, such as the Yale-Brown Obsessive Compulsive Scale (Y-BOCS), demonstrating moderate to severe symptom burdens.</li>
-    <li><strong>Proof of Treatment Adherence:</strong> Evidence showing that you have diligently attempted first-line treatments—such as high-dose SSRIs, clomipramine, and Exposure and Response Prevention (ERP)—without achieving adequate functional recovery.</li>
-    <li><strong>Psychiatric Medical Source Statement:</strong> A detailed, clinician-completed RFC evaluation explaining exactly how your symptoms impair your ability to sustain attention, tolerate stress, and maintain attendance.</li>
+    <li><strong>Exposure and Response Prevention (ERP):</strong> The gold-standard cognitive behavioral therapy that helps patients face triggers gradually while resisting compulsive rituals.</li>
+    <li><strong>Targeted Medications:</strong> High-dose SSRIs (fluoxetine, fluvoxamine, sertraline) or clomipramine help lower intrusive thought frequency and anxious urgency.</li>
+    <li><strong>FDA-Cleared TMS &amp; Deep TMS Therapy:</strong> Cleared by the FDA in 2018 for OCD, non-invasive magnetic pulses calm overactive CSTC loops—helping 45% to 55% of medication-resistant OCD patients gain relief. Review <a href="/deep-tms-therapy-nj">Deep TMS therapy in NJ</a>, <a href="/blog/is-tms-therapy-effective">is TMS therapy effective</a>, <a href="/blog/how-long-does-tms-therapy-last">how long TMS lasts</a>, and <a href="/blog/is-tms-therapy-covered-by-insurance">TMS insurance coverage</a>.</li>
 </ul>
-
-<h2 id="advanced-treatment-options-for-disabling-ocd">Advanced Clinical Treatment for Disabling OCD: Beyond Medication</h2>
 <p>
-    For individuals whose OCD has proven refractory to oral medications, achieving relief and preserving functional independence often requires advanced neuromodulation:
+    <strong>When to Seek Specialist Help:</strong> Consult a psychiatrist promptly if obsessions or rituals take over an hour daily, disrupt sleep or work attendance, cause skin damage from washing, or fail to respond to initial therapy or medication. Under <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> at our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison (35-37 Progress St)</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park (3086 NJ-27 #10)</a> offices, Medicare, Horizon BCBS of NJ, Aetna, Cigna, and UnitedHealthcare are accepted. Connect with a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a>, or read <a href="/blog/can-tms-therapy-make-depression-worse">TMS safety expectations</a>.
 </p>
-
-<h3 id="tms-therapy-for-ocd">1. FDA-Cleared TMS Therapy for OCD</h3>
-<p>
-    In 2018, the FDA cleared Transcranial Magnetic Stimulation (TMS) specifically for Obsessive-Compulsive Disorder. Neuroimaging reveals that OCD is driven by hyperactivity within the Cortico-Striato-Thalamo-Cortical (CSTC) loop.
-</p>
-<p>
-    Unlike medications that disperse throughout the body, TMS delivers targeted magnetic pulses that normalize hyperactive neural firing patterns within this specific circuit. Clinical trials establish that over 45% to 55% of treatment-resistant OCD patients experience clinically significant symptom reductions, regaining the mental clarity needed for daily tasks. Learn more in our clinical review on <a href="/blog/is-tms-therapy-effective">is TMS therapy effective</a>.
-</p>
-
-<h3 id="integrative-neuropsychiatric-care">2. Comprehensive Multimodal Management</h3>
-<p>
-    As a dual board-certified psychiatrist and neurologist, <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> integrates medical management with neuromodulation, optimizing medication combinations, sleep stabilization, and cognitive behavioral strategies to rebuild functional stamina. Learn about the full treatment timeline in our guide on <a href="/blog/how-long-does-tms-therapy-last">how long does TMS therapy last</a>.
-</p>
-
-<h2 id="why-choose-dr-amin-edison">Expert OCD Evaluation &amp; Neuromodulation with Dr. Ritesh Amin in Edison, NJ</h2>
-<p>
-    Navigating severe OCD and disability requirements requires a physician who understands both brain circuitry and clinical legal standards. Dr. Ritesh Amin, MD provides expert neuropsychiatric care in Edison, NJ:
-</p>
-<ul>
-    <li><strong>Dual Neurological &amp; Psychiatric Perspective:</strong> We evaluate metabolic markers, sleep architecture, brain circuit dynamics, and co-occurring conditions like chronic anxiety or depression. Read about anxiety progression in <a href="/blog/does-anxiety-get-worse-over-time">does anxiety get worse over time</a>.</li>
-    <li><strong>Thorough Disability Documentation:</strong> We provide objective clinical reports, Y-BOCS ratings, and Psychiatric RFC assessments for disability attorneys and insurance carriers.</li>
-    <li><strong>FDA-Cleared Magstim TMS Technology:</strong> Non-invasive outpatient neuromodulation without systemic medication side effects or cognitive downtime. Review our safety guide on <a href="/blog/can-tms-therapy-make-depression-worse">can TMS therapy make depression worse</a>.</li>
-    <li><strong>Insurance Support:</strong> In-network with Medicare, Horizon Blue Cross Blue Shield of NJ, Aetna, Cigna, and UnitedHealthcare. Learn more in <a href="/blog/is-tms-therapy-covered-by-insurance">is TMS therapy covered by insurance</a>. For an experienced <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a>, contact our clinic today.</li>
-</ul>
 
 <h2 id="conclusion">Conclusion: Is OCD a Disability?</h2>
 <p>
-    <strong>Yes, Obsessive-Compulsive Disorder is a legitimate disability under both federal civil rights statutes and Social Security disability regulations.</strong> When intrusive thoughts and compulsive behaviors impair your ability to work and live peacefully, the law protects your right to reasonable workplace accommodations and disability benefits. With expert psychiatric documentation, personalized treatment plans, and innovative options like TMS therapy with Dr. Ritesh Amin in Edison, NJ, you can protect your rights, reduce symptom severity, and take meaningful steps toward long-term recovery.
+    <strong>Yes—Obsessive-Compulsive Disorder is a legally protected disability under the ADA and qualifies for Social Security disability benefits when symptoms prevent sustained full-time work.</strong> With accurate Y-BOCS diagnosis, thorough medical records, and advanced options like ERP and FDA-cleared TMS therapy in Edison and Kendall Park, NJ, you can safeguard your workplace rights while working toward lasting relief.
 </p>
 
 <h2 id="faqs">Frequently Asked Questions About OCD and Disability</h2>
@@ -246,9 +224,9 @@ $faqs = [
     ['Does TMS therapy help treatment-resistant OCD?',
      'Yes. Transcranial Magnetic Stimulation (TMS) is FDA-cleared for OCD. It delivers targeted magnetic pulses to normalize hyperactive brain circuits in the cortico-striato-thalamo-cortical (CSTC) loop, providing significant symptom reduction without systemic medication side effects.'],
     ['Can I work while applying for Social Security disability for OCD?',
-     'You can work, but your earnings must not exceed the SSA Substantial Gainful Activity (SGA) threshold ($1,550/month in 2024 for non-blind individuals). Earning above this limit generally results in an automatic denial of your disability claim.'],
-    ['Where can I get evaluated for OCD and disability documentation in Edison, NJ?',
-     'Dr. Ritesh Amin, MD provides comprehensive psychiatric evaluations, specialized OCD treatments (including TMS), and objective disability documentation at his clinic in Edison, NJ. Call (732) 379-1797 or schedule a consultation online.']
+     'You can work in a limited capacity, but monthly earnings must remain below the Social Security Administration\'s current Substantial Gainful Activity (SGA) limit for non-blind applicants. Earning above the annual SGA threshold generally disqualifies a disability claim.'],
+    ['Where can I get evaluated for OCD and disability documentation in Edison and Kendall Park, NJ?',
+     'Dr. Ritesh Amin, MD provides comprehensive psychiatric evaluations, specialized OCD treatments (including FDA-cleared TMS), and objective disability documentation at his Edison and Kendall Park, NJ offices. Call (732) 379-1797 or schedule a consultation online.']
 ];
 
 $faq_icon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>';
@@ -284,11 +262,11 @@ $article_schema = [
         'height' => 768
     ],
     'datePublished'    => '2026-11-21T08:00:00-05:00',
-    'dateModified'     => '2026-11-21T08:00:00-05:00',
+    'dateModified'     => '2026-12-08T08:00:00-05:00',
     'inLanguage'       => 'en-US',
     'articleSection'   => $category,
-    'keywords'         => 'is ocd a disability, does OCD qualify for disability benefits, OCD disability benefits SSDI SSI, is obsessive compulsive disorder a protected disability ADA, OCD Blue Book listing 12.06, psychiatrist for OCD in Edison NJ, TMS therapy for OCD',
-    'wordCount'        => 1945,
+    'keywords'         => 'is ocd a disability, what is ocd, symptoms of ocd, how is ocd diagnosed, OCD disability benefits SSDI SSI, ADA OCD accommodations, TMS for OCD Edison NJ',
+    'wordCount'        => 1692,
     'about'            => [
         '@type'  => 'MedicalCondition',
         'name'   => 'Obsessive-compulsive disorder',
@@ -746,7 +724,7 @@ include dirname(__DIR__) . '/header.php';
                     <div class="flex-1 text-center sm:text-left">
                         <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in Obsessive-Compulsive Disorder, clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood conditions in Edison, NJ.
+                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in Obsessive-Compulsive Disorder, clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood conditions in Edison and Kendall Park, NJ.
                         </p>
                         <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
@@ -761,7 +739,7 @@ include dirname(__DIR__) . '/header.php';
     <div class="max-w-3xl mx-auto text-center">
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Reclaim Control and Mental Freedom from OCD</h2>
-        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an in-depth psychiatric and neurological evaluation with Dr. Ritesh Amin in Edison, NJ. We provide thorough disability documentation, individualized medication optimization, and FDA-cleared TMS therapy to help you break free from obsessive-compulsive cycles.</p>
+        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an in-depth psychiatric and neurological evaluation with Dr. Ritesh Amin in Edison or Kendall Park, NJ. We provide thorough disability documentation, individualized medication optimization, and FDA-cleared TMS therapy to help you break free from obsessive-compulsive cycles.</p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation

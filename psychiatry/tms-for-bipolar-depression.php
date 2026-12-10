@@ -75,13 +75,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/psychiatry/tms-for-bipolar-depression#webpage",
       "url": "https://drriteshamin.com/psychiatry/tms-for-bipolar-depression",
-      "name": "TMS Therapy for Bipolar Depression | Dr. Ritesh Amin – Edison, NJ",
-      "description": "Advanced neuromodulation for the depressive phase of Bipolar Disorder in Edison, NJ. Safely lifting mood without triggering mania.",
+      "name": "TMS for Bipolar Depression in Edison, NJ | Dr. Ritesh Amin",
+      "description": "Non-invasive TMS for the depressive phase of Bipolar Disorder at 35-37 Progress St in Edison, NJ. Low mania risk, drug-free support. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Bipolar Depression in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Advanced neuromodulation for the depressive phase of Bipolar Disorder in Edison, NJ. Safely lifting mood without triggering mania.",
+        "description": "Non-invasive TMS for the depressive phase of Bipolar Disorder at 35-37 Progress St in Edison, NJ. Low mania risk, drug-free support. Call (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -100,11 +100,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry (Edison)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
       }
     },
     {
@@ -119,6 +133,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Psychiatry TMS",
+          "item": "https://drriteshamin.com/psychiatry-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Bipolar Depression in Edison, NJ",
           "item": "https://drriteshamin.com/psychiatry/tms-for-bipolar-depression"
         }
@@ -171,6 +191,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Bipolar Depression in Ediso
 $ai_summary_answer = '<strong>TMS for Bipolar Depression in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced neuromodulation for the depressive phase of Bipolar Disorder in Edison, NJ. Safely lifting mood without triggering mania.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Bipolar Depression in Edison, NJ',
+    'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

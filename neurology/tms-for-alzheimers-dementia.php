@@ -75,13 +75,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia",
-      "name": "TMS for Alzheimer\\",
-      "description": "Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\",
+      "name": "TMS for Alzheimer's & Memory Loss | Dr. Ritesh Amin",
+      "description": "Non-invasive TMS therapy for Mild Cognitive Impairment and early Alzheimer's at 35-37 Progress St in Edison, NJ. Call Dr. Ritesh Amin at (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Alzheimer's & Memory Loss in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\",
+        "description": "Non-invasive TMS therapy for Mild Cognitive Impairment and early Alzheimer's at 35-37 Progress St in Edison, NJ. Call Dr. Ritesh Amin at (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -100,11 +100,25 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ & Central New Jersey"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Neurology (Edison)",
+      "telephone": "+1-732-379-1797",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
       }
     },
     {
@@ -119,6 +133,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Neurology TMS",
+          "item": "https://drriteshamin.com/neurology-tms-therapy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "TMS for Alzheimer's & Memory Loss in Edison, NJ",
           "item": "https://drriteshamin.com/neurology/tms-for-alzheimers-dementia"
         }
@@ -171,6 +191,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Alzheimer\'s & Memory Loss 
 $ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Alzheimer\'s & Memory Loss in Edison, NJ',
+    'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

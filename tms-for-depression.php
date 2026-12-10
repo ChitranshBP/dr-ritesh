@@ -14,7 +14,7 @@ $intro_title = 'Breaking Free from the Cycle of Depression';
 $intro_paragraphs = [
     'For millions of Americans, traditional oral antidepressants simply aren\'t enough. Often, medication comes with unbearable side effects like weight gain, severe fatigue, or emotional blunting, while only providing partial relief from depressive symptoms.',
     'Transcranial Magnetic Stimulation (TMS) therapy changes the paradigm. Instead of introducing systemic chemicals into the body, TMS uses highly targeted, MRI-strength magnetic pulses to awaken the specific areas of the brain associated with mood regulation—most notably, the prefrontal cortex.',
-    'Dr. Ritesh Amin specializes in utilizing advanced TMS technology to help patients in Edison, NJ, and surrounding areas achieve deep, lasting remission from Treatment-Resistant Depression. This outpatient procedure requires no anesthesia, has zero recovery time, and allows you to drive yourself home immediately afterward.'
+    'Dr. Ritesh Amin specializes in utilizing advanced <a href="/deep-tms-therapy-nj" class="text-gold font-semibold underline">Deep TMS</a> and standard rTMS at our <a href="/areas-we-serve/tms-therapy-edison-nj" class="text-gold font-semibold underline">Edison (35-37 Progress St)</a> and Kendall Park clinics to help patients achieve lasting relief from <a href="/psychiatry/tms-for-major-depression" class="text-gold font-semibold underline">Major Depressive Disorder</a> and <a href="/psychiatry/tms-for-treatment-resistant-depression" class="text-gold font-semibold underline">Treatment-Resistant Depression</a> with zero downtime.'
 ];
 $intro_image = 'assets/images/tms_clinic_banner.png';
 

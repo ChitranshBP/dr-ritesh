@@ -10,13 +10,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/deep-tms-therapy-nj#webpage",
       "url": "https://drriteshamin.com/deep-tms-therapy-nj",
-      "name": "Deep TMS Therapy in NJ | Advanced H-Coil Neuromodulation | Dr. Amin",
-      "description": "Learn about Deep TMS therapy using advanced magnetic field technology for depression and OCD in Central New Jersey. Call Dr. Ritesh Amin at (732) 379-1797.",
+      "name": "Deep TMS Therapy in NJ | H-Coil Depression and OCD Care",
+      "description": "FDA-cleared BrainsWay Deep TMS therapy in Edison (35-37 Progress St) and Kendall Park, NJ for depression and OCD. Insurance accepted. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "BrainsWay Deep TMS Therapy",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Learn about Deep TMS therapy using advanced magnetic field technology for depression and OCD in Central New Jersey. Call Dr. Ritesh Amin at (732) 379-1797.",
+        "description": "FDA-cleared BrainsWay Deep TMS therapy in Edison (35-37 Progress St) and Kendall Park, NJ for depression and OCD. Insurance accepted. Call (732) 379-1797.",
         "howPerformed": "Patented H-coil transcranial magnetic stimulation reaching deeper and broader cortical structures for MDD and OCD."
       },
       "author": {
@@ -35,12 +35,44 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-nj"
       },
       "about": {
         "@type": "Place",
         "name": "New Jersey"
       }
+    },
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://drriteshamin.com/#clinic-nj",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry NJ",
+      "telephone": "+1-732-379-1797",
+      "location": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Edison Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "35-37 Progress St, Suite AA5",
+            "addressLocality": "Edison",
+            "addressRegion": "NJ",
+            "postalCode": "08820",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "MedicalClinic",
+          "name": "Kendall Park Clinic",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3086 NJ-27 #10",
+            "addressLocality": "Kendall Park",
+            "addressRegion": "NJ",
+            "postalCode": "08824",
+            "addressCountry": "US"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -54,6 +86,12 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "TMS Therapy NJ",
+          "item": "https://drriteshamin.com/tms-therapy-nj"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "BrainsWay Deep TMS Therapy",
           "item": "https://drriteshamin.com/deep-tms-therapy-nj"
         }
@@ -127,7 +165,7 @@ $ai_summary_facts = [
     'Clinical Focus' => 'Deep TMS Therapy in New Jersey',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Typical Session' => '20-minute outpatient TMS session',
-    'Clinic Locations' => 'Edison, NJ (08820) & Kendall Park, NJ (08824)',
+    'Clinic Locations' => 'Edison (35-37 Progress St) & Kendall Park (3086 NJ-27 #10)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Same-Week Consultations',
 ];
@@ -154,7 +192,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <div class="md:col-span-7">
                     <span class="text-xs font-bold uppercase tracking-widest text-gold mb-3 block">Mechanism of Action</span>
                     <h2 class="text-3xl md:text-4xl font-serif text-midnight mb-6 leading-tight">FDA-Cleared for Treatment-Resistant Depression & OCD</h2>
-                    <p class="text-slate-700 text-base md:text-lg leading-relaxed mb-6">Deep TMS has earned rigorous FDA clearance for Major Depressive Disorder, Treatment-Resistant Depression, and Obsessive-Compulsive Disorder (OCD). The deeper magnetic penetration has proven especially beneficial for OCD patients by calming the hyperactive cortico-striato-thalamo-cortical (CSTC) loops that drive intrusive thoughts and compulsive rituals.</p>
+                    <p class="text-slate-700 text-base md:text-lg leading-relaxed mb-6">Deep TMS has earned rigorous FDA clearance for <a href="/psychiatry/tms-for-major-depression" class="text-gold font-semibold underline">Major Depressive Disorder</a>, <a href="/psychiatry/tms-for-treatment-resistant-depression" class="text-gold font-semibold underline">Treatment-Resistant Depression</a>, and <a href="/psychiatry/tms-for-ocd" class="text-gold font-semibold underline">Obsessive-Compulsive Disorder (OCD)</a>. The deeper magnetic penetration has proven especially beneficial for OCD patients by calming the hyperactive cortico-striato-thalamo-cortical (CSTC) loops that drive intrusive thoughts and compulsive rituals.</p>
                     <div class="space-y-3">
                         <div class="flex items-start gap-3">
                             <div class="w-6 h-6 rounded-full bg-gold/10 text-gold flex items-center justify-center shrink-0 mt-0.5">✓</div>
@@ -174,7 +212,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                     <h3 class="text-2xl font-serif font-bold text-gold-light mb-4">Board-Certified Care</h3>
                     <p class="text-white/80 text-sm leading-relaxed mb-6">Under the direct leadership of Dr. Ritesh Amin, MD, every treatment protocol is individualized to your anatomical mapping and diagnostic history.</p>
                     <div class="border-t border-white/10 pt-6 space-y-3 text-xs text-white/70">
-                        <p>📍 Edison Medical Center, Edison, NJ</p>
+                        <p>📍 35-37 Progress St, Suite AA5, Edison, NJ 08820</p>
                         <p>📞 Phone: <a href="tel:+17323791797" class="text-gold-light font-semibold hover:underline">(732) 379-1797</a></p>
                         <p>🕒 Mon - Fri: 9:00 AM – 5:00 PM</p>
                     </div>

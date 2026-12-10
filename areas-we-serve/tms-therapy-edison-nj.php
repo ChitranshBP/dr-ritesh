@@ -18,14 +18,14 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj#webpage",
       "url": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj",
-      "name": "TMS Therapy in Edison, NJ | Dr. Ritesh Amin",
-      "description": "Advanced TMS therapy for mental health and neurological conditions serving Edison, NJ. FDA-cleared, non-invasive brain stimulation. Call (732) 379-1797.",
+      "name": "TMS Therapy in Edison, NJ | FDA-Cleared Care | Dr. Ritesh Amin",
+      "description": "FDA-cleared TMS therapy in Edison, NJ at 35-37 Progress St. Depression, OCD, and anxiety care by Dr. Ritesh Amin, MD. Insurance accepted. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
-        "name": "TMS Therapy & Psychiatric Care in Edison, NJ",
+        "name": "Transcranial Magnetic Stimulation (TMS) Therapy in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Advanced TMS therapy for mental health and neurological conditions serving Edison, NJ. FDA-cleared, non-invasive brain stimulation. Call (732) 379-1797.",
-        "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
+        "description": "FDA-cleared Deep TMS and standard rTMS therapy for depression, OCD, anxiety, PTSD, and select neurological conditions at our Edison, NJ clinic.",
+        "howPerformed": "Physician-supervised brain mapping and 20-to-40-minute outpatient magnetic pulse sessions led by ABPN board-certified psychiatrist Dr. Ritesh Amin, MD."
       },
       "author": {
         "@type": "Physician",
@@ -43,12 +43,53 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-edison"
       },
       "about": {
         "@type": "Place",
         "name": "Edison, NJ"
       }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drriteshamin.com/#clinic-edison",
+      "name": "Dr. Ritesh Amin, MD — TMS Therapy & Psychiatry (Edison)",
+      "url": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj",
+      "telephone": "+1-732-379-1797",
+      "medicalSpecialty": [
+        "Psychiatry",
+        "Neurology"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "35-37 Progress St, Suite AA5",
+        "addressLocality": "Edison",
+        "addressRegion": "NJ",
+        "postalCode": "08820",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        "Edison, NJ",
+        "Metuchen, NJ",
+        "Highland Park, NJ",
+        "Iselin, NJ",
+        "Woodbridge, NJ",
+        "Middlesex County, NJ"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -62,8 +103,68 @@ $page_schema_json = <<<'SCHEMA'
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "TMS Therapy & Psychiatric Care in Edison, NJ",
+          "name": "TMS Therapy NJ",
+          "item": "https://drriteshamin.com/tms-therapy-nj"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TMS Therapy in Edison, NJ",
           "item": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is your TMS clinic located in Edison, NJ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Edison clinic is located at 35-37 Progress St, Suite AA5, Edison, NJ 08820, with easy access from Route 1, Route 27, I-287, and the Garden State Parkway, plus free step-free parking outside."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a TMS session feel like?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Patients feel a light, rhythmic tapping sensation on the scalp along with a mild clicking sound. There is no anesthesia or downtime, and most patients read, listen to audiobooks, or watch TV during the 20-to-40-minute visit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TMS therapy in Edison require a referral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A physician referral can help streamline records, but it is not required. You can self-refer by calling (732) 379-1797 or requesting an evaluation directly with Dr. Ritesh Amin's Edison office."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is TMS therapy covered by insurance at your Edison clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TMS therapy for major depressive disorder and OCD is covered by Medicare and major commercial plans including Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Oxford. Our Edison team verifies benefits and handles prior authorizations upfront."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many TMS sessions are needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard FDA-cleared TMS course typically consists of 30 to 36 outpatient sessions administered 5 days per week over 6 to 7 weeks, followed by a brief taper."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TMS help both psychiatric and neurological conditions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TMS is FDA-cleared for major depression, anxious depression, and OCD, and is also utilized in evidence-based neuromodulation protocols for PTSD, chronic migraine, stroke recovery, Parkinson's symptoms, and neuropathic pain under Dr. Amin's dual psychiatry and neurology supervision."
+          }
         }
       ]
     }
@@ -82,7 +183,7 @@ include __DIR__ . '/../_locations-tab.php';
             <div class="max-w-5xl mx-auto text-center reveal">
                 <h1 class="text-4xl lg:text-5xl font-serif text-white leading-tight mb-4">TMS Therapy in Edison, NJ</h1>
                 <h2 class="text-lg lg:text-xl font-sans text-white/80 font-medium tracking-wide mb-6">
-                    Comprehensive brain stimulation <span class="text-gold-light">and psychiatric care tailored to your unique needs.</span>
+                    FDA-cleared brain stimulation <span class="text-gold-light">and board-certified psychiatric &amp; neurological care right in Edison.</span>
                 </h2>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed mb-8">
@@ -106,8 +207,8 @@ $ai_summary_eyebrow = 'Local Clinic Guide · Edison, NJ';
 $ai_summary_title = 'Quick Facts: TMS Therapy Serving Edison, NJ';
 $ai_summary_answer = 'Residents of <strong>Edison, NJ</strong> have direct access to FDA-cleared TMS therapy, Deep TMS, Spravato®, and psychiatric &amp; neurological care with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison (08820) and Kendall Park (08824) offices.';
 $ai_summary_facts = [
-    'Community Served' => 'Edison, New Jersey',
-    'Treatments Offered' => 'TMS Therapy, Spravato®, Ketamine, Medication Management',
+    'Edison Office Address' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
+    'Treatments Offered' => 'BrainsWay® Deep TMS, Magstim® rTMS, Spravato®, Ketamine, Med Mgmt',
     'Conditions Treated' => 'Depression, Anxiety, OCD, PTSD, Migraine, Stroke, ADHD',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Accepted' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
@@ -294,15 +395,15 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 </div>
                 <div class="trust-card">
                     <span class="trust-card-num">05</span>
-                    <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">groups</span></div>
-                    <h3>Serving Edison &amp; Nearby Areas</h3>
-                    <p>Our Edison clinic is conveniently located and easily accessible for patients throughout central New Jersey.</p>
+                    <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">location_on</span></div>
+                    <h3>Edison Office &amp; Free Parking</h3>
+                    <p>Located at 35-37 Progress St, Suite AA5, Edison, NJ 08820—minutes from Route 1, Route 27, I-287, and the Garden State Parkway with step-free parking.</p>
                 </div>
                 <div class="trust-card">
                     <span class="trust-card-num">06</span>
                     <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">verified</span></div>
-                    <h3>Insurance Assistance Available</h3>
-                    <p>Our team verifies your insurance coverage and handles prior authorizations so you can focus on healing.</p>
+                    <h3>In-Network NJ Insurance Support</h3>
+                    <p>In-network with Medicare, Horizon BCBS, Aetna, Cigna, UnitedHealthcare, and Oxford. Our Edison team handles benefit checks and prior authorizations.</p>
                 </div>
             </div>
         </div>
@@ -382,9 +483,9 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
 <?php include dirname(__DIR__) . '/_reviews-partial.php'; ?>
 
 <?php
-$form_eyebrow = 'Serving Edison, NJ · Free Insurance Check';
-$form_heading = 'Book Your Consultation Near Edison, NJ';
-$form_subtext = 'Verify your insurance benefits and schedule an evaluation with Dr. Ritesh Amin for Edison and surrounding communities.';
+$form_eyebrow = 'Edison Clinic · 35-37 Progress St · Free Insurance Check';
+$form_heading = 'Schedule Your TMS Consultation in Edison, NJ';
+$form_subtext = 'Verify your insurance benefits and book an evaluation with Dr. Ritesh Amin at our Edison office (08820).';
 include dirname(__DIR__) . '/_consultation-form-partial.php';
 ?>
     <!-- FAQ Section -->
@@ -394,52 +495,61 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
                 <div class="tms-content reveal w-full lg:max-w-4xl mx-auto col-span-1 lg:col-span-2 text-center lg:text-left">
                     <span class="eyebrow mx-auto lg:mx-0">Got Questions?</span>
                     <h2 class="section-title text-center lg:text-left">Frequently Asked Questions</h2>
-                    <p class="tms-para text-center lg:text-left max-w-2xl mx-auto lg:mx-0">Common questions about TMS therapy for patients in Edison, NJ.</p>
+                    <p class="tms-para text-center lg:text-left max-w-2xl mx-auto lg:mx-0">Answers about TMS therapy, insurance coverage, and visiting our Edison, NJ clinic.</p>
 
                     <div class="tms-accordion mt-10 text-left">
                         <div class="accordion-item active">
                             <div class="accordion-header">
-                                <h3>What is TMS Therapy?</h3>
+                                <h3>Where is your TMS clinic located in Edison, NJ?</h3>
                                 <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                             </div>
                             <div class="accordion-body">
-                                <p>Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-cleared therapy that uses magnetic pulses to stimulate nerve cells in brain regions associated with mood regulation and neurological function. It is a drug-free alternative for patients struggling with depression, anxiety, OCD, and various neurological conditions.</p>
+                                <p>Our Edison clinic is located at 35-37 Progress St, Suite AA5, Edison, NJ 08820, with easy access from Route 1, Route 27, I-287, and the Garden State Parkway, plus free step-free parking outside.</p>
                             </div>
                         </div>
                         <div class="accordion-item ">
                             <div class="accordion-header">
-                                <h3>Who is a candidate for TMS?</h3>
+                                <h3>What does a TMS session feel like?</h3>
                                 <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                             </div>
                             <div class="accordion-body">
-                                <p>Most adults who have not found adequate relief from traditional treatments are candidates. A full evaluation with Dr. Amin will determine if TMS is appropriate for your specific condition. Ideal candidates include those with major depression, treatment-resistant depression, anxiety disorders, OCD, PTSD, and several neurological conditions.</p>
+                                <p>Patients feel a light, rhythmic tapping sensation on the scalp along with a mild clicking sound. There is no anesthesia or downtime, and most patients read, listen to audiobooks, or watch TV during the 20-to-40-minute visit.</p>
                             </div>
                         </div>
                         <div class="accordion-item ">
                             <div class="accordion-header">
-                                <h3>Is TMS covered by insurance?</h3>
+                                <h3>Does TMS therapy in Edison require a referral?</h3>
                                 <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                             </div>
                             <div class="accordion-body">
-                                <p>Yes, TMS therapy is covered by many major insurance plans including Medicare, Aetna, Blue Cross Blue Shield, Cigna, UnitedHealthcare, and more. Our team handles the insurance verification process for you and will explain all costs upfront before treatment begins.</p>
+                                <p>A physician referral can help streamline records, but it is not required. You can self-refer by calling (732) 379-1797 or requesting an evaluation directly with Dr. Ritesh Amin's Edison office.</p>
                             </div>
                         </div>
                         <div class="accordion-item ">
                             <div class="accordion-header">
-                                <h3>How many sessions are required?</h3>
+                                <h3>Is TMS therapy covered by insurance at your Edison clinic?</h3>
                                 <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                             </div>
                             <div class="accordion-body">
-                                <p>A standard TMS treatment course typically consists of daily sessions over 4-6 weeks, followed by a gradual tapering phase. Each session lasts approximately 20-40 minutes, and you can return to your normal activities immediately afterward.</p>
+                                <p>Yes. TMS therapy for major depressive disorder and OCD is covered by Medicare and major commercial plans including Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Oxford. Our Edison team verifies benefits and handles prior authorizations upfront.</p>
                             </div>
                         </div>
                         <div class="accordion-item ">
                             <div class="accordion-header">
-                                <h3>Does TMS help depression and neurological conditions?</h3>
+                                <h3>How many TMS sessions are needed?</h3>
                                 <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                             </div>
                             <div class="accordion-body">
-                                <p>Yes. TMS is FDA-cleared for major depressive disorder and has shown remarkable efficacy for treatment-resistant depression. It is also used off-label for various neurological conditions including Parkinson's disease, stroke recovery, chronic migraine, neuropathic pain, and cognitive disorders. Dr. Amin specializes in both psychiatric and neurological applications of TMS.</p>
+                                <p>A standard FDA-cleared TMS course typically consists of 30 to 36 outpatient sessions administered 5 days per week over 6 to 7 weeks, followed by a brief taper.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item ">
+                            <div class="accordion-header">
+                                <h3>Does TMS help both psychiatric and neurological conditions?</h3>
+                                <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                            </div>
+                            <div class="accordion-body">
+                                <p>Yes. TMS is FDA-cleared for major depression, anxious depression, and OCD, and is also utilized in evidence-based neuromodulation protocols for PTSD, chronic migraine, stroke recovery, Parkinson's symptoms, and neuropathic pain under Dr. Amin's dual psychiatry and neurology supervision.</p>
                             </div>
                         </div>
                     </div>
@@ -451,8 +561,8 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
     <!-- Closing CTA -->
     <section class="closing-cta" id="take-action">
         <div class="container text-center reveal">
-            <h2 class="section-title text-white">Ready to Start Your TMS Journey?</h2>
-            <p class="section-subtitle text-white/70 mb-8">Schedule your consultation today and take the first step toward lasting relief.</p>
+            <h2 class="section-title text-white">Ready to Start TMS Therapy in Edison?</h2>
+            <p class="section-subtitle text-white/70 mb-8">Visit us at 35-37 Progress St, Suite AA5 in Edison or schedule your consultation today.</p>
             <div class="flex flex-wrap justify-center gap-4 mt-6">
                 <a href="tel:+17323791797" class="btn btn-primary py-4 px-10 rounded-full text-lg shadow-[0_10px_30px_rgba(37,111,168,0.4)] hover:-translate-y-1 transition-transform">Call (732) 379-1797</a>
                 <a href="#consultation-form" class="btn btn-ghost !border-white/20 !text-white hover:!border-white hover:!bg-white hover:!text-midnight transition-all py-4 px-10 rounded-full text-lg">Verify Insurance &amp; Book TMS Consultation</a>

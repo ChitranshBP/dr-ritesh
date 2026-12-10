@@ -9,65 +9,67 @@
  * Date: November 19, 2026
  */
 
-$title      = 'Can TMS Therapy Make Depression Worse? The TMS Dip';
-$meta_title = 'Can TMS Therapy Make Depression Worse? The TMS Dip';
+$title      = 'Can TMS Therapy Make Depression Worse? Causes & Safety';
+$meta_title = 'Can TMS Therapy Make Depression Worse? TMS Dip & Safety';
 $category   = 'TMS Therapy & Brain Health';
 $date       = '2026-11-19';
 $author     = 'Dr. Ritesh Amin | Edison, NJ';
 $hero_image = '/assets/images/blog-can-tms-therapy-make-depression-worse.jpg';
 $hero_alt   = 'Patient smiling comfortably during a Transcranial Magnetic Stimulation session with Magstim TMS system in Edison, NJ';
-$excerpt    = 'Can TMS therapy make depression worse? Learn about the temporary TMS dip, why symptoms fluctuate, and how Dr. Ritesh Amin in NJ manages safe recovery.';
-$read_time  = 8;
+$excerpt    = 'Can TMS therapy make depression worse? Learn how TMS works, side effects, why the temporary TMS dip happens, and when to contact your doctor in NJ.';
+$read_time  = 7;
 
 $content = <<<'HTML'
 <h2 id="can-tms-therapy-make-depression-worse-answer">Can TMS Therapy Make Depression Worse? The Direct Clinical Answer</h2>
 <p>
-    <strong>In short, no: Transcranial Magnetic Stimulation (TMS) does not cause permanent or long-term worsening of depression.</strong> Extensive clinical trials and real-world registries comprising tens of thousands of patients confirm that TMS is a safe, FDA-cleared, non-invasive neuromodulation therapy that does not cause structural brain damage, personality changes, or chronic psychiatric decline. For an overview of clinical magnetic neuromodulation, consult <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Wikipedia's article on Transcranial Magnetic Stimulation</a>.
+    <strong>No—Transcranial Magnetic Stimulation (TMS) does not cause permanent or long-term worsening of depression.</strong> Across decades of clinical trials and real-world registries, TMS is proven to be a safe, FDA-cleared therapy that causes no structural brain injury or permanent cognitive decline.
 </p>
 <p>
-    However, many prospective and current patients ask <strong>can TMS therapy make depression worse</strong> because they experience a well-documented clinical phenomenon known as <strong>"The TMS Dip."</strong>
-</p>
-<p>
-    The TMS dip refers to a temporary increase in depressive symptoms, emotional sensitivity, irritability, or fatigue that typically occurs between <strong>weeks 2 and 4 (sessions 10 to 18)</strong> of an acute 36-session treatment course. Far from indicating treatment failure, this temporary fluctuation is actually a biological marker of active neuroplastic rewiring. As dormant prefrontal circuits wake up and synaptic connectivity reorganizes, neurotransmitter balance shifts before settling into sustained clinical improvement.
-</p>
-<p>
-    At our Edison, NJ clinic, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a>, a dual board-certified psychiatrist and neurologist, specializes in clinical neuromodulation and complex mood disorders. With comprehensive psychiatric oversight and individualized protocol adjustments, Dr. Amin guides patients safely through transient symptom fluctuations toward long-lasting remission.
+    That said, roughly <strong>15% to 20% of patients</strong> experience a brief, temporary phase known as <strong>"The TMS Dip"</strong>—a few days of increased emotional sensitivity, fatigue, or heavier mood around <strong>weeks 2 to 4 (sessions 10 to 18)</strong>. At our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park, NJ</a> offices, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> monitors symptoms daily and adjusts stimulation protocols safely so patients progress smoothly toward remission.
 </p>
 
 <!-- ── Key Takeaways Box (AEO Answer Summary) ── -->
 <div class="tms-key-box">
     <p class="tms-key-label">Key Takeaways: Can TMS Make Depression Worse?</p>
     <ul>
-        <li><strong>No Permanent Worsening:</strong> TMS therapy does not cause permanent worsening of depression, cognitive impairment, or structural brain injury.</li>
-        <li><strong>The "TMS Dip":</strong> Approximately 15% to 20% of patients experience a temporary increase in emotional vulnerability or fatigue around weeks 2 to 4.</li>
-        <li><strong>Sign of Neuroplasticity:</strong> The dip reflects active synaptic remodeling as dormant frontostriatal pathways begin communicating after prolonged chronic suppression.</li>
-        <li><strong>Short Duration:</strong> A typical TMS dip lasts only a few days to a week before symptoms lift significantly.</li>
-        <li><strong>Actionable Adjustments:</strong> Clinical parameters (motor threshold percentage, pulse frequency, coil positioning) can be customized by your psychiatrist to minimize discomfort and ensure smooth recovery.</li>
+        <li><strong>No Permanent Harm:</strong> TMS does not permanently worsen depression, injure brain tissue, or impair memory.</li>
+        <li><strong>What the "TMS Dip" Means:</strong> A brief 3-to-7 day mood dip around sessions 10–18 reflects active neuroplastic rewiring rather than treatment failure.</li>
+        <li><strong>Mild Side Effects:</strong> Temporary scalp tapping discomfort or tension headaches typically fade after the first week.</li>
+        <li><strong>Keep Meds Steady:</strong> Never stop antidepressants abruptly mid-TMS without physician guidance, as withdrawal mimics treatment worsening.</li>
+        <li><strong>Quick Adjustments Help:</strong> Your psychiatrist can recalibrate intensity or combine calming 1 Hz right-sided stimulation if agitation arises.</li>
     </ul>
 </div>
 
-<h2 id="what-is-the-tms-dip">What Is the "TMS Dip" and Why Does It Happen?</h2>
+<h2 id="what-is-tms-therapy">What Is TMS Therapy?</h2>
 <p>
-    To understand why patients sometimes feel worse before they feel substantially better, it is essential to explore how Transcranial Magnetic Stimulation alters brain function at the cellular level:
+    <strong>TMS therapy is an FDA-cleared, non-invasive outpatient depression treatment that stimulates mood circuits using gentle MRI-strength magnetic pulses—without medication, sedation, or recovery downtime.</strong> Unlike electroconvulsive therapy (ECT), TMS requires zero general anesthesia and causes no induced seizures or memory loss; you stay fully awake in an ergonomic chair and drive yourself right back to work or home afterward. For technical background, consult <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Wikipedia's overview of Transcranial Magnetic Stimulation</a>.
 </p>
 
-<h3 id="neuroplastic-reorganization">1. Synaptic Awakening and Neuroplastic Friction</h3>
+<h2 id="understanding-how-tms-works">Understanding How TMS Works</h2>
 <p>
-    Major Depressive Disorder is characterized by hypoactivity in the Left Dorsolateral Prefrontal Cortex (L-DLPFC) and dysregulated signaling across the limbic system. When chronic depression suppresses neural firing for months or years, the brain adapts to that low-energy baseline.
+    A cushioned electromagnetic coil rests lightly against the scalp and delivers focused, pulsed magnetic fields 2–3 cm into cortical tissue:
 </p>
+<ul>
+    <li><strong>Neuronal Depolarization &amp; LTP:</strong> Magnetic pulses create micro-electrical currents inside targeted brain cells, activating Long-Term Potentiation (LTP) to wake up sluggish synapses.</li>
+    <li><strong>Neurotransmitter &amp; Blood-Flow Balance:</strong> Regional stimulation boosts glucose metabolism alongside balanced release of serotonin, dopamine, and norepinephrine.</li>
+    <li><strong>BDNF &amp; Neuroplasticity:</strong> Repeated sessions trigger Brain-Derived Neurotrophic Factor (BDNF) production, building stronger, healthier dendritic pathways over weeks.</li>
+</ul>
+
+<h2 id="how-tms-treats-depression">How TMS Treats Depression</h2>
 <p>
-    TMS delivers focused electromagnetic pulses that trigger Long-Term Potentiation (LTP)—stimulating dormant neurons to fire, synthesize Brain-Derived Neurotrophic Factor (BDNF), and sprout new dendritic connections. Just as physical therapy exercises dormant muscles and causes temporary soreness before building strength, neuroplastic remodeling can cause temporary cognitive and emotional fatigue.
+    In Major Depressive Disorder, neuroimaging consistently reveals reduced activity inside the <strong>Left Dorsolateral Prefrontal Cortex (L-DLPFC)</strong> and weakened regulation over deep emotional centers. Standard 36-session <a href="/tms-for-depression">TMS therapy for depression</a> delivers structured pulses over ~6 weeks to restore frontal-limbic balance. Explore clinical durability in <a href="/psychiatry/tms-for-major-depression">TMS for major depression</a> and <a href="/blog/how-long-does-tms-therapy-last">how long TMS therapy lasts</a>.
 </p>
 
-<h3 id="neurochemical-readjustment">2. Neurotransmitter Fluctuations</h3>
+<h2 id="possibility-of-feeling-worse">The Possibility of Feeling Worse During TMS</h2>
 <p>
-    As cortical stimulation increases regional cerebral blood flow and glucose metabolism, concentrations of serotonin, dopamine, and norepinephrine fluctuate across interconnected brain networks. During this calibration window (typically sessions 10 to 18), patients may experience transient mood swings, tearfulness, or temporary anxiety before neurotransmitter receptor densities stabilize.
+    Although lasting worsening is rare, temporary mood dips mid-course can stem from both expected brain rewiring and correctable clinical factors:
 </p>
-
-<h3 id="emotional-unmasking">3. The Sensation of "Feeling Again"</h3>
-<p>
-    Chronic depression frequently induces emotional blunting or severe anhedonia, acting like an emotional anesthetic. As TMS begins breaking through that numbness, patients often experience an "unmasking" effect. Feeling vulnerable, sad, or irritable again can feel alarming, but it is actually evidence that emotional responsiveness is returning to the central nervous system.
-</p>
+<ul>
+    <li><strong>Neuroplastic Fatigue &amp; Calibration (The TMS Dip):</strong> Like muscle soreness when restarting physical exercise, waking dormant prefrontal synapses and shifting neurochemistry around sessions 10–18 can temporarily leave patients tired, tearful, or emotionally raw before mood lifts cleanly 3–7 days later.</li>
+    <li><strong>Emotional "Unmasking":</strong> As chronic depressive numbness fades, patients sometimes begin feeling suppressed sadness or irritability intensely as normal emotional range returns.</li>
+    <li><strong>Abrupt Medication Changes or Sleep Loss:</strong> Stopping an antidepressant suddenly mid-TMS triggers withdrawal rebound; severe insomnia or acute life stress can also mask progress.</li>
+    <li><strong>Unscreened Bipolar Vulnerability:</strong> Rapid left-sided stimulation can occasionally provoke agitation or hypomania in undiagnosed bipolar disorder—making pre-treatment psychiatric screening vital (<a href="/blog/does-tms-therapy-work-for-bipolar-disorder">TMS therapy for bipolar disorder</a>).</li>
+</ul>
 
 <!-- ── Comparison Table: TMS Dip vs Non-Response vs Medication Side Effects ── -->
 <div class="table-responsive my-6">
@@ -84,32 +86,26 @@ $content = <<<'HTML'
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Onset Timing</td>
                 <td style="padding:12px 18px;">Mid-treatment (Weeks 2–4, Sessions 10–18)</td>
-                <td style="padding:12px 18px;">Immediately upon starting or dose increases</td>
-                <td style="padding:12px 18px;">No noticeable change across all 36 sessions</td>
+                <td style="padding:12px 18px;">Immediately upon starting or raising doses</td>
+                <td style="padding:12px 18px;">Little improvement across full 36 sessions</td>
             </tr>
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
-                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Duration</td>
+                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Typical Duration</td>
                 <td style="padding:12px 18px;">Brief (typically 3 to 7 days)</td>
-                <td style="padding:12px 18px;">Chronic as long as medication is taken</td>
-                <td style="padding:12px 18px;">Persistent baseline depression</td>
+                <td style="padding:12px 18px;">Persists while taking medication</td>
+                <td style="padding:12px 18px;">Unchanged baseline depression scores</td>
             </tr>
             <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Underlying Cause</td>
-                <td style="padding:12px 18px;">Active neuroplastic rewiring &amp; synaptic remodeling</td>
-                <td style="padding:12px 18px;">Systemic chemical dispersion throughout body</td>
-                <td style="padding:12px 18px;">Insufficient cortical excitation or incorrect target</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(11,25,44,0.06);">
-                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Common Symptoms</td>
-                <td style="padding:12px 18px;">Mild fatigue, emotional tearfulness, temporary dip</td>
-                <td style="padding:12px 18px;">Weight gain, sexual dysfunction, stomach upset</td>
-                <td style="padding:12px 18px;">Unchanged depression rating scores</td>
+                <td style="padding:12px 18px;">Active neuroplastic rewiring &amp; neurotransmitter shift</td>
+                <td style="padding:12px 18px;">Whole-body systemic drug effects</td>
+                <td style="padding:12px 18px;">Sub-optimal targeting or resistant biology</td>
             </tr>
             <tr>
-                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Clinical Prognosis</td>
-                <td style="padding:12px 18px;">Frequently followed by robust symptom improvement</td>
-                <td style="padding:12px 18px;">Requires drug discontinuation or dose change</td>
-                <td style="padding:12px 18px;">Requires alternative modalities (Spravato, psychotherapy)</td>
+                <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Clinical Outlook</td>
+                <td style="padding:12px 18px;">Often followed by steady mood lift</td>
+                <td style="padding:12px 18px;">Requires tapering or switching meds</td>
+                <td style="padding:12px 18px;">Pivot to Spravato® or multimodal care</td>
             </tr>
         </tbody>
     </table>
@@ -142,7 +138,7 @@ $content = <<<'HTML'
     </p>
     <p class="text-sm sm:text-base mb-6 max-w-xl mx-auto leading-relaxed"
        style="color: rgba(255,255,255,0.85); font-family: var(--font-sans);">
-        Avoid the hassle of long hold times. Our billing team will verify your benefits, explain your copay, and submit your prior authorization paperwork directly.
+        Our NJ billing team checks your benefits upfront, explains copays, and submits prior authorization paperwork directly for care in Edison and Kendall Park.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
         <a href="/insurance"
@@ -158,15 +154,15 @@ $content = <<<'HTML'
         </a>
     </div>
     <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs" style="color: rgba(255,255,255,0.6);">
-        <span>✓ In-Network with Major Insurers</span>
+        <span>✓ In-Network With Major Insurers</span>
         <span>✓ Free Benefits Check</span>
         <span>✓ Prior Authorization Handled</span>
     </div>
 </div>
 
-<h2 id="how-dr-amin-manages-and-prevents-the-dip">How Dr. Ritesh Amin Safely Manages and Prevents the TMS Dip</h2>
+<h2 id="tms-side-effects">TMS Side Effects: What You Should Know</h2>
 <p>
-    At our Edison, NJ practice, patient safety and comfort are foundational. If a patient experiences emotional fluctuations, Dr. Amin implements precise clinical adjustments:
+    Most patients complete every visit comfortably, and side effects are localized and mild:
 </p>
 <ul>
     <li><strong>Motor Threshold Recalibration:</strong> The resting motor threshold (rMT) is reassessed to ensure stimulation intensity remains therapeutic without overwhelming neural circuits.</li>
@@ -175,43 +171,22 @@ $content = <<<'HTML'
     <li><strong>Cognitive Support and Reassurance:</strong> Understanding that the dip is a predictable, temporary sign of brain plasticity eliminates fear and discourages premature discontinuation.</li>
 </ul>
 
-<h2 id="does-tms-cause-long-term-side-effects">Does TMS Cause Long-Term or Permanent Adverse Effects?</h2>
+<h2 id="when-you-should-be-concerned">When You Should Be Concerned</h2>
 <p>
-    A common underlying fear behind <strong>can TMS therapy make depression worse</strong> is whether magnetic stimulation causes lasting harm. Decades of clinical research provide clear reassurance:
+    While a 3-to-7 day emotional dip is expected for some patients, contact your psychiatrist promptly rather than waiting—or quitting abruptly—if you notice warning signs:
 </p>
 <ul>
-    <li><strong>No Memory Loss:</strong> Unlike ECT, TMS causes zero impairment to short-term or retrograde memory. Review our in-depth analysis on <a href="/blog/does-tms-cause-memory-loss">does TMS cause memory loss</a>.</li>
-    <li><strong>No Systemic Drug Side Effects:</strong> TMS produces no weight gain, sexual dysfunction, gastrointestinal upset, dry mouth, or emotional blunting.</li>
-    <li><strong>Zero Cognitive Decline:</strong> Patients show significant improvements in executive functioning and mental processing speed as depressive brain fog clears.</li>
-    <li><strong>Lasting Remission:</strong> Over 60% to 70% of TMS responders maintain their remission for 12 to 24 months. Learn more in <a href="/blog/how-long-does-tms-therapy-last">how long does TMS therapy last</a>.</li>
+    <li><strong>Symptom Decline Lasting Beyond 7–10 Days:</strong> Persistent or steadily escalating depression rather than stabilization needs parameter review.</li>
+    <li><strong>Insomnia, Racing Thoughts, or Hypomania:</strong> Sleepless energy, impulsivity, or excessive agitation warrants immediate evaluation for bipolar switching.</li>
+    <li><strong>New or Worsening Suicidal Thoughts:</strong> Seek immediate psychiatric help—or call/text 988 in an emergency—if despair feels unsafe.</li>
 </ul>
-
-<h2 id="what-to-do-if-you-feel-worse">What Should You Do If You Feel Worse During TMS Therapy?</h2>
 <p>
-    If you notice a sudden dip in mood or fatigue during your TMS course, follow these clinical recommendations:
+    <strong>How Dr. Ritesh Amin Responds:</strong> Never stop mid-course without speaking with your care team. At our <a href="/areas-we-serve/tms-therapy-edison-nj">Edison (35-37 Progress St)</a> and <a href="/areas-we-serve/tms-therapy-kendall-park-nj">Kendall Park (3086 NJ-27 #10)</a> offices, Dr. Amin can recalibrate your resting motor threshold, taper stimulation power briefly, or pair calming 1 Hz right-sided protocols (<a href="/blog/does-tms-help-with-anxiety">TMS for anxiety</a>) to keep recovery comfortable and on track.
 </p>
-<ol>
-    <li><strong>Communicate Promptly:</strong> Inform your physician immediately. We track your progress daily and can tailor parameters to ease your transition.</li>
-    <li><strong>Do Not Abruptly Quit:</strong> The dip usually precedes major clinical improvement. Discontinuing treatment mid-course leaves circuits partially stimulated without consolidating recovery.</li>
-    <li><strong>Maintain Medication Regimens:</strong> Keep your medications steady unless directed otherwise by your psychiatrist.</li>
-    <li><strong>Prioritize Restorative Sleep and Hydration:</strong> Neural repair requires energy. Ensure 7 to 9 hours of quality sleep and avoid alcohol.</li>
-    <li><strong>Engage in Gentle Somatic Grounding:</strong> Incorporate short daily walks and deep breathing to soothe your nervous system as your brain rewires.</li>
-</ol>
-
-<h2 id="why-choose-dr-amin-edison">Compassionate, Precision TMS Therapy with Dr. Ritesh Amin in Edison, NJ</h2>
-<p>
-    Achieving sustained recovery from depression requires specialized psychiatric and neurological insight. As a board-certified physician in both psychiatry and neurology, <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> provides comprehensive, attentive medical oversight throughout your therapeutic journey:
-</p>
-<ul>
-    <li><strong>Advanced Magstim Technology:</strong> Pinpoint cortical targeting ensures maximum comfort, safety, and clinical efficacy.</li>
-    <li><strong>Daily Physician Oversight:</strong> Dr. Amin personally monitors your symptom trajectory, motor thresholds, and clinical response at our Edison clinic.</li>
-    <li><strong>Comprehensive Mental Health Support:</strong> We evaluate sleep patterns, nutritional health, neurological indicators, and medication compatibility to craft a complete recovery plan.</li>
-    <li><strong>Broad Insurance Coverage:</strong> Our practice is in-network with Medicare, Horizon Blue Cross Blue Shield of New Jersey, Aetna, Cigna, and UnitedHealthcare. Learn more in our guide on <a href="/blog/is-tms-therapy-covered-by-insurance">is TMS therapy covered by insurance</a>. For an experienced <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a>, contact our clinic today.</li>
-</ul>
 
 <h2 id="conclusion">Conclusion: Can TMS Therapy Make Depression Worse?</h2>
 <p>
-    <strong>No, TMS therapy does not cause permanent or long-term worsening of depression.</strong> While a temporary "TMS dip" occurs in a minority of patients between weeks 2 and 4, this transient phase is a predictable reflection of neuroplastic synaptic remodeling, not clinical failure. With experienced psychiatric oversight from Dr. Ritesh Amin, protocol adjustments, and steady treatment completion, the dip quickly resolves, paving the way for durable, long-term emotional clarity, energy, and joy.
+    <strong>No—TMS does not permanently worsen depression.</strong> A brief mid-treatment dip is typically a temporary phase of active brain rewiring that resolves quickly with attentive psychiatric adjustments. Accepted by Medicare, Horizon BCBS of NJ, Aetna, Cigna, and UnitedHealthcare (<a href="/blog/is-tms-therapy-covered-by-insurance">TMS insurance coverage</a>), <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> welcomes patients seeking a <a href="/psychiatrist-near-me-edison-nj">psychiatrist near Edison, NJ</a> or Kendall Park—call <a href="tel:+17323791797">(732) 379-1797</a> or <a href="/contact">book online</a>.
 </p>
 
 <h2 id="faqs">Frequently Asked Questions About TMS and Depression Fluctuations</h2>
@@ -277,11 +252,11 @@ $article_schema = [
         'height' => 576
     ],
     'datePublished'    => '2026-11-19T08:00:00-05:00',
-    'dateModified'     => '2026-11-19T08:00:00-05:00',
+    'dateModified'     => '2026-12-08T08:00:00-05:00',
     'inLanguage'       => 'en-US',
     'articleSection'   => $category,
-    'keywords'         => 'can tms therapy make depression worse, TMS dip, the TMS dip depression, can TMS cause depression relapse, feeling worse after TMS session, temporary worsening of depression during TMS, TMS therapy side effects, TMS therapy Edison NJ',
-    'wordCount'        => 1753,
+    'keywords'         => 'can tms therapy make depression worse, what is tms therapy, how tms treats depression, TMS dip, TMS side effects, TMS therapy Edison NJ',
+    'wordCount'        => 1352,
     'about'            => [
         '@type'  => 'MedicalTherapy',
         'name'   => 'Transcranial magnetic stimulation',
@@ -739,7 +714,7 @@ include dirname(__DIR__) . '/header.php';
                     <div class="flex-1 text-center sm:text-left">
                         <p class="font-bold text-lg mb-1" style="color:var(--color-midnight);font-family:var(--font-sans);"><a href="/dr-ritesh-amin" class="text-midnight hover:text-gold transition-colors">Dr. Ritesh Amin, MD</a></p>
                         <p class="text-sm leading-relaxed mb-3" style="color:var(--color-text-light);">
-                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood disorders in Edison, NJ.
+                            <a href="/dr-ritesh-amin" class="font-medium text-midnight hover:underline">Dr. Ritesh Amin</a> is a Board-Certified Psychiatrist and Neurologist specializing in clinical neuromodulation, Transcranial Magnetic Stimulation (TMS), and treatment-resistant mood disorders in Edison and Kendall Park, NJ.
                         </p>
                         <a href="/dr-ritesh-amin" class="text-xs font-semibold tracking-wide inline-flex items-center gap-1" style="color:var(--color-gold);">About Dr. Amin →</a>
                     </div>
@@ -754,7 +729,7 @@ include dirname(__DIR__) . '/header.php';
     <div class="max-w-3xl mx-auto text-center">
         <div class="post-rule mx-auto mb-6"></div>
         <h2 class="font-serif text-3xl font-bold text-white mb-4" style="font-family:var(--font-serif);word-break:break-word;">Reclaim Mental Wellness with Safe, Proven TMS Therapy</h2>
-        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an individualized psychiatric and neurological consultation with Dr. Ritesh Amin in Edison, NJ. We will assess your symptoms, verify your insurance benefits, and guide you safely toward lasting emotional freedom.</p>
+        <p class="mb-8" style="color:rgba(255,255,255,.6);">Schedule an individualized psychiatric and neurological consultation with Dr. Ritesh Amin in Edison or Kendall Park, NJ. We will assess your symptoms, verify your insurance benefits, and guide you safely toward lasting emotional freedom.</p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="/contact" class="inline-flex px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-white transition-all hover:-translate-y-0.5 hover:shadow-lg" style="background:var(--color-gold);font-family:var(--font-sans);">
                 Book Your Consultation
