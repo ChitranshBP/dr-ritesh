@@ -11,6 +11,17 @@
 
 $posts = [
     // <!-- BLOG-SCHEDULER:CARDS -->
+/* data-post-slug="holiday-blues-vs-depression" */
+    [
+        'title' => 'Holiday Blues or Depression? How to Tell the Difference',
+        'date' => '2026-12-10',
+        'category' => 'Depression & Mood',
+        'excerpt' => 'Feeling flat during the holidays is common. Learn how holiday blues differ from depression, what helps, and when to talk to a psychiatrist before January.',
+        'image' => '/assets/images/blog-can-depression-cause-weight-loss.jpg',
+        'slug' => 'holiday-blues-vs-depression',
+        'read_time' => 6,
+        'featured' => true,
+    ],
     [
         'title' => 'Can Depression Cause Weight Loss? The Connection',
         'date' => '2026-11-24',
