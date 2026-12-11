@@ -273,7 +273,7 @@ foreach ($schemas as $schema) {
 
 // Inject into HTML and close body
 $html_content .= $schema_html;
-$html_content .= "\n<script src='https://mykohi.com/site-capture.js' data-token='cmwmlsrcz001tojgq8ij9nj43' data-forms='off' async></script><!-- bp-site-capture -->\n</body>\n";
+$html_content .= "\n<script src='https://mykohi.com/site-capture.js' data-token='cmwmlsrcz001tojgq8ij9nj43' data-forms='direct' data-cc='1' async></script><!-- bp-site-capture -->\n</body>\n";
 echo $html_content;
 ?>
 </html>
