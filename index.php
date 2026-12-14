@@ -71,17 +71,18 @@ $extra_css = '
 
         /* Tablet & mobile — stacked layout */
         @media (max-width: 991px) {
-            .hero { padding-top: 7rem !important; height: auto !important; min-height: 0 !important; }
+            .hero { padding-top: 5.75rem !important; height: auto !important; min-height: 0 !important; }
             .hero-split { min-height: 0 !important; }
-            .hero-left { align-items: flex-start !important; padding-top: 1rem !important; }
-            .hero-title { font-size: clamp(1.85rem, 4.2vw + 0.5rem, 2.6rem) !important; }
+            .hero-left { align-items: flex-start !important; padding-top: 1.25rem !important; padding-bottom: 2.25rem !important; }
+            .hero-right { display: none !important; }
+            .hero-title { font-size: clamp(1.75rem, 5vw + 0.4rem, 2.5rem) !important; }
         }
 
         /* Phone */
         @media (max-width: 600px) {
-            .hero { padding-top: 6.5rem !important; }
-            .hero-title { font-size: clamp(1.6rem, 5vw + 0.5rem, 2.1rem) !important; line-height: 1.15 !important; }
-            .hero-subtitle { font-size: clamp(0.88rem, 1vw + 0.7rem, 0.98rem) !important; line-height: 1.65 !important; }
+            .hero { padding-top: 5.25rem !important; }
+            .hero-title { font-size: clamp(1.55rem, 5.4vw + 0.4rem, 2.05rem) !important; line-height: 1.15 !important; }
+            .hero-subtitle { font-size: clamp(0.9rem, 1vw + 0.7rem, 0.98rem) !important; line-height: 1.65 !important; }
         }
 
         /* Small phone */
@@ -97,17 +98,26 @@ include 'header.php';
 <!-- Hero Section -->
 <header class="hero" id="hero">
     <div class="hero-bg">
-        <video class="hero-bg-video" autoplay muted loop playsinline preload="none"
-            poster="assets/images/tms-room-magstim.jpg">
-            <source src="assets/hero-video/ritesh-bg-video.mp4" type="video/mp4">
-        </video>
+        <img src="assets/images/tms-room-magstim.jpg" alt="" aria-hidden="true" class="hero-bg-video" fetchpriority="high" decoding="async">
+        <video class="hero-bg-video" autoplay muted loop playsinline preload="none" poster="assets/images/tms-room-magstim.jpg" aria-hidden="true"></video>
         <script>
             (function () {
-                var v = document.querySelector('.hero-bg-video');
+                var v = document.querySelector('video.hero-bg-video');
                 if (!v) return;
-                if ((window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData)) {
-                    v.removeAttribute('autoplay');
-                    v.pause();
+                var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                var saveData = navigator.connection && navigator.connection.saveData;
+                if (window.innerWidth >= 992 && !reduced && !saveData) {
+                    var loadVid = function () {
+                        var s = document.createElement('source');
+                        s.src = 'assets/hero-video/ritesh-bg-video.mp4';
+                        s.type = 'video/mp4';
+                        v.appendChild(s);
+                        v.load();
+                        var p = v.play();
+                        if (p && p.catch) p.catch(function(){});
+                    };
+                    if ('requestIdleCallback' in window) requestIdleCallback(loadVid, { timeout: 1500 });
+                    else setTimeout(loadVid, 400);
                 }
             })();
         </script>

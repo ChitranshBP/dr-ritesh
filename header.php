@@ -31,7 +31,25 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
 <html lang="en">
 
 <head>
-    <script src="/js/consent.js?v=20261208"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= htmlspecialchars($page_title)?></title>
+    <meta name="description" content="<?= htmlspecialchars($page_desc)?>">
+    <link rel="canonical" href="<?= htmlspecialchars($canonical_url)?>">
+    <?php if (!empty($noindex)): ?>
+    <meta name="robots" content="noindex, follow">
+    <?php else: ?>
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <?php endif; ?>
+    <meta name="google-site-verification" content="9HecL4ym_tUaWhSbVauZyiMzwAtQX-ZT_fxwIyscC6k">
+
+    <!-- Early Resource Hints & Preloads -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preload" as="style" href="/css/styles.css?v=20261214">
+
+    <script src="/js/consent.js?v=20261214"></script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -64,18 +82,6 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($page_title)?></title>
-    <meta name="description" content="<?= htmlspecialchars($page_desc)?>">
-    <link rel="canonical" href="<?= htmlspecialchars($canonical_url)?>">
-    <?php if (!empty($noindex)): ?>
-    <meta name="robots" content="noindex, follow">
-    <?php else: ?>
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <?php endif; ?>
-    <meta name="google-site-verification" content="9HecL4ym_tUaWhSbVauZyiMzwAtQX-ZT_fxwIyscC6k">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:locale" content="en_US">
@@ -261,19 +267,21 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     </script>
     <?php endif; ?>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts (Non-Render-Blocking) -->
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet">
+    </noscript>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/assets/Dr.-Ritesh-Amin-favicon.png">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=20261208">
+    <link rel="stylesheet" href="/css/styles.css?v=20261214">
 
     <!-- Tailwind CSS Play CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -324,21 +332,19 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     <nav class="navbar" id="navbar">
         <script>
         (function(){
+            var ticking = false;
             function syncNav(){
+                ticking = false;
                 var nb = document.getElementById('navbar');
                 if (!nb) return;
-                var st = window.scrollY || window.pageYOffset || (document.scrollingElement ? document.scrollingElement.scrollTop : 0) || document.documentElement.scrollTop || document.body.scrollTop || 0;
-                if (st > 15) {
-                    nb.classList.add('scrolled');
-                } else {
-                    nb.classList.remove('scrolled');
-                }
+                var st = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+                if (st > 15) nb.classList.add('scrolled');
+                else nb.classList.remove('scrolled');
             }
-            window.addEventListener('scroll', syncNav, {passive:true, capture:true});
-            document.addEventListener('scroll', syncNav, {passive:true, capture:true});
-            window.addEventListener('resize', syncNav, {passive:true});
+            window.addEventListener('scroll', function(){
+                if (!ticking) { ticking = true; window.requestAnimationFrame(syncNav); }
+            }, {passive:true});
             document.addEventListener('DOMContentLoaded', syncNav);
-            setInterval(syncNav, 150);
             syncNav();
         })();
         </script>

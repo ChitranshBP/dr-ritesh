@@ -3,41 +3,59 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Sticky Navbar
     const navbar = document.getElementById('navbar');
-    
-    const checkScroll = () => {
-        const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
-        if (scrollTop > 15) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
+    const stickyBar = document.getElementById('mobileStickyCta');
+    const stickyBookBtn = document.getElementById('mobileStickyBookBtn');
+    if (stickyBookBtn && !document.getElementById('consultation-form')) {
+        stickyBookBtn.setAttribute('href', '/contact');
+    }
+
+    // 1. Batched rAF Scroll Handler (Navbar + Mobile Sticky Bar)
+    let scrollTicking = false;
+    const handleScroll = () => {
+        scrollTicking = false;
+        const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+        if (navbar) {
+            if (scrollTop > 15) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        }
+        if (stickyBar) {
+            if (scrollTop > 260) stickyBar.classList.add('is-visible');
+            else stickyBar.classList.remove('is-visible');
         }
     };
+    handleScroll();
+    window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+            scrollTicking = true;
+            window.requestAnimationFrame(handleScroll);
+        }
+    }, { passive: true });
 
-    checkScroll();
-    window.addEventListener('scroll', checkScroll, { passive: true });
-
-    // 2. Scroll Reveal Animations
+    // 2. Scroll Reveal Animations via IntersectionObserver (zero scroll layout thrash)
     const revealElements = document.querySelectorAll('.reveal');
-    
-    const revealOnScroll = () => {
-        const windowHeight = window.innerHeight;
-        const revealPoint = 100;
-        
-        revealElements.forEach((el) => {
-            const elementTop = el.getBoundingClientRect().top;
-            if (elementTop < windowHeight - revealPoint) {
-                el.classList.add('active');
-            }
-        });
-    };
-    
-    // Initial check
-    revealOnScroll();
-    
-    // Check on scroll
-    window.addEventListener('scroll', revealOnScroll);
+    if ('IntersectionObserver' in window && revealElements.length) {
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -60px 0px', threshold: 0.01 });
+        revealElements.forEach((el) => revealObserver.observe(el));
+    } else {
+        revealElements.forEach((el) => el.classList.add('active'));
+    }
+
+    // 2b. Mobile Responsive Table Wrapper (prevents horizontal overflow on wide tables)
+    document.querySelectorAll('table').forEach((tbl) => {
+        if (tbl.closest('.table-responsive, .overflow-x-auto')) return;
+        const wrapper = document.createElement('div');
+        wrapper.className = 'table-responsive';
+        tbl.parentNode.insertBefore(wrapper, tbl);
+        wrapper.appendChild(tbl);
+    });
 
     // 3. Smooth Scrolling for Anchor Links (global coverage for all CTAs)
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -63,24 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 3b. Mobile Sticky Conversion Bar
-    const stickyBar = document.getElementById('mobileStickyCta');
-    const stickyBookBtn = document.getElementById('mobileStickyBookBtn');
-    if (stickyBar) {
-        if (stickyBookBtn && !document.getElementById('consultation-form')) {
-            stickyBookBtn.setAttribute('href', '/contact.php');
-        }
-        const toggleStickyBar = () => {
-            const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
-            if (scrollTop > 260) {
-                stickyBar.classList.add('is-visible');
-            } else {
-                stickyBar.classList.remove('is-visible');
-            }
-        };
-        toggleStickyBar();
-        window.addEventListener('scroll', toggleStickyBar, { passive: true });
-    }
+    // 3b. Mobile Sticky Conversion Bar handled inside rAF handleScroll above
 
     // 3c. GTM / GA4 / Meta Conversion & Engagement Tracking (respects Consent Mode v2)
     const pushTrackEvent = (eventName, params) => {

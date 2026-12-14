@@ -206,7 +206,7 @@
 </div>
 
 <!-- Scripts -->
-<script src="/js/main.js"></script>
+<script src="/js/main.js?v=20261214" defer></script>
 <?php
 $html_content = ob_get_clean();
 

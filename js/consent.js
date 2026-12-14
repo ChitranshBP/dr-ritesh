@@ -118,6 +118,7 @@
     '.kt-cc-gpc{font-size:12.5px;color:#6b7280;margin:-6px 0 12px}' +
     '.kt-cc-pc{position:fixed;left:12px;bottom:12px;z-index:2147482999;background:rgba(255,255,255,.92);color:#256fa8;' +
     'border:1px solid #e5e7eb;border-radius:999px;padding:5px 12px;font:12px/1.4 system-ui,sans-serif;cursor:pointer}' +
+    '@media (max-width:767px){.kt-cc-pc{bottom:78px;left:10px;font-size:11px;padding:4px 10px}}' +
     // Phones: a compact bar pinned to the bottom edge so it doesn't cover the hero's booking button.
     '@media (max-width:640px){.kt-cc{left:0;right:0;bottom:0;max-width:none;border-radius:14px 14px 0 0;border-width:1px 0 0;' +
     'padding:10px 14px calc(10px + env(safe-area-inset-bottom));font-size:12px;line-height:1.4}' +
