@@ -136,6 +136,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -181,7 +182,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · Kendall Park, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Parkinson\'s Symptoms in Kendall Park, NJ';
-$ai_summary_answer = 'Patients in <strong>Kendall Park, NJ</strong> can receive <strong>TMS for Parkinson\'s Symptoms in Kendall Park, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Parkinson\\';
+$ai_summary_answer = 'Patients in <strong>Kendall Park, NJ</strong> can receive <strong>TMS for Parkinson\'s Symptoms in Kendall Park, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. Physician-evaluated, investigational TMS support for Parkinson\'s Symptoms alongside standard neurological care (rTMS is FDA-cleared for MDD and OCD).';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Parkinson\'s Symptoms in Kendall Park, NJ',
     'Kendall Park Office' => '3086 NJ-27 #10, Kendall Park, NJ 08824',
@@ -189,6 +190,7 @@ $ai_summary_facts = [
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>

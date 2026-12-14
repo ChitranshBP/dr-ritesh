@@ -70,6 +70,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 include __DIR__ . '/../_locations-tab.php';
 ?>
@@ -367,7 +368,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <p>For individuals in Lawrence Township seeking a specialized psychiatric approach, Dr. Amin offers unparalleled expertise in Treatment-Resistant Depression. His patient-first philosophy means that your treatment plan is constantly monitored and adapted to ensure you achieve the best possible clinical outcomes.</p>
                     <p>With extensive clinical experience, Dr. Amin is dedicated to providing compassionate, evidence-based care to patients in Lawrence Township and throughout central New Jersey. His personal philosophy centers around treating the whole person, not just the symptoms, ensuring each patient receives a tailored approach to their mental wellness.</p>
                     <ul class="credentials-list">
-                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Top Tier Education and Medical Training</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Diplomate, American Board of Psychiatry and Neurology (ABPN)</li>
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board Certified by the ABPN</li>
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Specialized expertise in Neuromodulation</li>
                     </ul>

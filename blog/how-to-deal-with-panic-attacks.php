@@ -170,7 +170,7 @@ $content = <<<'HTML'
     <li><strong>Restores Neural Connectivity:</strong> Strengthens synaptic connections between regulatory brain centers and fear centers.</li>
     <li><strong>Reduces Amygdala Reactivity:</strong> Calms the hyper-excitable panic alarm loop.</li>
     <li><strong>Promotes Neuroplasticity:</strong> Encourages the brain to build healthier, more resilient neural pathways.</li>
-    <li><strong>Zero Systemic Side Effects:</strong> Does not enter the bloodstream, eliminating drug interactions, nausea, sexual dysfunction, or sedation.</li>
+    <li><strong>Non-Systemic Localized Profile:</strong> Does not enter the bloodstream, eliminating drug interactions, nausea, sexual dysfunction, or sedation.</li>
 </ul>
 <p>
     At our clinical practice led by <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> in Edison, NJ, patients undergoing TMS for panic and anxiety frequently report a dramatic decline in panic attack frequency, reduced physical tension, and a newfound sense of calm.
@@ -730,7 +730,7 @@ include dirname(__DIR__) . '/header.php';
                             </button>
                             <div class="post-faq-body">
                                 <div class="post-faq-answer">
-                                    <p>TMS therapy delivers targeted magnetic pulses to regulate hyperactive fear pathways in the prefrontal cortex and amygdala, retraining brain circuits to reduce panic frequency and anxiety without systemic medication side effects.</p>
+                                    <p>TMS therapy delivers targeted magnetic pulses to regulate hyperactive fear pathways in the prefrontal cortex and amygdala, retraining brain circuits to reduce panic frequency and anxiety without oral-medication systemic side effects.</p>
                                 </div>
                             </div>
                         </div>
@@ -937,7 +937,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
       "name": "How does TMS therapy help with panic attacks and panic disorder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TMS therapy delivers targeted magnetic pulses to regulate hyperactive fear pathways in the prefrontal cortex and amygdala, retraining brain circuits to reduce panic frequency and anxiety without systemic medication side effects."
+        "text": "TMS therapy delivers targeted magnetic pulses to regulate hyperactive fear pathways in the prefrontal cortex and amygdala, retraining brain circuits to reduce panic frequency and anxiety without oral-medication systemic side effects."
       }
     },
     {

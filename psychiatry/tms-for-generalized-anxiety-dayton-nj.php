@@ -116,6 +116,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -169,6 +170,7 @@ $ai_summary_facts = [
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'FDA-cleared for anxious depression; standalone GAD protocol is off-label',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>

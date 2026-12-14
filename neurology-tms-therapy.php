@@ -12,9 +12,9 @@ $hero_image = 'assets/images/tms_neurology_hero.png'; // We will generate this n
 // Introduction Section
 $intro_title = 'Redefining Neurological Recovery';
 $intro_paragraphs = [
-    'Traditional neurological treatments often rely heavily on systemic medications that can cause widespread side effects. For many patients dealing with the aftermath of a stroke, traumatic brain injuries, or movement disorders, progress can plateau, leaving them searching for alternative solutions.',
-    '<a href="/neurology-tms-therapy" class="text-gold underline">Transcranial Magnetic Stimulation (TMS)</a> is emerging as a groundbreaking intervention in neurology. By delivering highly focused magnetic pulses to specific motor and cognitive centers of the brain, TMS directly stimulates neural pathways, encouraging the brain\'s natural ability to rewire and heal itself (neuroplasticity).',
-    '<a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> utilizes cutting-edge TMS protocols to target specialized neurological conditions. This non-invasive, outpatient therapy offers new hope for patients seeking to regain motor function, reduce neuro-inflammation, and manage chronic neurological symptoms.'
+    'Traditional neurological treatments often rely heavily on systemic medications that can cause widespread side effects. For patients experiencing persistent symptoms following a stroke, traumatic brain injury, chronic migraine, or movement conditions, clinicians are actively studying non-invasive neuromodulation options alongside standard care.',
+    '<a href="/neurology-tms-therapy" class="text-gold underline">Transcranial Magnetic Stimulation (TMS)</a> is FDA-cleared for Major Depressive Disorder, Anxious Depression, OCD, and smoking cessation, and specific single-pulse devices carry FDA clearance for migraine with aura. Other neurological TMS applications are investigational or off-label and are evaluated individually on a clinical-evidence basis.',
+    '<a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> reviews each patient\'s neurological history, imaging, and concurrent medications to determine whether an FDA-cleared or evidence-informed adjunctive protocol is appropriate alongside physical, occupational, or neurological rehabilitation.'
 ];
 $intro_image = 'assets/images/tms_neurology_intro.png';
 
@@ -28,8 +28,8 @@ $benefits = [
     ],
     [
         'icon' => '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
-        'title' => 'Non-Invasive & Drug-Free',
-        'desc' => 'A highly targeted approach that avoids the systemic side effects common with high-dose neurological medications.'
+        'title' => 'Non-Invasive & Localized',
+        'desc' => 'A targeted outpatient brain-stimulation approach without whole-body oral drug effects like systemic sedation; mild temporary scalp tenderness or headache may occur.'
     ],
     [
         'icon' => '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
@@ -81,6 +81,13 @@ $faqs = [
         'answer' => 'The first step is a comprehensive neurological and psychiatric evaluation with Dr. Amin. He will review your medical records, imaging, and symptoms to design a customized neuromodulation protocol for your specific condition.'
     ],
 
+];
+
+// Clinical Sources
+$page_sources = [
+    'https://www.ninds.nih.gov/' => 'National Institute of Neurological Disorders and Stroke (NINDS) — Neurological Disorders & Clinical Research',
+    'https://www.fda.gov/medical-devices' => 'U.S. Food & Drug Administration (FDA) — TMS Medical Device Clearances',
+    'https://pubmed.ncbi.nlm.nih.gov/?term=repetitive+transcranial+magnetic+stimulation+neurology+evidence+guidelines' => 'PubMed — Evidence-Based Guidelines on the Therapeutic Use of Repetitive TMS (Lefaucheur et al., Clinical Neurophysiology)'
 ];
 
 // Include the master service template

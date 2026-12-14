@@ -157,7 +157,7 @@ $content = <<<'HTML'
     </div>
 </div>
 
-<h2 id="how-tms-therapy-restores-appetite-and-vitality">How TMS Therapy Restores Natural Appetite Without Systemic Side Effects</h2>
+<h2 id="how-tms-therapy-restores-appetite-and-vitality">How TMS Therapy Restores Natural Appetite without oral-medication systemic side effects</h2>
 <p>
     Many oral antidepressants carry tricky nutritional trade-offs—bupropion or early SSRIs can suppress appetite further, while sedating alternatives like mirtazapine may trigger daytime grogginess. For patients seeking relief without gastrointestinal side effects, FDA-cleared <a href="/psychiatry/tms-for-major-depression">Transcranial Magnetic Stimulation (TMS)</a> stimulates the Left Dorsolateral Prefrontal Cortex (L-DLPFC) directly:
 </p>

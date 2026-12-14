@@ -76,12 +76,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/neurology/tms-for-migraine#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-migraine",
       "name": "TMS for Chronic Migraines in Edison, NJ | Dr. Ritesh Amin",
-      "description": "FDA-cleared TMS therapy for chronic migraines at 35-37 Progress St in Edison, NJ. Preventative, drug-free migraine relief. Call (732) 379-1797.",
+      "description": "Targeted TMS neuromodulation for chronic migraines (single-pulse TMS is FDA-cleared for migraine with aura; preventive rTMS is physician-evaluated) at 35-37 Progress St in Edison, NJ. Preventative, drug-free migraine relief. Call (732) 379-1797.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Chronic Migraines in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "FDA-cleared TMS therapy for chronic migraines at 35-37 Progress St in Edison, NJ. Preventative, drug-free migraine relief. Call (732) 379-1797.",
+        "description": "Targeted TMS neuromodulation for chronic migraines (single-pulse TMS is FDA-cleared for migraine with aura; preventive rTMS is physician-evaluated) at 35-37 Progress St in Edison, NJ. Preventative, drug-free migraine relief. Call (732) 379-1797.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -162,7 +162,7 @@ include __DIR__ . '/../header.php';
                 </h1>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed">
-                    Break the cycle of chronic pain with FDA-cleared neuromodulation. A preventative, non-medication approach designed to significantly reduce the frequency and severity of migraine attacks.
+                    Targeted neuromodulation for chronic migraine management (single-pulse TMS is FDA-cleared for migraine with aura; preventive rTMS is evaluated individually). A preventative, non-medication approach designed to significantly reduce the frequency and severity of migraine attacks.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-10">
                     <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
@@ -180,7 +180,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for Migraine</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Non-Med</div><div class="bi-stat-label">Drug-Free Prevention</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Quick</div><div class="bi-stat-label">Fast Outpatient Sessions</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -188,7 +188,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Chronic Migraines in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Chronic Migraines in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. FDA-cleared TMS therapy for chronic migraines in Edison, NJ. A preventative, non-medication approach to reduce the frequency and severity of migraine attacks.';
+$ai_summary_answer = '<strong>TMS for Chronic Migraines in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Targeted TMS neuromodulation for chronic migraines (single-pulse TMS is FDA-cleared for migraine with aura; preventive rTMS is physician-evaluated) in Edison, NJ. A preventative, non-medication approach to reduce the frequency and severity of migraine attacks.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Chronic Migraines in Edison, NJ',
     'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
@@ -197,6 +197,7 @@ $ai_summary_facts = [
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'sTMS FDA-cleared for acute migraine with aura; preventive rTMS off-label',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>

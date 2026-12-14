@@ -160,7 +160,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">Non-Inv</div><div class="bi-stat-label">Non-Invasive Therapy</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">CNS</div><div class="bi-stat-label">Central Nervous System</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Vasc</div><div class="bi-stat-label">Vascular Symptom Relief</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -171,6 +171,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Fibromuscular Dysplasia (FM
 $ai_summary_answer = '<strong>TMS for Fibromuscular Dysplasia (FMD) in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Fibromuscular Dysplasia (FMD) symptoms including chronic headaches, neck pain, and cognitive difficulties in Edison, NJ.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Fibromuscular Dysplasia (FMD) in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

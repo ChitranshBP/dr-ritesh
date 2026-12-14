@@ -180,7 +180,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">2+</div><div class="bi-stat-label">Meds Failed</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared for TRD</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">30%</div><div class="bi-stat-label">Of MDD is TRD</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>

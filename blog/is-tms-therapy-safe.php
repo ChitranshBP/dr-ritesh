@@ -23,7 +23,7 @@ $content = <<<'HTML'
         Yes, TMS (Transcranial Magnetic Stimulation) therapy is exceptionally safe, non-invasive, and FDA-cleared for treating major depressive disorder, OCD, and anxious depression.
     </p>
     <p style="font-size: 0.95rem; color: var(--color-text); line-height: 1.7; margin: 0;">
-        Because TMS uses targeted magnetic fields to stimulate specific brain regions without circulating through the bloodstream, it causes <strong>zero systemic side effects</strong>—meaning no weight gain, no sedation, no sexual dysfunction, and no memory impairment. The most common side effect is temporary scalp discomfort during the first few sessions.
+        Because TMS uses targeted magnetic fields to stimulate specific brain regions without circulating through the bloodstream, it causes <strong>no oral-medication systemic side effects (mild temporary scalp discomfort possible)</strong>—meaning no weight gain, no sedation, no sexual dysfunction, and no memory impairment. The most common side effect is temporary scalp discomfort during the first few sessions.
     </p>
 </div>
 
@@ -355,7 +355,7 @@ $content = <<<'HTML'
     If traditional antidepressants have caused intolerable side effects or failed to alleviate your depression, you do not have to remain stuck. Transcranial Magnetic Stimulation represents a proven, FDA-cleared, non-invasive therapeutic path with one of the cleanest safety profiles in modern medicine.
 </p>
 <p>
-    With zero systemic side effects, no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-therapy-work-for-anxiety">Does TMS Help with Anxiety?</a> to learn more.
+    With no oral-medication systemic side effects (mild temporary scalp discomfort possible), no memory loss, no sedation, and zero downtime, TMS offers a transformative way to restore mood balance and reclaim your quality of life. Explore our related articles on <a href="/blog/is-tms-legitimate">Is TMS Therapy Legitimate?</a> and <a href="/blog/does-tms-therapy-work-for-anxiety">Does TMS Help with Anxiety?</a> to learn more.
 </p>
 <p>
     Contact our team at <a href="/tms-therapy-near-me">Dr. Ritesh Amin's TMS Center in Edison, NJ</a> today to discuss your treatment goals and schedule your comprehensive safety assessment.

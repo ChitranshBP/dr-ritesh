@@ -70,6 +70,7 @@ $extra_css = '
     .bihero-orb-2 { position: absolute; bottom: -35%; left: -6%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(37,111,168,0.08) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
     @media (max-width: 640px) { .bihero { padding: 8rem 0 3rem; } }
 ';
+$noindex = true;
 include __DIR__ . '/header.php';
 ?>
 
@@ -89,7 +90,7 @@ include __DIR__ . '/header.php';
                 <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-medium text-white/75">
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Medicare &amp; Commercial Insurance Accepted</span>
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Zero Systemic Side Effects</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Non-Systemic Localized Profile</span>
                 </div>
             </div>
         </div>
@@ -141,7 +142,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <h2 class="text-3xl md:text-4xl font-serif text-midnight mb-6 leading-tight">Why Patients in Old Bridge Choose Dr. Ritesh Amin</h2>
                 <div class="prose max-w-none text-slate-700 text-base md:text-lg leading-relaxed space-y-5">
                     <p>Residents of Old Bridge, NJ seeking advanced, non-invasive mental health treatment have direct access to Transcranial Magnetic Stimulation (TMS) under the expert care of Dr. Ritesh Amin. Conveniently located at our modern clinic nearby, we specialize in drug-free, evidence-based treatments for major depressive disorder, severe anxiety, and obsessive-compulsive disorder.</p>
-                    <p>Dr. Amin is an ABPN board-certified psychiatrist with extensive training in clinical neuromodulation. For patients in Old Bridge who have experienced limited success or intolerable side effects from traditional antidepressant medications, TMS provides a targeted biological alternative that directly stimulates underactive neural circuits without systemic chemical side effects.</p>
+                    <p>Dr. Amin is an ABPN board-certified psychiatrist with extensive training in clinical neuromodulation. For patients in Old Bridge who have experienced limited success or intolerable side effects from traditional antidepressant medications, TMS provides a targeted biological alternative that directly stimulates underactive neural circuits without oral-medication systemic chemical side effects.</p>
                 </div>
             </div>
         </div>

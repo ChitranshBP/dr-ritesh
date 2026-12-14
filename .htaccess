@@ -32,6 +32,7 @@ AddDefaultCharset UTF-8
     RewriteRule ^[^/]+\.js$ - [R=404,L]
     RewriteRule ^(test|output|test_output)\.html$ - [R=404,L]
     RewriteRule ^(router|service-template|apply_internal_links|header|footer|_[^/]*)(\.php)?$ - [R=404,L]
+    RewriteRule ^dist(/|$) - [R=404,L]
     RewriteRule ^blog/(blog-post-template|generate-thumbnail|generate-good-candidate-thumbnail|thumbnail-good-candidate)(\.php)?$ - [R=404,L]
 
     # Retired / duplicate URLs (301 to the page that replaced them)

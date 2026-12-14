@@ -19,7 +19,7 @@ $page_schema_json = json_encode([
             "name" => "What is TMS therapy and how does it work?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment that uses gentle magnetic pulses to stimulate underactive neural circuits in brain regions responsible for mood regulation, promoting neuroplasticity without systemic medication side effects."
+                "text" => "Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment that uses gentle magnetic pulses to stimulate underactive neural circuits in brain regions responsible for mood regulation, promoting neuroplasticity without oral-medication systemic side effects."
             ]
         ],
         [

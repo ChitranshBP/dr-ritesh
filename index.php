@@ -97,9 +97,20 @@ include 'header.php';
 <!-- Hero Section -->
 <header class="hero" id="hero">
     <div class="hero-bg">
-        <video class="hero-bg-video" autoplay muted loop playsinline>
+        <video class="hero-bg-video" autoplay muted loop playsinline preload="none"
+            poster="assets/images/tms-room-magstim.jpg">
             <source src="assets/hero-video/ritesh-bg-video.mp4" type="video/mp4">
         </video>
+        <script>
+            (function () {
+                var v = document.querySelector('.hero-bg-video');
+                if (!v) return;
+                if ((window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData)) {
+                    v.removeAttribute('autoplay');
+                    v.pause();
+                }
+            })();
+        </script>
     </div>
 
     <!-- Two-column editorial split -->
@@ -118,15 +129,13 @@ include 'header.php';
                     (function () {
                         var conditions = [
                             { label: 'Depression.', url: '/psychiatry/tms-for-major-depression' },
-                            { label: 'Anxiety.', url: '/psychiatry/tms-for-generalized-anxiety' },
+                            { label: 'Treatment-Resistant Depression.', url: '/psychiatry/tms-for-treatment-resistant-depression' },
                             { label: 'OCD.', url: '/psychiatry/tms-for-ocd' },
+                            { label: 'Anxious Depression.', url: '/tms-for-anxious-depression-nj' },
+                            { label: 'Generalized Anxiety.', url: '/psychiatry/tms-for-generalized-anxiety' },
                             { label: 'PTSD.', url: '/psychiatry/tms-for-ptsd' },
-                            { label: 'Bipolar Depression.', url: '/psychiatry/tms-for-bipolar-depression' },
-                            { label: 'ADHD.', url: '/psychiatry/tms-for-adhd' },
                             { label: 'Panic Disorder.', url: '/psychiatry/tms-for-panic-disorder' },
-                                                        { label: 'Chronic Migraine.', url: '/neurology/tms-for-migraine' },
-                            { label: 'Neuropathic Pain.', url: '/neurology/tms-for-neuropathic-pain' },
-                            { label: 'Stroke Recovery.', url: '/neurology/tms-for-stroke-recovery' },
+                            { label: 'Bipolar Depression.', url: '/psychiatry/tms-for-bipolar-depression' }
                         ];
                         var el = document.getElementById('hero-condition');
                         var idx = 0;
@@ -165,29 +174,32 @@ include 'header.php';
                     })();
                 </script>
                 <div class="hero-rule"></div>
-                <p class="hero-subtitle">FDA-approved, non-invasive brain stimulation therapy tailored by Dr. Ritesh
-                    Amin for treatment-resistant depression, anxiety, and complex psychiatric conditions.</p>
+                <p class="hero-subtitle">ABPN board-certified psychiatric care featuring FDA-cleared TMS Therapy and
+                    Spravato&reg; in Edison and Kendall Park, NJ for depression, OCD, and anxiety.</p>
                 <div class="hero-actions flex flex-wrap gap-4">
                     <a href="#consultation-form" class="btn btn-primary">Verify Insurance &amp; Book TMS</a>
                     <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base">
-                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
                         <span>Call (732) 379-1797</span>
                     </a>
                 </div>
                 <div class="hero-stats">
                     <div class="hero-stat">
-                        <span class="hero-stat-num">500<span class="hero-stat-sup">+</span></span>
-                        <span class="hero-stat-lbl">Patients Treated</span>
-                    </div>
-                    <div class="hero-stat-div"></div>
-                    <div class="hero-stat">
                         <span class="hero-stat-num">15<span class="hero-stat-sup">+</span></span>
-                        <span class="hero-stat-lbl">Years Experience</span>
+                        <span class="hero-stat-lbl">Years Clinical Care</span>
                     </div>
                     <div class="hero-stat-div"></div>
                     <div class="hero-stat">
-                        <span class="hero-stat-num">4.9<span class="hero-stat-sup">★</span></span>
-                        <span class="hero-stat-lbl">Patient Rating</span>
+                        <span class="hero-stat-num">ABPN</span>
+                        <span class="hero-stat-lbl">Board-Certified MD</span>
+                    </div>
+                    <div class="hero-stat-div"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">2<span class="hero-stat-sup"> NJ</span></span>
+                        <span class="hero-stat-lbl">Clinics &amp; Telehealth</span>
                     </div>
                 </div>
             </div>
@@ -197,7 +209,8 @@ include 'header.php';
         <div class="hero-right reveal delay-1">
 
             <!-- Vertical name — editorial detail -->
-            <p class="hero-name-vert"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> &middot; MD &middot; Psychiatrist</p>
+            <p class="hero-name-vert"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> &middot; MD &middot; Psychiatrist
+            </p>
         </div>
 
     </div>
@@ -246,8 +259,9 @@ include 'header.php';
             <div class="services-track" id="servicesTrack">
                 <!-- Service Card 1 -->
                 <div class="service-card">
-                    <img src="assets/images/psychiatry_tms_therapy.webp" alt="Psychiatry TMS therapy for depression, OCD and anxiety in Edison, NJ"
-                        class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/psychiatry_tms_therapy.webp"
+                        alt="Psychiatry TMS therapy for depression, OCD and anxiety in Edison, NJ" class="service-img"
+                        width="640" height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Psychiatry</span>
                     <div class="service-content">
@@ -266,7 +280,9 @@ include 'header.php';
 
                 <!-- Service Card 2 -->
                 <div class="service-card">
-                    <img src="assets/images/neurology_tms_therapy.webp" alt="Neurology TMS therapy at Dr. Ritesh Amin's NJ clinics" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/neurology_tms_therapy.webp"
+                        alt="Neurology TMS therapy at Dr. Ritesh Amin's NJ clinics" class="service-img" width="640"
+                        height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Neuromodulation</span>
                     <div class="service-content">
@@ -285,7 +301,9 @@ include 'header.php';
 
                 <!-- Service Card 3 -->
                 <div class="service-card">
-                    <img src="assets/images/spravato_treatment.webp" alt="Spravato esketamine treatment for depression in New Jersey" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/spravato_treatment.webp"
+                        alt="Spravato esketamine treatment for depression in New Jersey" class="service-img" width="640"
+                        height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Esketamine</span>
                     <div class="service-content">
@@ -304,7 +322,9 @@ include 'header.php';
 
                 <!-- Service Card 4 -->
                 <div class="service-card">
-                    <img src="assets/images/ketamine_therapy.webp" alt="Physician-supervised ketamine therapy in Edison, NJ" class="service-img" width="640" height="640" loading="lazy">
+                    <img src="assets/images/ketamine_therapy.webp"
+                        alt="Physician-supervised ketamine therapy in Edison, NJ" class="service-img" width="640"
+                        height="640" loading="lazy">
                     <div class="service-overlay"></div>
                     <span class="service-tag">Infusion Therapy</span>
                     <div class="service-content">
@@ -321,6 +341,14 @@ include 'header.php';
                     </div>
                 </div>
             </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
         </div>
     </div>
 </section>
@@ -353,9 +381,9 @@ include 'header.php';
                 </div>
                 <div class="silo-chips">
                     <!-- Rain cloud — represents persistent low mood / emotional heaviness -->
-                    <a href="/psychiatry/tms-for-major-depression" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/psychiatry/tms-for-major-depression" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 15.25" />
                                 <line x1="8" y1="19" x2="8" y2="21" />
                                 <line x1="8" y1="13" x2="8" y2="15" />
@@ -440,9 +468,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Moon — represents mood cycling between highs and lows -->
-                    <a href="/psychiatry/tms-for-bipolar-depression" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/psychiatry/tms-for-bipolar-depression" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
                             </svg></span>Bipolar Disorder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -469,9 +497,9 @@ include 'header.php';
                 </div>
                 <div class="silo-chips">
                     <!-- Brain wave / ECG — represents neural activity disruption from TBI -->
-                    <a href="/neurology/tms-for-brain-injury-trauma" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-brain-injury-trauma" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
                             </svg></span>Traumatic Brain Injury <svg viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -479,9 +507,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- 4-way move arrows — represents motor/movement dysfunction -->
-                    <a href="/neurology/tms-for-movement-disorders" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-movement-disorders" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="5 9 2 12 5 15" />
                                 <polyline points="9 5 12 2 15 5" />
                                 <polyline points="15 19 12 22 9 19" />
@@ -506,9 +534,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Open hand — represents tremor & motor control loss -->
-                    <a href="/neurology/tms-for-parkinsons-symptoms" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-parkinsons-symptoms" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
                                 <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2" />
                                 <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8" />
@@ -519,9 +547,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- CPU chip — represents cognitive/memory processing decline -->
-                    <a href="/neurology/tms-for-alzheimers-dementia" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-alzheimers-dementia" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="9" y="9" width="6" height="6" />
                                 <path d="M15 9V7a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v2" />
                                 <path d="M9 15v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2" />
@@ -549,9 +577,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- Signal/wifi arcs — represents nerve signal disruption -->
-                    <a href="/neurology/tms-for-neuropathic-pain" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-neuropathic-pain" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M5 12.55a11 11 0 0 1 14.08 0" />
                                 <path d="M1.42 9a16 16 0 0 1 21.16 0" />
                                 <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
@@ -572,9 +600,9 @@ include 'header.php';
                             <polyline points="7 7 17 7 17 17"></polyline>
                         </svg></a>
                     <!-- DNA helix — represents genetic/hereditary neurodegenerative condition -->
-                    <a href="/neurology/tms-for-huntingtons-disease" class="condition-chip"><span
-                            class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <a href="/neurology/tms-for-huntingtons-disease" class="condition-chip"><span class="chip-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M2 15c6.667-6 13.333 0 20-6" />
                                 <path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993" />
                                 <path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993" />
@@ -601,6 +629,14 @@ include 'header.php';
                 </div>
             </div>
         </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
+        </div>
     </div>
 </section>
 
@@ -618,51 +654,67 @@ include 'header.php';
         <!-- Stats Bar -->
         <div class="trust-stats reveal delay-1">
             <div class="trust-stat">
-                <span class="trust-stat-num">500<span class="trust-stat-sym">+</span></span>
-                <span class="trust-stat-label">Patients Treated</span>
-            </div>
-            <div class="trust-stat-divider"></div>
-            <div class="trust-stat">
                 <span class="trust-stat-num">15<span class="trust-stat-sym">+</span></span>
-                <span class="trust-stat-label">Years of Excellence</span>
+                <span class="trust-stat-label">Years Clinical Care</span>
             </div>
             <div class="trust-stat-divider"></div>
             <div class="trust-stat">
-                <span class="trust-stat-num">4.9<span class="trust-stat-sym">★</span></span>
-                <span class="trust-stat-label">Average Rating</span>
+                <span class="trust-stat-num">ABPN</span>
+                <span class="trust-stat-label">Board-Certified Psychiatrist</span>
             </div>
             <div class="trust-stat-divider"></div>
             <div class="trust-stat">
                 <span class="trust-stat-num">FDA</span>
-                <span class="trust-stat-label">Approved Treatment</span>
+                <span class="trust-stat-label">Cleared TMS &amp; Spravato&reg;</span>
+            </div>
+            <div class="trust-stat-divider"></div>
+            <div class="trust-stat">
+                <span class="trust-stat-num">24<span class="trust-stat-sym">hr</span></span>
+                <span class="trust-stat-label">Insurance Check</span>
             </div>
         </div>
 
         <div class="trust-grid">
             <div class="trust-card reveal">
                 <span class="trust-card-num">01</span>
-                <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">health_and_safety</span></div>
+                <div class="trust-icon"><span class="material-icons"
+                        style="font-size:2rem; color:var(--color-gold);">health_and_safety</span></div>
                 <h3>ABPN Board-Certified Psychiatrist</h3>
-                <p>Dr. Amin is board-certified by the American Board of Psychiatry and Neurology with specialized training in neuromodulation.</p>
+                <p>Dr. Amin is board-certified by the American Board of Psychiatry and Neurology with specialized
+                    training in neuromodulation.</p>
             </div>
             <div class="trust-card reveal delay-1">
                 <span class="trust-card-num">02</span>
-                <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">bolt</span></div>
+                <div class="trust-icon"><span class="material-icons"
+                        style="font-size:2rem; color:var(--color-gold);">bolt</span></div>
                 <h3>FDA-Cleared TMS Technology</h3>
-                <p>We use the latest FDA-cleared TMS devices to ensure safe, effective, and precise brain stimulation treatments.</p>
+                <p>We use the latest FDA-cleared TMS devices to ensure safe, effective, and precise brain stimulation
+                    treatments.</p>
             </div>
             <div class="trust-card reveal delay-2">
                 <span class="trust-card-num">03</span>
-                <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">tune</span></div>
+                <div class="trust-icon"><span class="material-icons"
+                        style="font-size:2rem; color:var(--color-gold);">tune</span></div>
                 <h3>Personalized Treatment Plans</h3>
-                <p>Every treatment plan is customized based on your unique brain activity, symptoms, and health goals.</p>
+                <p>Every treatment plan is customized based on your unique brain activity, symptoms, and health goals.
+                </p>
             </div>
             <div class="trust-card reveal delay-3">
                 <span class="trust-card-num">04</span>
-                <div class="trust-icon"><span class="material-icons" style="font-size:2rem; color:var(--color-gold);">favorite_border</span></div>
+                <div class="trust-icon"><span class="material-icons"
+                        style="font-size:2rem; color:var(--color-gold);">favorite_border</span></div>
                 <h3>Dual Expertise: Psychiatry &amp; Neurology</h3>
-                <p>Dr. Amin brings a comprehensive understanding of both psychiatric and neurological conditions for integrated care.</p>
+                <p>Dr. Amin brings a comprehensive understanding of both psychiatric and neurological conditions for
+                    integrated care.</p>
             </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
         </div>
     </div>
 </section>
@@ -675,8 +727,9 @@ include 'header.php';
         <div class="about-grid">
             <div class="about-image reveal">
                 <div class="about-img-frame">
-                    <img src="/assets/images/dr-ritesh-hero.webp" alt="Dr. Ritesh Amin, MD, board-certified psychiatrist in Edison, NJ"
-                        class="portrait-img" width="1024" height="1536" loading="lazy">
+                    <img src="/assets/images/dr-ritesh-hero.webp"
+                        alt="Dr. Ritesh Amin, MD, board-certified psychiatrist in Edison, NJ" class="portrait-img"
+                        width="1024" height="1536" loading="lazy">
                 </div>
             </div>
             <div class="about-content reveal delay-1">
@@ -696,16 +749,24 @@ include 'header.php';
                 <ul class="credentials-list">
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Top Tier Education and Medical Training</li>
+                        </svg> Diplomate, American Board of Psychiatry and Neurology (ABPN)</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Board Certified by the ABPN</li>
+                        </svg> Licensed Physician (MD) &mdash; State of New Jersey</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Specialized expertise in Neuromodulation</li>
+                        </svg> Specialized Practice in TMS Neuromodulation &amp; Spravato&reg;</li>
                 </ul>
                 <a href="/contact" class="btn btn-primary mt-6">Book a Consultation</a>
             </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
         </div>
     </div>
 </section>
@@ -757,14 +818,16 @@ include 'header.php';
                     <!-- Item 3 -->
                     <div class="accordion-item">
                         <div class="accordion-header">
-                            <h3>No Systemic Side Effects</h3>
+                            <h3>Non-Systemic Therapy Profile</h3>
                             <div class="accordion-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                     <path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round"
                                         stroke-linejoin="round" />
                                 </svg></div>
                         </div>
                         <div class="accordion-body">
-                            <p>Avoids common medication issues like weight gain, drowsiness, or sexual dysfunction.</p>
+                            <p>Localized brain stimulation avoids common oral-medication effects like weight gain,
+                                sedation, or sexual dysfunction; mild temporary scalp tenderness or headache may occur
+                                early in treatment.</p>
                         </div>
                     </div>
 
@@ -788,7 +851,11 @@ include 'header.php';
 
             <!-- Right: Large Clean Image -->
             <div class="tms-image-col reveal delay-1">
-                <img src="assets/images/magstim-device-960.webp" srcset="assets/images/magstim-device-960.webp 960w, assets/images/magstim%20device.jpg 1200w" sizes="(max-width: 991px) 100vw, 50vw" alt="Magstim TMS therapy system used at Dr. Ritesh Amin's practice" class="tms-oak-image" width="1200" height="675" loading="lazy" decoding="async">
+                <img src="assets/images/magstim-device-960.webp"
+                    srcset="assets/images/magstim-device-960.webp 960w, assets/images/magstim%20device.jpg 1200w"
+                    sizes="(max-width: 991px) 100vw, 50vw"
+                    alt="Magstim TMS therapy system used at Dr. Ritesh Amin's practice" class="tms-oak-image"
+                    width="1200" height="675" loading="lazy" decoding="async">
             </div>
 
         </div>
@@ -835,6 +902,14 @@ include 'header.php';
                     patients notice changes within a few weeks.</p>
             </div>
         </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
+        </div>
     </div>
 </section>
 
@@ -851,12 +926,16 @@ include 'header.php';
         <div class="wol-videos-row reveal delay-1">
             <div class="video-thumb-card"
                 onclick="openVideoModal('https://play.gumlet.io/embed/69bba3d6554f0fb510f67044?background=false&autoplay=true&loop=false&disable_player_controls=false')">
-                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6554f0fb510f67044/thumbnail-1-0.png?format=auto" class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480" height="848" loading="lazy" decoding="async">
+                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6554f0fb510f67044/thumbnail-1-0.png?format=auto"
+                    class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480"
+                    height="848" loading="lazy" decoding="async">
                 <div class="video-thumb-overlay"></div>
             </div>
             <div class="video-thumb-card"
                 onclick="openVideoModal('https://play.gumlet.io/embed/69bba3d6baa7d9f8a4d6f9eb?background=false&autoplay=true&loop=false&disable_player_controls=false')">
-                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6baa7d9f8a4d6f9eb/thumbnail-1-0.png?format=auto" class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480" height="848" loading="lazy" decoding="async">
+                <img src="https://video.gumlet.io/6553f91b3699cbd2c01ab6a9/69bba3d6baa7d9f8a4d6f9eb/thumbnail-1-0.png?format=auto"
+                    class="video-thumb-iframe" style="object-fit:cover" alt="Patient story video thumbnail" width="480"
+                    height="848" loading="lazy" decoding="async">
                 <div class="video-thumb-overlay"></div>
             </div>
         </div>
@@ -1017,6 +1096,14 @@ include 'header.php';
                     walking and memory with TMS for his Depression. Best doctor ever."</p>
             </div>
         </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal delay-2">
+            <a href="/reviews" class="btn btn-primary py-3 px-6 text-sm">Read More Patient Stories</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820"
+                target="_blank" rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">Verify Google
+                Reviews (Edison)</a>
+            <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank"
+                rel="noopener noreferrer" class="btn-call-outline py-3 px-6 text-sm">TMS List Profile (Kendall Park)</a>
+        </div>
     </div>
 </section>
 
@@ -1061,7 +1148,7 @@ $homepage_faqs = [
     ],
     [
         'q' => 'How do I know whether TMS therapy, Spravato, or Ketamine therapy is right for me?',
-        'a' => 'Every patient begins with an in-person psychiatric evaluation with Dr. Amin. Non-invasive TMS therapy uses targeted magnetic pulses to stimulate underactive mood circuits without systemic medication side effects, while FDA-approved <a href="/what-is-spravato" class="text-gold underline hover:opacity-80">Spravato</a> (esketamine nasal spray) and <a href="/what-is-ketamine-therapy" class="text-gold underline hover:opacity-80">ketamine therapy</a> offer rapid-acting relief for severe or treatment-resistant depression. Depending on your medical history, past medications, and symptom urgency, Dr. Amin may recommend one option or a personalized plan.'
+        'a' => 'Every patient begins with an in-person psychiatric evaluation with Dr. Amin. Non-invasive TMS therapy uses targeted magnetic pulses to stimulate underactive mood circuits without oral-medication systemic oral-medication side effects, while FDA-approved <a href="/what-is-spravato" class="text-gold underline hover:opacity-80">Spravato</a> (esketamine nasal spray) and <a href="/what-is-ketamine-therapy" class="text-gold underline hover:opacity-80">ketamine therapy</a> offer rapid-acting options for treatment-resistant depression. Depending on your medical history, past medications, and symptom urgency, Dr. Amin will discuss evidence-based options and any off-label considerations.'
     ],
     [
         'q' => 'Who is a good candidate for TMS therapy, and do I have to stop my medications?',
@@ -1081,7 +1168,7 @@ $homepage_faqs = [
     ],
     [
         'q' => 'What does TMS feel like, and are there side effects?',
-        'a' => 'During a session, you will hear a clicking sound and feel a gentle tapping sensation on your scalp. Mild scalp tenderness or a brief headache can occur during the first few sessions and usually fades quickly; TMS does not cause weight gain, drowsiness, memory loss, or sexual side effects associated with many oral medications.'
+        'a' => 'During a session, you will hear a clicking sound and feel a gentle tapping sensation on your scalp. Mild scalp discomfort or a brief headache can occur during the first few sessions and usually fades quickly; unlike oral antidepressants, TMS is non-systemic and does not cause weight gain, systemic sedation, or medication-induced sexual side effects.'
     ],
     [
         'q' => 'Where are your offices located, and how do I book an appointment?',
@@ -1095,23 +1182,30 @@ $homepage_faqs = [
         <div class="section-header center reveal mb-12">
             <span class="eyebrow">Frequently Asked Questions</span>
             <h2 class="section-title">Common Questions About TMS &amp; Psychiatric Care</h2>
-            <p class="section-subtitle">Answers about candidacy, insurance verification, session timelines, and our Edison &amp; Kendall Park clinics.</p>
+            <p class="section-subtitle">Answers about candidacy, insurance verification, session timelines, and our
+                Edison &amp; Kendall Park clinics.</p>
         </div>
         <div class="bi-faq-accordion reveal delay-1 space-y-3">
             <?php foreach ($homepage_faqs as $faq_item): ?>
-            <div class="bi-faq-item bg-beige-dark border border-gold/10 rounded-2xl overflow-hidden hover:border-gold/50 transition-colors">
-                <button type="button" class="bi-faq-header w-full flex items-center justify-between p-6 text-left cursor-pointer focus:outline-none">
-                    <h3 class="text-lg font-bold text-midnight font-serif"><?php echo htmlspecialchars($faq_item['q'], ENT_QUOTES, 'UTF-8'); ?></h3>
-                    <span class="bi-faq-icon text-gold ml-4 shrink-0 transition-transform duration-300">
-                        <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    </span>
-                </button>
-                <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
-                    <div class="p-6 pt-0 text-gray-600 leading-relaxed">
-                        <?php echo $faq_item['a']; ?>
+                <div
+                    class="bi-faq-item bg-beige-dark border border-gold/10 rounded-2xl overflow-hidden hover:border-gold/50 transition-colors">
+                    <button type="button"
+                        class="bi-faq-header w-full flex items-center justify-between p-6 text-left cursor-pointer focus:outline-none">
+                        <h3 class="text-lg font-bold text-midnight font-serif">
+                            <?php echo htmlspecialchars($faq_item['q'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                        <span class="bi-faq-icon text-gold ml-4 shrink-0 transition-transform duration-300">
+                            <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 5v14M5 12h14" />
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="bi-faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out opacity-0">
+                        <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                            <?php echo $faq_item['a']; ?>
+                        </div>
                     </div>
                 </div>
-            </div>
             <?php endforeach; ?>
         </div>
     </div>
@@ -1133,7 +1227,10 @@ include __DIR__ . '/_consultation-form-partial.php';
         <div class="flex flex-wrap justify-center gap-4 mt-6">
             <a href="#consultation-form" class="btn btn-primary py-5 px-10 text-lg">Book Your TMS Consultation</a>
             <a href="tel:+17323791797" class="btn-call-solid py-5 px-10 text-lg">
-                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
                 <span>Call (732) 379-1797</span>
             </a>
         </div>

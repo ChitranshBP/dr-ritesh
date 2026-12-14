@@ -191,6 +191,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Panic Disorder in Edison, N
 $ai_summary_answer = '<strong>TMS for Panic Disorder in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy to treat Panic Disorder and severe anxiety in Edison, NJ. Regain control over debilitating panic attacks without heavy sedatives.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Panic Disorder in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',

@@ -303,6 +303,7 @@ include 'header.php';
                         <p>Our practice complies fully with the Health Insurance Portability and Accountability Act (HIPAA) and all applicable state and federal regulations regarding the protection of your health information.</p>
                     </div>
                     <p>Your Protected Health Information (PHI) is handled in accordance with our <strong>Notice of Privacy Practices</strong>, which provides detailed information about how your medical information may be used and disclosed, and your rights regarding this information.</p>
+                    <p class="mt-2.5 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3"><strong>Important Web Privacy Notice:</strong> Standard email (<a href="mailto:psychiatrycare@gmail.com">psychiatrycare@gmail.com</a>) and general web inquiry forms are for appointment scheduling and administrative questions only. Please do not email detailed medical histories, diagnostic records, or Social Security numbers; call <a href="tel:+17323791797" class="font-semibold underline">(732) 379-1797</a> for confidential clinical communication.</p>
                     <p>We maintain physical, electronic, and procedural safeguards that comply with federal regulations to protect your PHI. Our staff receives regular HIPAA training, and we continuously review and update our privacy and security practices.</p>
                 </div>
 
@@ -328,7 +329,7 @@ include 'header.php';
                     <p>We implement robust security measures to protect your information, including:</p>
                     <ul>
                         <li>Encrypted electronic health records (EHR) systems</li>
-                        <li>Secure, HIPAA-compliant email and messaging systems</li>
+                        <li>Secure clinical EHR communications (web forms and general email should only be used for basic scheduling inquiries, not medical records)</li>
                         <li>Role-based access controls for staff</li>
                         <li>Regular security audits and vulnerability assessments</li>
                         <li>Secure physical storage of paper records</li>

@@ -180,7 +180,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">Non-OP</div><div class="bi-stat-label">Non-Invasive Protocol</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">MCI</div><div class="bi-stat-label">Targets Early Stages</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">DMN</div><div class="bi-stat-label">Network Modulation</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -188,9 +188,10 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Alzheimer\'s & Memory Loss in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative TMS therapy for Mild Cognitive Impairment and early-stage Alzheimer\\';
+$ai_summary_answer = '<strong>TMS for Alzheimer\'s & Memory Loss in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Investigational, physician-evaluated TMS support for Mild Cognitive Impairment and early-stage dementia symptoms; not an FDA-cleared cure or disease-modifying treatment.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Alzheimer\'s & Memory Loss in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
@@ -291,7 +292,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
             <div class="bi-split reveal" style="grid-template-columns: 1.1fr 0.9fr; align-items: center;">
                 <div>
                     <p>Cognitive decline is only one aspect of dementia. Up to 90% of patients will experience Behavioral and Psychological Symptoms of Dementia (BPSD), which include severe <a href="/psychiatry/tms-for-major-depression" class="text-gold underline">depression</a>, agitation, anxiety, and apathy. These symptoms are often the primary cause of caregiver burnout and nursing home placement.</p>
-                    <p>Traditional psychiatric medications (like antipsychotics) often carry significant risks for elderly dementia patients, including increased confusion and fall risk. TMS offers a powerful, localized alternative. Because TMS is FDA-cleared for Depression and Anxiety, we can adapt these protocols to target the mood-regulating circuits in dementia patients, <strong>calming agitation and lifting mood without systemic side effects.</strong></p>
+                    <p>Traditional psychiatric medications (like antipsychotics) often carry significant risks for elderly dementia patients, including increased confusion and fall risk. TMS offers a powerful, localized alternative. Because TMS is FDA-cleared for Depression and Anxiety, we can adapt these protocols to target the mood-regulating circuits in dementia patients, <strong>calming agitation and lifting mood without oral-medication systemic side effects.</strong></p>
                 </div>
                 <div class="bi-image-wrapper bi-overview-wrapper flex items-center justify-center"><img src="/assets/neurology-tms/alzheimers-behavioral.png" alt="Elderly patient looking peaceful after TMS therapy" class="bi-overview-img" width="640" height="640" loading="lazy"></div>
             </div>

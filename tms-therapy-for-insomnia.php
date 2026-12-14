@@ -87,9 +87,9 @@ include __DIR__ . '/header.php';
                     <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>
                 </div>
                 <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-medium text-white/75">
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Physician-Evaluated TMS Protocol</span>
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Medicare &amp; Commercial Insurance Accepted</span>
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Zero Systemic Side Effects</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Non-Systemic Localized Profile</span>
                 </div>
             </div>
         </div>
@@ -100,8 +100,8 @@ include __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-6xl">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">83%</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Clinical Response Rate</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">20–30m</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Outpatient Session</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">0</div>
@@ -216,7 +216,7 @@ include __DIR__ . '/_consultation-form-partial.php';
                         <svg class="w-5 h-5 text-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                     </button>
                     <div class="hidden px-5 pb-5 text-slate-600 text-sm md:text-base leading-relaxed border-t border-slate-100 pt-3">
-                        Yes. TMS is completely safe, non-invasive, and has no systemic side effects or morning sedation.
+                        Yes. TMS is completely safe, non-invasive, and has non-systemic localized stimulation (mild temporary scalp discomfort may occur) or morning sedation.
                     </div>
                 </div>
                 <div class="border border-slate-200 rounded-xl overflow-hidden mb-4 bg-white shadow-sm">

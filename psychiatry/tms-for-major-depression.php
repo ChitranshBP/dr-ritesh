@@ -180,7 +180,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Therapy</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">70%</div><div class="bi-stat-label">Response Rate</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Non-Med</div><div class="bi-stat-label">Drug-Free Approach</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -582,7 +582,7 @@ include dirname(__DIR__) . '/_consultation-form-partial.php';
         <div class="container mx-auto px-4 max-w-4xl text-center reveal relative z-10">
             <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">Transform Your Mental Health</span>
             <h2 class="text-4xl lg:text-5xl font-serif text-white mb-6">Take the Next Step Toward Joy</h2>
-            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">Innovative, non-invasive technology to restore your emotional well-being without systemic side effects.</p>
+            <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">Innovative, non-invasive technology to restore your emotional well-being without oral-medication systemic side effects.</p>
             <div class="flex flex-wrap justify-center gap-4 mt-2">
                 <a href="#consultation-form" class="btn btn-primary py-5 px-12 text-lg mt-2">Book Your Consultation Today</a>
                 <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-base"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><span>Call (732) 379-1797</span></a>

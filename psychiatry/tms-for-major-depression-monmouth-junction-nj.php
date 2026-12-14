@@ -116,6 +116,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -223,7 +224,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <div class="bi-card-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                 </div>
-                <h4>Zero Systemic Side Effects</h4>
+                <h4>Non-Systemic Localized Profile</h4>
                 <p>No weight gain, no emotional numbness, no sexual dysfunction, no dry mouth, and no gastrointestinal distress.</p>
             </div>
             <div class="bi-card">
@@ -303,7 +304,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <tr>
                         <td>Systemic Side Effects</td>
                         <td>Frequent weight gain & sexual dysfunction</td>
-                        <td>Zero systemic side effects</td>
+                        <td>no oral-medication systemic side effects (mild temporary scalp discomfort possible)</td>
                     </tr>
                     <tr>
                         <td>Memory & Alertness</td>

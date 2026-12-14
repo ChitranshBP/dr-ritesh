@@ -48,10 +48,10 @@ $tms_vs_meds = true;
 $tms_vs_meds_title = 'Targeted Relief vs. Systemic Medications';
 $tms_vs_meds_subtitle = 'Compare the focused biological approach of TMS to the broad effects of standard psychiatric medications.';
 $tms_vs_meds_features = [
-    ['name' => 'Systemic Side Effects', 'tms' => 'None', 'meds' => 'Common (weight gain, nausea, fatigue)'],
-    ['name' => 'Cognitive Impact', 'tms' => 'Often improves clarity', 'meds' => 'Can cause "brain fog" or emotional blunting'],
-    ['name' => 'Efficacy in TRD', 'tms' => 'High', 'meds' => 'Diminishing returns after first 2 trials'],
-    ['name' => 'Treatment Duration', 'tms' => 'Curative intent (weeks)', 'meds' => 'Maintenance intent (years)']
+    ['name' => 'Whole-Body Drug Effects', 'tms' => 'Localized (mild scalp discomfort possible)', 'meds' => 'Systemic (weight gain, nausea, fatigue)'],
+    ['name' => 'Cognitive Impact', 'tms' => 'No medication-related cognitive fog', 'meds' => 'Can cause drowsiness or emotional blunting'],
+    ['name' => 'Efficacy in TRD', 'tms' => 'Clinically supported after prior med trials', 'meds' => 'Diminishing returns after 2+ trials (STAR*D)'],
+    ['name' => 'Course Structure', 'tms' => 'Defined outpatient course (4–6 weeks)', 'meds' => 'Ongoing daily maintenance']
 ];
 
 // Dynamic FAQ Section
@@ -81,6 +81,12 @@ $faqs = [
         'answer' => 'Zero downtime. Because TMS requires no anesthesia or sedation, you can immediately drive, return to work, and resume all normal daily activities the moment your 20-minute session ends.'
     ],
 
+];
+
+$page_sources = [
+    'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health (NIMH) — Brain Stimulation Therapies',
+    'https://www.fda.gov/medical-devices' => 'U.S. Food & Drug Administration (FDA) — rTMS Clearances for MDD, Anxious Depression & OCD',
+    'https://pubmed.ncbi.nlm.nih.gov/17074942/' => 'STAR*D Trial (Rush et al., Am J Psychiatry) — Antidepressant Remission Rates After Multiple Steps'
 ];
 
 // Include the master service template

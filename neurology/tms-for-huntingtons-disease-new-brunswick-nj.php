@@ -64,13 +64,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease-new-brunswick-nj#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease-new-brunswick-nj",
-      "name": "TMS for Huntington\\",
-      "description": "FDA-cleared TMS for Huntington\\",
+      "name": "TMS for Huntington's Disease",
+      "description": "Investigational, physician-evaluated TMS support for Huntington's Disease in New Jersey (rTMS is FDA-cleared for MDD and OCD).",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Huntington's Disease near New Brunswick, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "FDA-cleared TMS for Huntington\\",
+        "description": "Investigational, physician-evaluated TMS support for Huntington's Disease in New Jersey (rTMS is FDA-cleared for MDD and OCD).",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -116,6 +116,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -161,7 +162,7 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Local Clinical Summary · New Brunswick, NJ';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Huntington\'s Disease near New Brunswick, NJ';
-$ai_summary_answer = 'Patients in <strong>New Brunswick, NJ</strong> can receive <strong>TMS for Huntington\'s Disease near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. FDA-cleared TMS for Huntington\\';
+$ai_summary_answer = 'Patients in <strong>New Brunswick, NJ</strong> can receive <strong>TMS for Huntington\'s Disease near New Brunswick, NJ</strong> with <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our nearby Kendall Park and Edison clinics. Physician-evaluated, investigational TMS support for Huntington\'s Disease alongside standard neurological care (rTMS is FDA-cleared for MDD and OCD).';
 $ai_summary_facts = [
     'Service & Condition' => 'TMS for Huntington\'s Disease near New Brunswick, NJ',
     'Service Area' => 'New Brunswick, New Jersey',
@@ -169,6 +170,7 @@ $ai_summary_facts = [
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>

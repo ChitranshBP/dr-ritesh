@@ -116,6 +116,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -153,7 +154,7 @@ include __DIR__ . '/../header.php';
             <div class="bi-stat"><div class="bi-stat-num">2.8M</div><div class="bi-stat-label">TBIs Annually in US</div></div>
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Technology</div></div>
             <div class="bi-stat"><div class="bi-stat-num">Non-Drug</div><div class="bi-stat-label">Neuromodulation</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
         </div>
     </div>
 </section>
@@ -169,6 +170,7 @@ $ai_summary_facts = [
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>

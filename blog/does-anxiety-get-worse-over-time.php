@@ -197,7 +197,7 @@ $faqs = [
     ['Can chronic anxiety cause permanent brain damage?',
      'Chronic anxiety does not cause irreversible structural brain damage. While prolonged cortisol elevation can temporarily reduce synaptic connections in the hippocampus and prefrontal cortex, the brain exhibits neuroplasticity and can recover with effective medical treatment and therapy.'],
     ['How does TMS therapy help worsening anxiety?',
-     'Transcranial Magnetic Stimulation (TMS) uses magnetic pulses to gently regulate hyperactive and underactive circuits in the brain associated with mood and fear regulation. It is FDA-cleared for depression with comorbid anxiety and provides non-medication relief with no systemic side effects.'],
+     'Transcranial Magnetic Stimulation (TMS) uses magnetic pulses to gently regulate hyperactive and underactive circuits in the brain associated with mood and fear regulation. It is FDA-cleared for depression with comorbid anxiety and provides non-medication relief with non-systemic localized stimulation (mild temporary scalp discomfort may occur).'],
     ['Does insurance cover anxiety treatment and TMS in NJ?',
      'Yes. Major insurance plans—including Medicare, Horizon Blue Cross Blue Shield of NJ, Aetna, Cigna, and UnitedHealthcare—cover psychiatric evaluations and medication management. TMS is routinely covered when anxiety co-occurs with major depression.'],
     ['What is the best way to prevent anxiety from getting worse?',

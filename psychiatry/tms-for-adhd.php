@@ -171,6 +171,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for ADHD in Edison, NJ';
 $ai_summary_answer = '<strong>TMS for ADHD in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Innovative neuromodulation for adult ADHD in Edison, NJ. Enhancing focus and executive function without relying solely on stimulants.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for ADHD in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

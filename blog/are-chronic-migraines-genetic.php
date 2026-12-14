@@ -282,7 +282,7 @@ $content = <<<'HTML'
 <ul>
     <li><strong>Targeted Acute Medications:</strong> Triptans and oral CGRP receptor antagonists (gepants) stop active attacks quickly when limited to fewer than 10 days per month.</li>
     <li><strong>Preventative Medications &amp; Biologics:</strong> Monoclonal CGRP antibodies, beta-blockers, topiramate, and Botox® reduce monthly headache frequency—though some patients face fatigue, brain fog, or systemic side effects.</li>
-    <li><strong>Non-Invasive TMS Neuromodulation:</strong> <a href="/neurology/tms-for-migraine">Transcranial Magnetic Stimulation (TMS)</a> delivers focused magnetic pulses to disrupt Cortical Spreading Depression and recalibrate hyperactive pain networks without systemic medication side effects. Learn more in our guides on <a href="/blog/is-tms-therapy-safe">TMS brain safety</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who qualifies for TMS</a>.</li>
+    <li><strong>Non-Invasive TMS Neuromodulation:</strong> <a href="/neurology/tms-for-migraine">Transcranial Magnetic Stimulation (TMS)</a> delivers focused magnetic pulses to disrupt Cortical Spreading Depression and recalibrate hyperactive pain networks without oral-medication systemic side effects. Learn more in our guides on <a href="/blog/is-tms-therapy-safe">TMS brain safety</a> and <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who qualifies for TMS</a>.</li>
 </ul>
 <p>
     However, many patients experience limited efficacy or intolerable side effects such as fatigue, cognitive fog, and weight changes.
@@ -298,7 +298,7 @@ $content = <<<'HTML'
 <ul>
     <li><strong>Halting Cortical Spreading Depression:</strong> Single-pulse TMS applied during aura disrupts the electrical wave before pain develops.</li>
     <li><strong>Preventative Cortical Regulation:</strong> Repetitive TMS (rTMS) protocols applied to the prefrontal or motor cortex restore healthy pain inhibition and reduce monthly migraine days.</li>
-    <li><strong>Zero Systemic Drug Side Effects:</strong> TMS is localized, causing no gastrointestinal distress, weight gain, or sedation. Read our overview on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for the brain</a>.</li>
+    <li><strong>Localized Non-Systemic Profile:</strong> TMS is localized, causing no gastrointestinal distress, weight gain, or sedation. Read our overview on <a href="/blog/is-tms-therapy-safe">is TMS therapy safe for the brain</a>.</li>
     <li><strong>Treating Co-Occurring Depression:</strong> For patients battling chronic pain alongside mood disorders, TMS treats both conditions simultaneously. Learn more in <a href="/blog/who-is-a-good-candidate-for-tms-therapy">who is a good candidate for TMS therapy</a>.</li>
 </ul>
 <p>
@@ -451,7 +451,7 @@ $content = <<<'HTML'
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without systemic drug side effects.</p>
+                    <p>Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without oral-drug systemic side effects.</p>
                 </div>
             </div>
         </div>
@@ -580,7 +580,7 @@ $faq_schema = [
             "name" => "How does TMS therapy help hereditary chronic migraines?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without systemic drug side effects."
+                "text" => "Transcranial Magnetic Stimulation (TMS) uses focused magnetic pulses to quiet cortical hyperexcitability, interrupt Cortical Spreading Depression, and reduce central sensitization without oral-drug systemic side effects."
             ]
         ],
         [

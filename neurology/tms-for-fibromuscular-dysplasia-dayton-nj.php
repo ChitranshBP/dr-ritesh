@@ -116,6 +116,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -169,6 +170,7 @@ $ai_summary_facts = [
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Insurance Coverage' => 'Medicare, Horizon BCBS, Aetna, Cigna, UHC, Oxford',
     'Direct Scheduling' => '(732) 379-1797 • Free Benefit Verification',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
 ];
 include dirname(__DIR__) . '/_ai-summary-partial.php';
 ?>
@@ -293,7 +295,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <tr>
                         <td>Chronic FMD Headaches</td>
                         <td>Cortical motor-sensory pain desensitization</td>
-                        <td>Reduced headache frequency without systemic drugs</td>
+                        <td>Reduced headache frequency without oral-medication systemic drugs</td>
                     </tr>
                     <tr>
                         <td>Auditory Overstimulation & Tinnitus</td>

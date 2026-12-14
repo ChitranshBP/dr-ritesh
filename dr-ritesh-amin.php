@@ -84,6 +84,27 @@ $extra_css = '
             opacity: 0.5;
         }
 ';
+$page_schema_json = <<<'SCHEMA'
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://drriteshamin.com/dr-ritesh-amin#profile",
+      "url": "https://drriteshamin.com/dr-ritesh-amin",
+      "name": "Dr. Ritesh Amin, MD | Board-Certified Psychiatrist in NJ",
+      "mainEntity": { "@id": "https://drriteshamin.com/#physician" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://drriteshamin.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Dr. Ritesh Amin, MD", "item": "https://drriteshamin.com/dr-ritesh-amin" }
+      ]
+    }
+  ]
+}
+SCHEMA;
 include 'header.php';
 ?>
 
@@ -208,21 +229,35 @@ include 'header.php';
                             <div class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center text-gold">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                             </div>
-                            <h3 class="font-bold text-xl text-midnight">Board Certifications</h3>
+                            <h3 class="font-bold text-xl text-midnight">Board Certifications &amp; Licensure</h3>
                         </div>
                         <ul class="space-y-4">
                             <li class="flex items-start gap-3">
                                 <span class="text-gold mt-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>
                                 <div>
                                     <span class="block font-semibold text-midnight">Diplomate, ABPN</span>
-                                    <span class="block text-sm text-gray-500">American Board of Psychiatry and Neurology</span>
+                                    <span class="block text-sm text-gray-500">Board-Certified in Psychiatry — <a href="https://www.abpn.com/verify-certification/" target="_blank" rel="noopener noreferrer" class="text-gold underline">Verify at ABPN.com</a></span>
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
                                 <span class="text-gold mt-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>
                                 <div>
-                                    <span class="block font-semibold text-midnight">Medical License</span>
-                                    <span class="block text-sm text-gray-500">State of New Jersey</span>
+                                    <span class="block font-semibold text-midnight">NJ State Medical License (MD)</span>
+                                    <span class="block text-sm text-gray-500">Doctor of Medicine — State of New Jersey Division of Consumer Affairs</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>
+                                <div>
+                                    <span class="block font-semibold text-midnight">REMS Certified Practice</span>
+                                    <span class="block text-sm text-gray-500">FDA-authorized Spravato&reg; (esketamine) outpatient treatment center</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M5 13l4 4L19 7"/></svg></span>
+                                <div>
+                                    <span class="block font-semibold text-midnight">Practice Locations</span>
+                                    <span class="block text-sm text-gray-500">Edison, NJ (08820) &amp; Kendall Park, NJ (08824) • <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank" rel="noopener noreferrer" class="text-gold underline">TMS List Profile</a></span>
                                 </div>
                             </li>
                         </ul>

@@ -224,7 +224,7 @@ include __DIR__ . '/../header.php';
             <div class="bi-stats-row reveal">
                 <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Technology</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">1 in 3</div><div class="bi-stat-label">Patients Misdiagnosed Initially</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Non-Rx</div><div class="bi-stat-label">Drug-Free Treatment</div></div>
             </div>
         </div>
@@ -236,6 +236,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Movement & Functional Disor
 $ai_summary_answer = '<strong>TMS for Movement & Functional Disorders in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Functional Neurological Disorders in Edison, NJ. Treating Functional Movement Disorder, FND, Psychogenic Movement Disorder, Functional Tremor, and Functional Dystonia.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Movement & Functional Disorders in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',

@@ -627,7 +627,7 @@ include dirname(__DIR__) . '/header.php';
                             </button>
                             <div class="post-faq-body">
                                 <div class="post-faq-answer">
-                                    <p>Yes. TMS therapy is non-invasive, drug-free, and FDA-cleared. It carries no systemic drug side effects, requires no anesthesia, and does not interfere with physical therapy or current neurological care regimens.</p>
+                                    <p>Yes. TMS therapy is non-invasive, drug-free, and FDA-cleared. It carries non-systemic localized stimulation, requires no anesthesia, and does not interfere with physical therapy or current neurological care regimens.</p>
                                 </div>
                             </div>
                         </div>
@@ -827,7 +827,7 @@ $img_url = (strpos($hero_image, 'http') === 0) ? $hero_image : "https://drritesh
       "name": "Is TMS therapy safe for patients with neurological movement disorders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. TMS therapy is non-invasive, drug-free, and FDA-cleared. It carries no systemic drug side effects, requires no anesthesia, and does not interfere with physical therapy or current neurological care regimens."
+        "text": "Yes. TMS therapy is non-invasive, drug-free, and FDA-cleared. It carries non-systemic localized stimulation, requires no anesthesia, and does not interfere with physical therapy or current neurological care regimens."
       }
     },
     {

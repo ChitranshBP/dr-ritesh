@@ -136,6 +136,7 @@ $page_schema_json = <<<'SCHEMA'
   ]
 }
 SCHEMA;
+$noindex = true;
 include __DIR__ . '/../header.php';
 ?>
 
@@ -323,7 +324,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                     <tr>
                         <td>Side Effect Burden</td>
                         <td>High rates of weight gain & sexual dysfunction</td>
-                        <td>Zero systemic side effects</td>
+                        <td>no oral-medication systemic side effects (mild temporary scalp discomfort possible)</td>
                     </tr>
                     <tr>
                         <td>Treatment Mechanism</td>

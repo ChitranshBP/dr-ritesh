@@ -9,7 +9,7 @@
  */
 $mid_cta_eyebrow = $mid_cta_eyebrow ?? 'FDA-Cleared TMS & Interventional Care';
 $mid_cta_title   = $mid_cta_title   ?? 'Take the First Step Toward Lasting Relief Today';
-$mid_cta_desc    = $mid_cta_desc    ?? '83% clinical response rate • Zero systemic drug side effects • Medicare & major NJ insurance plans accepted with free 24-hour benefit verification.';
+$mid_cta_desc    = $mid_cta_desc    ?? 'Localized, non-systemic outpatient care (no anesthesia or oral medication side effects like weight gain) • Medicare &amp; major NJ insurance plans accepted with free 1-business-day benefit verification.';
 $mid_cta_btn     = $mid_cta_btn     ?? 'Book Free TMS Evaluation';
 ?>
 <section class="py-12 md:py-16 bg-beige" aria-label="TMS Consultation Call to Action">

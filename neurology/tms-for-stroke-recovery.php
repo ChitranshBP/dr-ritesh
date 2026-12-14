@@ -154,7 +154,7 @@ include __DIR__ . '/../header.php';
             <div class="bi-stat"><div class="bi-stat-num">795K</div><div class="bi-stat-label">Strokes Per Year in the US</div></div>
             <div class="bi-stat"><div class="bi-stat-num">87%</div><div class="bi-stat-label">Are Ischemic Strokes</div></div>
             <div class="bi-stat"><div class="bi-stat-num">FDA</div><div class="bi-stat-label">Cleared Technology</div></div>
-            <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+            <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
         </div>
     </div>
 </section>
@@ -165,6 +165,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Stroke Recovery in Edison, 
 $ai_summary_answer = '<strong>TMS for Stroke Recovery in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Stroke Recovery in Edison, NJ. Treating motor weakness, paralysis, aphasia, and post-stroke depression with precision neuromodulation.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Stroke Recovery in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

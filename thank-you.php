@@ -97,7 +97,7 @@ include 'header.php';
 
                 <div class="mt-12 flex items-center justify-center gap-2 text-white/40 text-xs">
                     <span class="text-gold">✦</span>
-                    Your information is HIPAA-compliant and never shared
+                    For general scheduling inquiries only &mdash; call (732) 379-1797 for clinical records
                 </div>
 
             </div>

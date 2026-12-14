@@ -72,7 +72,7 @@ $content = <<<'HTML'
 </p>
 <ul>
     <li><strong>Minimal Risk of Triggering Mania:</strong> When paired with a baseline mood stabilizer, TMS carries a sub-1.5% manic switch rate—dramatically lower than oral SSRIs/SNRIs (10%–15%).</li>
-    <li><strong>No Systemic Metabolic Side Effects:</strong> Because TMS acts locally on targeted cortical pathways, it avoids weight gain, blood-sugar spikes, emotional blunting, sexual dysfunction, and heavy daytime sedation.</li>
+    <li><strong>Non-Systemic Treatment Profile:</strong> Because TMS acts locally on targeted cortical pathways, it avoids weight gain, blood-sugar spikes, emotional blunting, sexual dysfunction, and heavy daytime sedation.</li>
     <li><strong>Preserves Memory &amp; Daily Independence:</strong> Unlike ECT, TMS requires no anesthesia, triggers no seizures, causes zero memory loss, and allows you to drive straight back to work after each session. See <a href="/blog/does-tms-cause-memory-loss">does TMS therapy cause memory loss</a>.</li>
     <li><strong>Works Alongside Mood Stabilizers:</strong> TMS complements lithium, lamotrigine, or valproate cleanly without liver enzyme or drug-drug interactions.</li>
 </ul>

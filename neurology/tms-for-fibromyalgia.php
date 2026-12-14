@@ -142,7 +142,7 @@ include __DIR__ . '/../header.php';
                 </h1>
                 <div class="w-16 h-1 bg-gold mb-8 mx-auto"></div>
                 <p class="text-lg text-white/75 max-w-xl mx-auto leading-relaxed">
-                    Targeting the root cause of fibromyalgia—central sensitization in the brain—to reduce widespread pain, fatigue, and cognitive fog without systemic medications.
+                    Targeting the root cause of fibromyalgia—central sensitization in the brain—to reduce widespread pain, fatigue, and cognitive fog without oral-medication systemic medications.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-10">
                     <a href="#consultation-form" class="btn btn-primary shadow-lg shadow-gold/20">Verify Insurance &amp; Book TMS Consultation</a>
@@ -160,7 +160,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">Non-OP</div><div class="bi-stat-label">Non-Opioid Therapy</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">M1</div><div class="bi-stat-label">Motor Cortex Target</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Dual</div><div class="bi-stat-label">Pain &amp; Mood Relief</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -171,6 +171,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Fibromyalgia in Edison, NJ'
 $ai_summary_answer = '<strong>TMS for Fibromyalgia in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Fibromyalgia — targeting central sensitization to reduce widespread pain, fatigue, and cognitive fog in Edison, NJ.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Fibromyalgia in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

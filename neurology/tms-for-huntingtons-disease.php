@@ -75,13 +75,13 @@ $page_schema_json = <<<'SCHEMA'
       "@type": "MedicalWebPage",
       "@id": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease#webpage",
       "url": "https://drriteshamin.com/neurology/tms-for-huntingtons-disease",
-      "name": "TMS Therapy for Huntington\\",
-      "description": "Advanced TMS therapy for Huntington\\",
+      "name": "TMS Therapy for Huntington's Disease",
+      "description": "Investigational, physician-evaluated TMS support for Huntington's disease symptoms in New Jersey.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "TMS for Huntington's Disease (HD) in Edison, NJ",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Advanced TMS therapy for Huntington\\",
+        "description": "Investigational, physician-evaluated TMS support for Huntington's disease symptoms in New Jersey.",
         "howPerformed": "Physician-supervised clinical evaluation and individualized treatment delivered by ABPN board-certified specialist Dr. Ritesh Amin, MD."
       },
       "author": {
@@ -160,7 +160,7 @@ include __DIR__ . '/../header.php';
                 <div class="bi-stat"><div class="bi-stat-num">Non-Inv</div><div class="bi-stat-label">Non-Invasive Therapy</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Neuro</div><div class="bi-stat-label">Neuroprotective Potential</div></div>
                 <div class="bi-stat"><div class="bi-stat-num">Dual</div><div class="bi-stat-label">Motor &amp; Mood Relief</div></div>
-                <div class="bi-stat"><div class="bi-stat-num">0</div><div class="bi-stat-label">Systemic Side Effects</div></div>
+                <div class="bi-stat"><div class="bi-stat-num">Local</div><div class="bi-stat-label">Non-Systemic Profile</div></div>
             </div>
         </div>
     </section>
@@ -168,9 +168,10 @@ include __DIR__ . '/../header.php';
 <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS for Huntington\'s Disease (HD) in Edison, NJ';
-$ai_summary_answer = '<strong>TMS for Huntington\'s Disease (HD) in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for Huntington\\';
+$ai_summary_answer = '<strong>TMS for Huntington\'s Disease (HD) in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Investigational, physician-evaluated TMS support for mood and neurological symptom management in Huntington\'s disease; rTMS is FDA-cleared for MDD and OCD.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Huntington\'s Disease (HD) in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',
@@ -283,10 +284,10 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <table class="bi-table">
                     <thead><tr><th>Feature</th><th>Standard HD Medications</th><th>TMS Therapy</th></tr></thead>
                     <tbody>
-                        <tr><td>Depression Treatment</td><td>SSRIs—may worsen motor symptoms in some patients.</td><td><strong>Directly activates prefrontal mood circuits without systemic effects.</strong></td></tr>
+                        <tr><td>Depression Treatment</td><td>SSRIs—may worsen motor symptoms in some patients.</td><td><strong>Directly activates prefrontal mood circuits without oral-medication systemic effects.</strong></td></tr>
                         <tr><td>Chorea Management</td><td>Tetrabenazine—effective but commonly worsens depression.</td><td>Modulates cortical excitability without depleting dopamine.</td></tr>
                         <tr><td>Cognitive Support</td><td>No approved pharmacological options available.</td><td><strong>Enhances prefrontal cortex function and BDNF release.</strong></td></tr>
-                        <tr><td>Side Effects</td><td>Sedation, weight gain, worsened mood, parkinsonism.</td><td>Zero systemic side effects. Well-tolerated.</td></tr>
+                        <tr><td>Side Effects</td><td>Sedation, weight gain, worsened mood, parkinsonism.</td><td>no oral-medication systemic side effects (mild temporary scalp discomfort possible). Well-tolerated.</td></tr>
                     </tbody>
                 </table>
             </div>

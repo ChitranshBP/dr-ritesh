@@ -196,7 +196,7 @@ $content = <<<'HTML'
 </p>
 <ul>
     <li><strong>High Clinical Success Rates:</strong> Over 60% of patients with treatment-resistant depression experience significant clinical improvement, with over 30% achieving complete disease remission.</li>
-    <li><strong>Zero Systemic Side Effects:</strong> Unlike oral medications, TMS therapy causes no weight gain, sexual dysfunction, insomnia, nausea, or emotional blunting.</li>
+    <li><strong>Non-Systemic Localized Profile:</strong> Unlike oral medications, TMS therapy causes no weight gain, sexual dysfunction, insomnia, nausea, or emotional blunting.</li>
     <li><strong>Non-Invasive &amp; Non-Sedating:</strong> Sessions take under 20 minutes. You remain fully awake during treatment and can immediately drive back to work or daily activities.</li>
     <li><strong>High Insurance Coverage:</strong> TMS therapy is covered by major health insurance plans, Medicare, and Medicaid when prior antidepressant trials have failed. Learn more about financial coverage in our guide to <a href="/blog/how-much-does-tms-cost-with-insurance">how much TMS costs with insurance</a>.</li>
 </ul>
@@ -296,7 +296,7 @@ $faq_schema = [
             "name" => "How does TMS therapy treat the root causes of treatment-resistant depression?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "TMS therapy delivers targeted magnetic pulses into the dorsolateral prefrontal cortex, stimulating underactive neurons and boosting BDNF production. This promotes structural neuroplasticity, rewires damaged brain circuits, and restores mood regulation without systemic medication side effects."
+                "text" => "TMS therapy delivers targeted magnetic pulses into the dorsolateral prefrontal cortex, stimulating underactive neurons and boosting BDNF production. This promotes structural neuroplasticity, rewires damaged brain circuits, and restores mood regulation without oral-medication systemic side effects."
             ]
         ],
         [
@@ -689,7 +689,7 @@ include dirname(__DIR__) . '/header.php';
                             </button>
                             <div class="post-faq-body">
                                 <div class="post-faq-answer">
-                                    <p>TMS therapy delivers targeted magnetic pulses into the dorsolateral prefrontal cortex, stimulating underactive neurons and boosting BDNF production. This promotes structural neuroplasticity, rewires damaged brain circuits, and restores mood regulation without systemic medication side effects.</p>
+                                    <p>TMS therapy delivers targeted magnetic pulses into the dorsolateral prefrontal cortex, stimulating underactive neurons and boosting BDNF production. This promotes structural neuroplasticity, rewires damaged brain circuits, and restores mood regulation without oral-medication systemic side effects.</p>
                                 </div>
                             </div>
                         </div>

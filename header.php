@@ -1,4 +1,13 @@
 <?php
+// Host-level protection: 301 redirect preview/staging domains (e.g. netlify.app or www) to canonical domain
+$req_host = strtolower($_SERVER['HTTP_HOST'] ?? '');
+if ($req_host !== '' && (strpos($req_host, 'netlify.app') !== false || strpos($req_host, 'www.drriteshamin.com') === 0)) {
+    $req_target = $_SERVER['REQUEST_URI'] ?? '/';
+    header('HTTP/1.1 301 Moved Permanently');
+    header('Location: https://drriteshamin.com' . $req_target);
+    exit;
+}
+
 ob_start();
 // Default values if not set before including header.php
 $page_title = $page_title ?? 'Advanced TMS Therapy in NJ | Dr. Ritesh Amin';
@@ -6,6 +15,9 @@ $page_desc = $page_desc ?? $page_description ?? 'Dr. Ritesh Amin offers FDA-clea
 $body_class = $body_class ?? 'bg-beige';
 $extra_css = $extra_css ?? '';
 $noindex = $noindex ?? false;
+if (!empty($noindex) && !headers_sent()) {
+    header('X-Robots-Tag: noindex, follow');
+}
 $page_type = $page_type ?? 'website';
 $og_image = $og_image ?? (!empty($hero_image) && $hero_image[0] === '/' ? 'https://drriteshamin.com' . $hero_image : 'https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png');
 
@@ -92,15 +104,37 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": ["MedicalClinic", "MedicalBusiness", "Physician"],
+          "@type": "Physician",
+          "@id": "https://drriteshamin.com/#physician",
+          "name": "Dr. Ritesh Amin, MD",
+          "url": "https://drriteshamin.com/dr-ritesh-amin",
+          "image": "https://drriteshamin.com/assets/images/dr-ritesh-hero.webp",
+          "description": "ABPN board-certified psychiatrist specializing in FDA-cleared Transcranial Magnetic Stimulation (TMS), Spravato (Esketamine), Ketamine therapy, and comprehensive psychiatric & neuropsychiatric evaluations in Central New Jersey.",
+          "telephone": "+1-732-379-1797",
+          "medicalSpecialty": [
+            "Psychiatry",
+            "Neuropsychiatry",
+            "Neuromodulation"
+          ],
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "Board Certification",
+            "name": "Diplomate, American Board of Psychiatry and Neurology (ABPN)"
+          },
+          "worksFor": [
+            { "@id": "https://drriteshamin.com/#clinic-edison" },
+            { "@id": "https://drriteshamin.com/#clinic-kendall-park" }
+          ]
+        },
+        {
+          "@type": "MedicalClinic",
           "@id": "https://drriteshamin.com/#clinic",
           "name": "Dr. Ritesh Amin, MD - Advanced TMS Therapy & Psychiatry",
           "url": "https://drriteshamin.com",
           "logo": "https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png",
           "image": "https://drriteshamin.com/assets/logo/Dr.-Ritesh-Amin-main.png",
-          "description": "ABPN board-certified psychiatrist specializing in FDA-cleared Transcranial Magnetic Stimulation (TMS), Deep TMS, Accelerated iTBS, Spravato (Esketamine), Ketamine infusions, and neurological & psychiatric care in Edison and Kendall Park, NJ.",
+          "description": "ABPN board-certified psychiatry and neuromodulation practice offering FDA-cleared TMS Therapy, Spravato (Esketamine), and psychiatric care in Edison and Kendall Park, NJ.",
           "telephone": "+1-732-379-1797",
-          "email": "psychiatrycare@gmail.com",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "35-37 Progress St, Suite AA5",
@@ -109,33 +143,9 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             "postalCode": "08820",
             "addressCountry": "US"
           },
-          "location": [
-            {
-              "@type": "MedicalClinic",
-              "name": "Dr. Ritesh Amin, MD - Edison Clinic",
-              "telephone": "+1-732-379-1797",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "35-37 Progress St, Suite AA5",
-                "addressLocality": "Edison",
-                "addressRegion": "NJ",
-                "postalCode": "08820",
-                "addressCountry": "US"
-              }
-            },
-            {
-              "@type": "MedicalClinic",
-              "name": "Dr. Ritesh Amin, MD - Kendall Park Clinic",
-              "telephone": "+1-732-379-1797",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "3086 NJ-27 #10",
-                "addressLocality": "Kendall Park",
-                "addressRegion": "NJ",
-                "postalCode": "08824",
-                "addressCountry": "US"
-              }
-            }
+          "subOrganization": [
+            { "@id": "https://drriteshamin.com/#clinic-edison" },
+            { "@id": "https://drriteshamin.com/#clinic-kendall-park" }
           ],
           "areaServed": [
             {"@type": "State", "name": "New Jersey"},
@@ -159,7 +169,6 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
           ],
           "medicalSpecialty": [
             "Psychiatry",
-            "Neurology",
             "Neuropsychiatry",
             "Neuromodulation"
           ],
@@ -167,7 +176,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             {
               "@type": "MedicalProcedure",
               "name": "Transcranial Magnetic Stimulation (TMS) Therapy",
-              "description": "Non-invasive brain stimulation for Treatment-Resistant Depression, OCD, Anxiety, PTSD, and neurological symptoms."
+              "description": "FDA-cleared non-invasive brain stimulation for Major Depressive Disorder, Anxious Depression, and OCD, plus individualized physician-evaluated protocols."
             },
             {
               "@type": "MedicalProcedure",
@@ -177,18 +186,68 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             {
               "@type": "MedicalProcedure",
               "name": "Ketamine Infusion Therapy",
-              "description": "Physician-supervised rapid relief infusions for severe depressive and mood disorders."
+              "description": "Physician-supervised infusions evaluated for refractory depressive symptoms and mood disorders."
             }
           ],
           "priceRange": "$$",
-          "isAcceptingNewPatients": "True"
+          "isAcceptingNewPatients": true
+        },
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://drriteshamin.com/#clinic-edison",
+          "name": "Dr. Ritesh Amin, MD - Psychiatrist & TMS Therapy (Edison)",
+          "url": "https://drriteshamin.com/areas-we-serve/tms-therapy-edison-nj",
+          "telephone": "+1-732-379-1797",
+          "medicalSpecialty": ["Psychiatry", "Neuromodulation"],
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "35-37 Progress St, Suite AA5",
+            "addressLocality": "Edison",
+            "addressRegion": "NJ",
+            "postalCode": "08820",
+            "addressCountry": "US"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "17:00"
+            }
+          ]
+        },
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://drriteshamin.com/#clinic-kendall-park",
+          "name": "Dr. Ritesh Amin, MD - Psychiatry, TMS & Neurological Evaluations (Kendall Park)",
+          "url": "https://drriteshamin.com/areas-we-serve/tms-therapy-kendall-park-nj",
+          "telephone": "+1-732-379-1797",
+          "medicalSpecialty": ["Psychiatry", "Neuropsychiatry", "Neuromodulation"],
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=3086+NJ-27+%2310+Kendall+Park+NJ+08824",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3086 NJ-27 #10",
+            "addressLocality": "Kendall Park",
+            "addressRegion": "NJ",
+            "postalCode": "08824",
+            "addressCountry": "US"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "17:00"
+            }
+          ]
         },
         {
           "@type": "WebSite",
           "@id": "https://drriteshamin.com/#website",
           "url": "https://drriteshamin.com",
           "name": "Dr. Ritesh Amin, MD",
-          "description": "Advanced TMS Therapy and Mental Wellness in Central New Jersey",
+          "description": "Board-Certified Psychiatry & FDA-Cleared TMS Therapy in Central New Jersey",
           "publisher": {
             "@id": "https://drriteshamin.com/#clinic"
           }
@@ -307,7 +366,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                         </a>
                         <a href="/neurologist-kendall-park-nj/">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-                            <span class="dd-label">Kendall Park Neurology Care<span class="dd-label-sub">Brain &amp; mood evaluation</span></span>
+                            <span class="dd-label">Kendall Park Psychiatry &amp; Neuro Care<span class="dd-label-sub">Dr. Ritesh Amin, MD · Mood &amp; brain care</span></span>
                         </a>
                         <a href="/dr-nalin-ranasinghe">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
@@ -526,7 +585,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     </button>
                     <div class="accordion-panel">
                         <a href="/dr-ritesh-amin">Dr. Ritesh Amin</a>
-                        <a href="/neurologist-kendall-park-nj/">Kendall Park Neurology Care</a>
+                        <a href="/neurologist-kendall-park-nj/">Kendall Park Psychiatry &amp; Neuro Care</a>
                         <a href="/dr-nalin-ranasinghe">Dr. Nalin E. Ranasinghe</a>
                     </div>
                 </div>

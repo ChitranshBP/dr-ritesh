@@ -92,9 +92,11 @@ include 'header.php';
                     <a href="#consultation-form"
                         class="btn btn-primary shadow-xl shadow-gold/25 py-4 px-8 text-base font-semibold">Verify
                         Insurance &amp; Book TMS Consultation</a>
-                    <a href="tel:+17323791797"
-                        class="btn-call-solid py-4 px-7 text-base">
-                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <a href="tel:+17323791797" class="btn-call-solid py-4 px-7 text-base">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
                         <span>Call (732) 379-1797</span>
                     </a>
                 </div>
@@ -218,7 +220,8 @@ if (!empty($rendered_benefits)):
             <div class="text-center max-w-3xl mx-auto mb-16 reveal">
                 <span class="block text-sm font-semibold tracking-widest text-gold uppercase mb-3">The Advantage</span>
                 <h2 class="text-3xl md:text-4xl font-serif text-midnight">
-                    <?php echo !empty($benefits_title) ? $benefits_title : 'Why Choose This Modality'; ?></h2>
+                    <?php echo !empty($benefits_title) ? $benefits_title : 'Why Choose This Modality'; ?>
+                </h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal delay-1">
@@ -279,13 +282,13 @@ if (!empty($rendered_benefits)):
                 <ul class="credentials-list">
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Top Tier Education and Medical Training</li>
+                        </svg> Diplomate, American Board of Psychiatry and Neurology (ABPN)</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Board Certified by the ABPN</li>
+                        </svg> Licensed Physician (MD) &mdash; State of New Jersey</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <path d="M5 13l4 4L19 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg> Specialized expertise in Neuromodulation</li>
+                        </svg> 15+ Years in Psychiatry, Neuromodulation &amp; Spravato&reg; Care</li>
                 </ul>
                 <a href="#consultation-form" class="btn btn-primary mt-6">Book a Consultation with Dr. Amin</a>
             </div>
@@ -326,9 +329,11 @@ if (!empty($rendered_benefits)):
                         <div
                             class="grid grid-cols-3 text-center <?php echo $fi < count($tms_vs_meds_features) - 1 ? 'border-b border-gray-200' : ''; ?> transition-colors hover:bg-white text-sm sm:text-base">
                             <div class="p-4 sm:p-6 text-gray-600 flex items-center justify-center font-medium">
-                                <?php echo $feat['name']; ?></div>
+                                <?php echo $feat['name']; ?>
+                            </div>
                             <div class="p-4 sm:p-6 font-bold text-midnight bg-gold/5 flex items-center justify-center">
-                                <?php echo $feat['tms']; ?></div>
+                                <?php echo $feat['tms']; ?>
+                            </div>
                             <div class="p-4 sm:p-6 text-gray-600 flex items-center justify-center"><?php echo $feat['meds']; ?>
                             </div>
                         </div>
@@ -394,10 +399,12 @@ if (!empty($rendered_benefits)):
                     <div
                         class="grid grid-cols-3 text-center <?php echo $ri < count($custom_table_rows) - 1 ? 'border-b border-gray-200' : ''; ?> transition-colors hover:bg-white text-sm sm:text-base">
                         <div class="p-4 sm:p-6 text-gray-600 flex items-center justify-center font-medium">
-                            <?php echo $row[0]; ?></div>
+                            <?php echo $row[0]; ?>
+                        </div>
                         <div class="p-4 sm:p-6 text-gray-600 flex items-center justify-center"><?php echo $row[1]; ?></div>
                         <div class="p-4 sm:p-6 font-bold text-midnight bg-gold/5 flex items-center justify-center">
-                            <?php echo $row[2]; ?></div>
+                            <?php echo $row[2]; ?>
+                        </div>
                     </div>
                 <?php endforeach; ?>
             </div>
@@ -462,9 +469,11 @@ include __DIR__ . '/_consultation-form-partial.php';
             <a href="#consultation-form"
                 class="btn btn-primary py-4 px-10 rounded-full text-lg shadow-[0_10px_30px_rgba(37,111,168,0.4)] hover:-translate-y-1 transition-transform border border-white/20">Book
                 Your TMS Evaluation</a>
-            <a href="tel:+17323791797"
-                class="btn-call-solid py-4 px-8 text-lg">
-                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <a href="tel:+17323791797" class="btn-call-solid py-4 px-8 text-lg">
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
                 <span>Call (732) 379-1797</span>
             </a>
         </div>
@@ -475,5 +484,13 @@ include __DIR__ . '/_consultation-form-partial.php';
     </div>
 </section>
 
-<?php include __DIR__ . '/_sources-partial.php'; ?>
+<?php
+if (empty($page_sources)) {
+    $page_sources = [
+        'https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies' => 'National Institute of Mental Health (NIMH) — Brain Stimulation Therapies',
+        'https://www.fda.gov/medical-devices' => 'U.S. Food & Drug Administration (FDA) — Medical Device Clearances for Repetitive Transcranial Magnetic Stimulation (rTMS)',
+        'https://psychiatryonline.org/' => 'American Psychiatric Association (APA) — Clinical Practice Guidelines for Major Depressive Disorder'
+    ];
+}
+include __DIR__ . '/_sources-partial.php'; ?>
 <?php include 'footer.php'; ?>

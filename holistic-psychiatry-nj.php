@@ -89,7 +89,7 @@ include __DIR__ . '/header.php';
                 <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-medium text-white/75">
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Medicare &amp; Commercial Insurance Accepted</span>
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Zero Systemic Side Effects</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Non-Systemic Localized Profile</span>
                 </div>
             </div>
         </div>
@@ -154,7 +154,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <div class="md:col-span-7">
                     <span class="text-xs font-bold uppercase tracking-widest text-gold mb-3 block">Mechanism of Action</span>
                     <h2 class="text-3xl md:text-4xl font-serif text-midnight mb-6 leading-tight">Non-Pharmacological Neuromodulation & Brain Optimization</h2>
-                    <p class="text-slate-700 text-base md:text-lg leading-relaxed mb-6">Our practice empowers patients with non-invasive technologies like Transcranial Magnetic Stimulation that strengthen natural neuroplasticity without systemic drug burden, fostering long-term resilience, emotional clarity, and vitality.</p>
+                    <p class="text-slate-700 text-base md:text-lg leading-relaxed mb-6">Our practice empowers patients with non-invasive technologies like Transcranial Magnetic Stimulation that strengthen natural neuroplasticity without oral-medication systemic drug burden, fostering long-term resilience, emotional clarity, and vitality.</p>
                     <div class="space-y-3">
                         <div class="flex items-start gap-3">
                             <div class="w-6 h-6 rounded-full bg-gold/10 text-gold flex items-center justify-center shrink-0 mt-0.5">✓</div>

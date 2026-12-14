@@ -82,6 +82,82 @@ document.addEventListener('DOMContentLoaded', () => {
         window.addEventListener('scroll', toggleStickyBar, { passive: true });
     }
 
+    // 3c. GTM / GA4 / Meta Conversion & Engagement Tracking (respects Consent Mode v2)
+    const pushTrackEvent = (eventName, params) => {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+        if (typeof window.gtag === 'function') {
+            try { window.gtag('event', eventName, params || {}); } catch (e) {}
+        }
+        if (typeof window.fbq === 'function') {
+            try {
+                if (eventName === 'generate_lead') window.fbq('track', 'Lead', params || {});
+                else if (eventName === 'phone_call_click') window.fbq('trackCustom', 'PhoneCallClick', params || {});
+            } catch (e) {}
+        }
+    };
+
+    document.addEventListener('click', (e) => {
+        const telLink = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+        if (telLink) {
+            const loc = telLink.closest('nav') ? 'navbar' : (telLink.closest('footer') ? 'footer' : (telLink.closest('#mobileStickyCta') ? 'mobile_sticky' : (telLink.closest('#consultation-form') ? 'consultation_section' : 'page_body')));
+            pushTrackEvent('phone_call_click', {
+                phone_number: telLink.getAttribute('href').replace('tel:', ''),
+                click_location: loc,
+                link_text: (telLink.textContent || '').trim().slice(0, 60),
+                page_path: window.location.pathname
+            });
+            return;
+        }
+
+        const mailLink = e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+        if (mailLink) {
+            pushTrackEvent('email_click', {
+                page_path: window.location.pathname
+            });
+            return;
+        }
+
+        const ctaLink = e.target.closest ? e.target.closest('a[href="#consultation-form"], a[href="/contact"], .nav-cta, #mobileStickyBookBtn') : null;
+        if (ctaLink) {
+            pushTrackEvent('cta_consultation_click', {
+                link_text: (ctaLink.textContent || '').trim().slice(0, 60),
+                target_href: ctaLink.getAttribute('href') || '',
+                page_path: window.location.pathname
+            });
+        }
+    });
+
+    // MakeForms embed submission listener & iframe interaction check
+    let makeformsEngaged = false;
+    let makeformsSubmitted = false;
+    window.addEventListener('message', (event) => {
+        if (!event.origin || event.origin.indexOf('makeforms.co') === -1) return;
+        let payload = event.data;
+        if (typeof payload === 'string') {
+            try { payload = JSON.parse(payload); } catch (err) {}
+        }
+        const serialized = typeof payload === 'string' ? payload : JSON.stringify(payload || {});
+        if (/submit|thank|completed|lead|success/i.test(serialized) && !makeformsSubmitted) {
+            makeformsSubmitted = true;
+            pushTrackEvent('generate_lead', {
+                lead_source: 'makeforms_embed',
+                page_path: window.location.pathname
+            });
+        }
+    });
+
+    window.addEventListener('blur', () => {
+        const active = document.activeElement;
+        if (active && active.tagName === 'IFRAME' && (active.src || '').indexOf('makeforms.co') !== -1 && !makeformsEngaged) {
+            makeformsEngaged = true;
+            pushTrackEvent('form_start', {
+                form_provider: 'makeforms',
+                page_path: window.location.pathname
+            });
+        }
+    });
+
     // 4. Services Horizontal Scroll
     const servicesTrack = document.getElementById('servicesTrack');
     const prevBtn = document.querySelector('.prev-btn');

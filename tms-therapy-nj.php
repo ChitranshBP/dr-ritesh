@@ -268,7 +268,7 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <div class="bi-card-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                 </div>
-                <h4>Zero Systemic Side Effects</h4>
+                <h4>Non-Systemic Localized Profile</h4>
                 <p>No sedation, nausea, memory loss, or sexual dysfunction. You can immediately return to work, drive, and carry on your routine.</p>
             </div>
             <div class="bi-card">
@@ -367,11 +367,12 @@ include __DIR__ . '/_ai-summary-partial.php';
             <div class="lg:col-span-7 reveal delay-1">
                 <div class="form-embed-card">
                     <div class="text-center mb-6">
-                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-gold bg-gold/10 mb-2">Confidential &amp; HIPAA Compliant</span>
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-gold bg-gold/10 mb-2">Confidential Inquiry &bull; 24/7 Request</span>
                         <h3 class="text-2xl font-serif font-bold text-midnight">Request an Appointment</h3>
                         <p class="text-gray-500 text-xs">Our clinical coordinator responds within 24 hours.</p>
                     </div>
                     <iframe src="https://us.makeforms.co/wfidshz" style="width: 100%; height: 530px; border: none; border-radius: 12px;" frameborder="0" loading="lazy" title="Consultation Form"></iframe>
+                    <p class="mt-2.5 text-[11px] text-gray-500 leading-relaxed m-0"><strong>Privacy Notice:</strong> Please submit scheduling info only &mdash; avoid sharing medical records or SSNs here. Call <a href="tel:+17323791797" class="text-gold font-semibold underline">(732) 379-1797</a> for confidential clinical intake.</p>
                 </div>
             </div>
 

@@ -91,7 +91,7 @@ $content = <<<'HTML'
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Post-TMS Remission</td>
                 <td style="padding:12px 18px;">12 to 24+ Months</td>
                 <td style="padding:12px 18px;">Lasting structural neuroplasticity</td>
-                <td style="padding:12px 18px;">Sustained relief without systemic drug side effects</td>
+                <td style="padding:12px 18px;">Sustained relief without oral-drug systemic side effects</td>
             </tr>
             <tr>
                 <td style="padding:12px 18px; font-weight:600; color:var(--color-midnight);">Booster Maintenance</td>

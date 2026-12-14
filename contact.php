@@ -243,9 +243,9 @@ include 'header.php';
                     <div class="contact-form-card">
                         <span class="block font-sans text-sm font-semibold uppercase tracking-[2px] text-gold mb-3">Schedule a Consultation</span>
                         <h2 class="text-3xl font-serif text-midnight mb-2">Send Us a Message</h2>
-                        <p class="text-gray-500 text-sm mb-8 leading-relaxed">Fill out the form below and our team will get back to you within one business day. All information is kept strictly confidential.</p>
+                        <p class="text-gray-500 text-sm mb-8 leading-relaxed">Fill out the inquiry form below and our team will respond within 1 business day (including after-hours and weekend requests). <strong>Privacy Note:</strong> Please avoid including detailed medical records or SSNs in general web inquiries &mdash; call <a href="tel:+17323791797" class="text-gold font-semibold underline">(732) 379-1797</a> for confidential clinical intake.</p>
 
-                        <iframe src="https://us.makeforms.co/wfidshz" style="width: 100%;height: 500px;max-height: 100%;max-width: 100%;" frameborder="none"></iframe>
+                        <iframe id="contactMakeFormsFrame" src="https://us.makeforms.co/wfidshz" style="width: 100%;height: 500px;max-height: 100%;max-width: 100%;" frameborder="none" loading="lazy" title="Consultation Request Form - Dr. Ritesh Amin"></iframe>
                     </div>
                 </div>
 
@@ -271,9 +271,9 @@ include 'header.php';
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                             </div>
                             <div>
-                                <div class="contact-info-label">Email Us</div>
+                                <div class="contact-info-label">General Scheduling Email</div>
                                 <a href="mailto:psychiatrycare@gmail.com" class="contact-info-value hover:text-gold transition-colors">psychiatrycare@gmail.com</a>
-                                <div class="contact-info-sub">We respond within 24 hours</div>
+                                <div class="contact-info-sub">For non-sensitive scheduling inquiries only &mdash; call (732) 379-1797 before sending medical records.</div>
                             </div>
                         </div>
 
@@ -283,9 +283,12 @@ include 'header.php';
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                             </div>
                             <div>
-                                <div class="contact-info-label">Visit Our Clinic</div>
-                                <div class="contact-info-value">Edison, New Jersey</div>
-                                <div class="contact-info-sub">Conveniently located with ample free parking</div>
+                                <div class="contact-info-label">Visit Our NJ Clinics</div>
+                                <div class="contact-info-value">Edison &amp; Kendall Park, NJ</div>
+                                <div class="contact-info-sub">
+                                    <strong>Edison:</strong> 35-37 Progress St, Suite AA5, Edison, NJ 08820<br>
+                                    <strong>Kendall Park:</strong> 3086 NJ-27 #10, Kendall Park, NJ 08824
+                                </div>
                             </div>
                         </div>
 
@@ -295,11 +298,11 @@ include 'header.php';
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                             </div>
                             <div>
-                                <div class="contact-info-label">Office Hours</div>
-                                <div class="contact-info-value">Monday – Friday</div>
+                                <div class="contact-info-label">Office Hours &amp; After-Hours Callback</div>
+                                <div class="contact-info-value">Mon – Fri: 9:00 AM – 5:00 PM EST</div>
                                 <div class="contact-info-sub">
-                                    9:00 AM – 5:00 PM EST<br>
-                                    <span class="text-gold font-medium">Weekend & evening hours available by appointment</span>
+                                    Online requests &amp; after-hours voicemail accepted 24/7<br>
+                                    <span class="text-gold font-medium">Evening &amp; weekend appointments available by arrangement</span>
                                 </div>
                             </div>
                         </div>

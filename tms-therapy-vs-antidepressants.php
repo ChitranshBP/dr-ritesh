@@ -11,12 +11,12 @@ $page_schema_json = <<<'SCHEMA'
       "@id": "https://drriteshamin.com/tms-therapy-vs-antidepressants#webpage",
       "url": "https://drriteshamin.com/tms-therapy-vs-antidepressants",
       "name": "TMS Therapy vs Antidepressants | Non-Drug Depression Relief NJ",
-      "description": "Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.",
+      "description": "Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without oral-medication systemic side effects with Dr. Ritesh Amin in NJ.",
       "mainEntity": {
         "@type": "MedicalProcedure",
         "name": "Transcranial Magnetic Stimulation (TMS)",
         "procedureType": "NoninvasiveProcedure",
-        "description": "Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.",
+        "description": "Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without oral-medication systemic side effects with Dr. Ritesh Amin in NJ.",
         "howPerformed": "Pulsed magnetic fields stimulate underactive neurons in the prefrontal cortex to restore balanced mood regulation."
       },
       "author": {
@@ -89,7 +89,7 @@ include __DIR__ . '/header.php';
                 <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-medium text-white/75">
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>FDA-Cleared Technology</span>
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Medicare &amp; Commercial Insurance Accepted</span>
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Zero Systemic Side Effects</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Non-Systemic Localized Profile</span>
                 </div>
             </div>
         </div>
@@ -122,7 +122,7 @@ include __DIR__ . '/header.php';
     <?php
 $ai_summary_eyebrow = 'Clinical Summary & Key Facts';
 $ai_summary_title = 'Quick Clinical Answers: TMS Therapy vs. Antidepressants: Which Is Right for You?';
-$ai_summary_answer = '<strong>TMS Therapy vs. Antidepressants: Which Is Right for You?</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without systemic side effects with Dr. Ritesh Amin in NJ.';
+$ai_summary_answer = '<strong>TMS Therapy vs. Antidepressants: Which Is Right for You?</strong> is offered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified Psychiatrist) at our Edison and Kendall Park, NJ clinics. Comparing TMS therapy vs antidepressant medications. Discover targeted neuromodulation without oral-medication systemic side effects with Dr. Ritesh Amin in NJ.';
 $ai_summary_facts = [
     'Clinical Focus' => 'TMS Therapy vs. Antidepressants: Which Is Right for You?',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',

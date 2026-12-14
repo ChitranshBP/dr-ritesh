@@ -191,6 +191,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Anxiety in Edison, NJ';
 $ai_summary_answer = '<strong>TMS for Anxiety in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. TMS therapy for anxious depression (FDA-cleared) and Generalized Anxiety Disorder (GAD) in Edison, NJ. Calming the overactive mind without sedation or medication side effects.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Anxiety in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Edison Office' => '35-37 Progress St, Suite AA5, Edison, NJ 08820',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',

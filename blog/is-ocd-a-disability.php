@@ -222,7 +222,7 @@ $faqs = [
     ['What is the SSA Blue Book listing for Obsessive-Compulsive Disorder?',
      'OCD is evaluated under Listing 12.06 (Anxiety and Obsessive-Compulsive Disorders). Applicants must demonstrate involuntary time-consuming obsessions or compulsions and satisfy the Paragraph B functional criteria or Paragraph C serious and persistent disorder criteria.'],
     ['Does TMS therapy help treatment-resistant OCD?',
-     'Yes. Transcranial Magnetic Stimulation (TMS) is FDA-cleared for OCD. It delivers targeted magnetic pulses to normalize hyperactive brain circuits in the cortico-striato-thalamo-cortical (CSTC) loop, providing significant symptom reduction without systemic medication side effects.'],
+     'Yes. Transcranial Magnetic Stimulation (TMS) is FDA-cleared for OCD. It delivers targeted magnetic pulses to normalize hyperactive brain circuits in the cortico-striato-thalamo-cortical (CSTC) loop, providing significant symptom reduction without oral-medication systemic side effects.'],
     ['Can I work while applying for Social Security disability for OCD?',
      'You can work in a limited capacity, but monthly earnings must remain below the Social Security Administration\'s current Substantial Gainful Activity (SGA) limit for non-blind applicants. Earning above the annual SGA threshold generally disqualifies a disability claim.'],
     ['Where can I get evaluated for OCD and disability documentation in Edison and Kendall Park, NJ?',

@@ -19,7 +19,7 @@ $content = <<<'HTML'
     <strong>Yes, TMS therapy works effectively for anxiety disorders—especially anxious depression and medication-resistant Generalized Anxiety Disorder (GAD).</strong> Across clinical studies and multi-site registries, <strong>50% to 70% of patients</strong> experience meaningful drops in worry, muscle tension, and panic when Transcranial Magnetic Stimulation rebalances hyperactive emotional circuits without daily medication side effects.
 </p>
 <p>
-    TMS is particularly effective for individuals with <em>anxious depression</em> (Major Depressive Disorder with comorbid generalized anxiety) as well as treatment-resistant Generalized Anxiety Disorder (GAD), panic disorder, and PTSD. Because TMS requires no anesthesia, causes no systemic drug side effects, and produces zero cognitive fog, it offers a proven non-pharmacological solution. At the Central New Jersey psychiatric practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, patients receive personalized neuromodulation protocols engineered to quiet persistent worry and restore emotional resilience.
+    TMS is particularly effective for individuals with <em>anxious depression</em> (Major Depressive Disorder with comorbid generalized anxiety) as well as treatment-resistant Generalized Anxiety Disorder (GAD), panic disorder, and PTSD. Because TMS requires no anesthesia, causes non-systemic localized stimulation, and produces zero cognitive fog, it offers a proven non-pharmacological solution. At the Central New Jersey psychiatric practice of <a href="/dr-ritesh-amin">Dr. Ritesh Amin, MD</a> in Edison, NJ, patients receive personalized neuromodulation protocols engineered to quiet persistent worry and restore emotional resilience.
 </p>
 
 <!-- ── Anxiety Self-Screening Callout Card ── -->
@@ -369,7 +369,7 @@ $content = <<<'HTML'
             </button>
             <div class="post-faq-body">
                 <div class="post-faq-answer">
-                    <p>Unlike pills that circulate throughout the body and can cause weight gain, sexual dysfunction, or dependency, TMS is localized and non-pharmacological. It stimulates targeted brain regions directly without systemic drug side effects.</p>
+                    <p>Unlike pills that circulate throughout the body and can cause weight gain, sexual dysfunction, or dependency, TMS is localized and non-pharmacological. It stimulates targeted brain regions directly without oral-drug systemic side effects.</p>
                 </div>
             </div>
         </div>
@@ -485,7 +485,7 @@ $faq_schema = [
             "name" => "How does TMS differ from daily anti-anxiety medications?",
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => "Unlike pills that circulate throughout the body and can cause weight gain, sexual dysfunction, or dependency, TMS is localized and non-pharmacological. It stimulates targeted brain regions directly without systemic drug side effects."
+                "text" => "Unlike pills that circulate throughout the body and can cause weight gain, sexual dysfunction, or dependency, TMS is localized and non-pharmacological. It stimulates targeted brain regions directly without oral-drug systemic side effects."
             ]
         ]
     ]

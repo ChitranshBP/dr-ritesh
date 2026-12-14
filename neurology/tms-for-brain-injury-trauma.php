@@ -519,6 +519,7 @@ $ai_summary_title = 'Quick Clinical Answers: TMS for Brain Injury & Trauma in Ed
 $ai_summary_answer = '<strong>TMS for Brain Injury & Trauma in Edison, NJ</strong> is delivered by <a href="/dr-ritesh-amin" class="text-gold underline font-semibold">Dr. Ritesh Amin, MD</a> (ABPN Board-Certified) at our Edison and Kendall Park, NJ clinics. Advanced TMS therapy for brain injuries and trauma in Edison, NJ. Treating Traumatic Brain Injury (TBI), concussions, post-concussion syndrome, and head trauma with precision neuromodulation.';
 $ai_summary_facts = [
     'Treatment Focus' => 'TMS for Brain Injury & Trauma in Edison, NJ',
+    'Regulatory Status' => 'Off-label / investigational TMS protocol (rTMS is FDA-cleared for MDD & OCD)',
     'Medical Director' => 'Dr. Ritesh Amin, MD (ABPN Board-Certified)',
     'Procedure Type' => 'Non-Invasive Outpatient Neuromodulation',
     'Session & Course' => '20-minute daily sessions • No anesthesia or downtime',

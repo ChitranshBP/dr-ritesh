@@ -283,12 +283,20 @@
                 <button type="button" class="rev-nav rev-next" aria-label="Next testimonials" aria-controls="revTrack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
             </div>
             <div class="rev-dots" id="revDots" role="tablist" aria-label="Choose testimonial slide"></div>
-            <p class="text-center mt-8 reveal">
+            <div class="flex flex-wrap items-center justify-center gap-4 mt-8 reveal">
                 <a href="/reviews" class="inline-flex items-center gap-2 text-gold font-semibold hover:text-midnight transition-colors">
-                    Read all patient reviews
+                    Read all patient stories
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-            </p>
+                <span class="text-gray-300" aria-hidden="true">|</span>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-midnight hover:text-gold transition-colors underline">
+                    Verify Reviews on Google Maps (Edison)
+                </a>
+                <span class="text-gray-300" aria-hidden="true">|</span>
+                <a href="https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-midnight hover:text-gold transition-colors underline">
+                    TMS List Profile
+                </a>
+            </div>
         </div>
     </section>
 

@@ -70,7 +70,7 @@ $page_schema_json = <<<'SCHEMA'
         "name": "Dr. Ritesh Amin, MD"
       },
       "provider": {
-        "@id": "https://drriteshamin.com/#clinic"
+        "@id": "https://drriteshamin.com/#clinic-kendall-park"
       },
       "about": {
         "@type": "Place",
@@ -112,10 +112,10 @@ include dirname(__DIR__) . '/header.php';
     <div class="hero-content-centered">
         <span class="eyebrow text-gold mb-4 block" style="color: #5dadee;">Dr. Ritesh Amin, MD</span>
         <h1 class="text-white text-5xl md:text-6xl font-serif font-bold mb-6 leading-tight drop-shadow-md">
-            Neurologist in Kendall Park, NJ
+            Neurology &amp; Brain-Mood Care in Kendall Park, NJ
         </h1>
         <p class="text-white/90 text-xl md:text-2xl font-light mb-10 leading-relaxed max-w-3xl drop-shadow">
-            Providing comprehensive neurological evaluation and personalized care to patients in Kendall Park and surrounding communities.
+            ABPN board-certified psychiatrist Dr. Ritesh Amin, MD offers neurological symptom evaluation, neuropsychiatric assessment, and personalized brain-and-mood care at our Kendall Park, NJ office.
         </p>
         <div class="flex flex-col sm:flex-row gap-6">
             <a href="#consultation-form" class="btn btn-primary text-center px-8 py-4 rounded-full text-lg font-semibold bg-white text-midnight hover:bg-gold hover:text-white transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">Schedule a Consultation</a>
@@ -167,7 +167,7 @@ include dirname(__DIR__) . '/_ai-summary-partial.php';
                 <div class="w-20 h-1 bg-gold mb-8"></div>
                 
                 <p class="text-lg text-gray-700 leading-relaxed mb-8">
-                    Neurological symptoms can be complex, and finding the right neurologist near you is the first step toward clarity and effective management. Dr. Ritesh Amin focuses on understanding your unique symptoms and medical history.
+                    Neurological and neuropsychiatric symptoms often overlap with mood, sleep, and cognitive changes. Dr. Ritesh Amin, MD — ABPN board-certified in psychiatry — evaluates headache, memory concerns, neuropathy, and complex brain-mood symptoms in Kendall Park, NJ to build a clear, coordinated medical plan.
                 </p>
 
                 <ul class="space-y-6 mb-8">
