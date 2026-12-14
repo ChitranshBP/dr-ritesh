@@ -47,7 +47,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
-    <link rel="preload" as="style" href="/css/styles.css?v=20261214">
+    <link rel="preload" as="style" href="/css/styles.css?v=20261214c">
 
     <script src="/js/consent.js?v=20261214"></script>
     <!-- Google Tag Manager -->
@@ -295,7 +295,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     <link rel="icon" type="image/png" href="/assets/Dr.-Ritesh-Amin-favicon.png">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=20261214">
+    <link rel="stylesheet" href="/css/styles.css?v=20261214c">
 
     <!-- Tailwind CSS Play CDN -->
     <script src="https://cdn.tailwindcss.com"></script>

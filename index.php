@@ -1437,17 +1437,19 @@ $homepage_faqs = [
     if (!popup) return;
     var storageKey = 'tmsPopupDismissed';
     var hasOpened = false;
+    var formStarted = false;
+    var heroForm = document.getElementById('consultation-form');
+    if (heroForm) {
+        heroForm.addEventListener('focusin', function () { formStarted = true; });
+    }
 
     function showPopup(triggerSource) {
         if (hasOpened) return;
         try {
             if (sessionStorage.getItem(storageKey) === '1') return;
         } catch (e) {}
-        var formEl = document.getElementById('consultation-form');
-        if (formEl) {
-            var rect = formEl.getBoundingClientRect();
-            if (rect.top < window.innerHeight && rect.bottom > 0) return;
-        }
+        // The form sits in the hero, so only hold back once the visitor has started using it.
+        if (formStarted) return;
         hasOpened = true;
         popup.classList.remove('hidden');
         popup.classList.add('flex');

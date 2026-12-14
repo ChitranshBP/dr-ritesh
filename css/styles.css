@@ -4005,11 +4005,15 @@ html {
         -webkit-backdrop-filter: blur(12px);
         border-top: 1px solid rgba(93, 173, 238, 0.3);
         box-shadow: 0 -8px 30px rgba(11, 25, 44, 0.25);
-        transform: translateY(110%);
-        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .mobile-sticky-cta.is-visible {
-        transform: translateY(0);
+    /* Cookie banner sits on top of the bar instead of covering it */
+    .mobile-sticky-cta ~ .kt-cc {
+        bottom: calc(4.6rem + env(safe-area-inset-bottom, 0px));
+        padding-bottom: 10px;
+    }
+    /* Homepage popup open: drop the banner to the edge so it clears the popup's buttons */
+    body:has(#tmsConsultationPopup.flex) .mobile-sticky-cta ~ .kt-cc {
+        bottom: 0;
     }
     .mobile-sticky-call,
     .mobile-sticky-book {

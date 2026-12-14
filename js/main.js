@@ -4,13 +4,12 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     const navbar = document.getElementById('navbar');
-    const stickyBar = document.getElementById('mobileStickyCta');
     const stickyBookBtn = document.getElementById('mobileStickyBookBtn');
     if (stickyBookBtn && !document.getElementById('consultation-form')) {
         stickyBookBtn.setAttribute('href', '/contact');
     }
 
-    // 1. Batched rAF Scroll Handler (Navbar + Mobile Sticky Bar)
+    // 1. Batched rAF Scroll Handler (Navbar)
     let scrollTicking = false;
     const handleScroll = () => {
         scrollTicking = false;
@@ -18,10 +17,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (navbar) {
             if (scrollTop > 15) navbar.classList.add('scrolled');
             else navbar.classList.remove('scrolled');
-        }
-        if (stickyBar) {
-            if (scrollTop > 260) stickyBar.classList.add('is-visible');
-            else stickyBar.classList.remove('is-visible');
         }
     };
     handleScroll();
