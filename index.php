@@ -1346,54 +1346,39 @@ include __DIR__ . '/_consultation-form-partial.php';
 </section>
 
 <!-- Homepage Consultation Popup Modal -->
-<div id="tmsConsultationPopup" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-midnight/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="tmsPopupTitle">
-    <div class="relative w-full max-w-lg max-h-[92vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-gold/25">
-        <div class="bg-midnight text-white p-6 sm:p-7 relative">
+<div id="tmsConsultationPopup" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-midnight/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="tmsPopupTitle">
+    <div class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-gold/20 text-center">
+        <div class="bg-midnight text-white px-7 pt-8 pb-7 relative">
             <button type="button" id="tmsPopupClose" aria-label="Close consultation popup" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
             </button>
-            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gold/20 text-gold-light border border-gold/30 mb-3">
-                FDA-Cleared TMS • NJ Insurance Accepted
+            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gold/20 text-gold-light border border-gold/30 mb-3">
+                Edison &amp; Kendall Park, NJ
             </span>
-            <h2 id="tmsPopupTitle" class="text-2xl sm:text-3xl font-serif font-bold text-white leading-tight mb-2">
+            <h2 id="tmsPopupTitle" class="text-2xl sm:text-3xl font-serif font-bold text-white leading-snug mb-2">
                 Book Your TMS Consultation Now
             </h2>
-            <p class="text-sm text-white/80 leading-relaxed m-0">
-                Non-invasive relief for depression, OCD &amp; anxiety with ABPN board-certified psychiatrist Dr. Ritesh Amin in Edison &amp; Kendall Park, NJ.
+            <p class="text-sm text-white/80 m-0">
+                Free 24-hour insurance check with Horizon, Aetna &amp; Medicare.
             </p>
         </div>
 
-        <div class="p-6 sm:p-7">
-            <ul class="space-y-2.5 text-sm text-gray-700 mb-6">
-                <li class="flex items-start gap-2.5">
-                    <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
-                    <span><strong>Horizon BCBS, Aetna, Medicare &amp; UHC Accepted</strong> — free 24-hour benefit check</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
-                    <span><strong>No anesthesia or sedation</strong> — 20-minute outpatient sessions, drive yourself home</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
-                    <span><strong>Same-week evaluations</strong> in Edison (Progress St) &amp; Kendall Park (Route 27)</span>
-                </li>
-            </ul>
-
-            <div class="flex flex-col gap-3">
+        <div class="px-7 py-7 sm:px-8 sm:py-8">
+            <div class="flex flex-col gap-3.5">
                 <a href="#consultation-form" id="tmsPopupFormBtn"
                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl text-base font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 cursor-pointer"
                    style="background:var(--color-gold);">
                     <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                    <span>Open Consultation &amp; Insurance Form</span>
+                    <span>Open Consultation Form</span>
                 </a>
                 <a href="tel:+17323791797" id="tmsPopupCallBtn"
                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl text-base font-bold text-white bg-midnight shadow-md transition-all hover:-translate-y-0.5">
                     <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                    <span>Call (732) 379-1797 Now</span>
+                    <span>Call (732) 379-1797</span>
                 </a>
             </div>
 
-            <button type="button" id="tmsPopupDismiss" class="w-full mt-4 text-center text-xs font-medium text-gray-500 hover:text-midnight underline cursor-pointer">
+            <button type="button" id="tmsPopupDismiss" class="mt-5 text-xs font-medium text-gray-500 hover:text-midnight underline cursor-pointer">
                 No thanks, continue browsing
             </button>
         </div>
