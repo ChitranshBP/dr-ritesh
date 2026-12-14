@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in Edison, NJ | FDA-Cleared | Dr. Ritesh Amin';
-$page_desc = 'TMS therapy at our Edison, NJ clinic on Progress St: FDA-cleared for depression and OCD, daily sessions, no anesthesia. Free insurance check: 732-379-1797.';
+$page_title = 'TMS Therapy in Edison, NJ | Insurance Accepted | Dr. Amin';
+$page_desc = 'Non-invasive, FDA-cleared TMS therapy in Edison, NJ for depression, OCD & anxiety. Horizon BCBS, Aetna & Medicare accepted. Book a free benefit check.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }

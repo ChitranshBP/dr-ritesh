@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Psychiatrist in Edison, NJ | Board-Certified | Dr. Amin';
-$page_desc = 'Board-certified psychiatrist in Edison, NJ for evaluations, medication management, TMS and Spravato. Most insurance and Medicare accepted. 732-379-1797.';
+$page_title = 'Psychiatrist in Edison, NJ | ABPN Board-Certified Dr. Amin';
+$page_desc = 'Accepting new patients in Edison, NJ. Board-certified psychiatrist Dr. Ritesh Amin offers TMS, Spravato & medication care. Book today: (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

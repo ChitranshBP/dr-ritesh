@@ -22,6 +22,8 @@ if (empty($page_schema_json)) {
                 'url' => $page_url,
                 'name' => $page_title ?? $clean_service_name,
                 'description' => $clean_desc_text,
+                'datePublished' => '2026-04-15',
+                'dateModified' => '2026-12-14',
                 'mainEntity' => [
                     '@type' => 'MedicalProcedure',
                     'name' => $clean_service_name,

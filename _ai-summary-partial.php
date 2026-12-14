@@ -50,7 +50,7 @@ $ai_summary_cta_text = $ai_summary_cta_text ?? 'Verify Insurance &amp; Book Cons
             <?php endif; ?>
 
             <div class="mt-6 pt-4 border-t border-gold/15 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-600">
-                <span><strong>Medically Reviewed By:</strong> <a href="/dr-ritesh-amin" class="text-gold font-semibold hover:underline">Dr. Ritesh Amin, MD</a> — ABPN Board-Certified Psychiatrist &amp; Neuromodulation Specialist</span>
+                <span><strong>Medically Reviewed By:</strong> <a href="/dr-ritesh-amin" class="text-gold font-semibold hover:underline">Dr. Ritesh Amin, MD</a> — ABPN Board-Certified Psychiatrist &middot; Updated <time datetime="2026-12-14">Dec 2026</time></span>
                 <span><strong>Clinics:</strong> Edison, NJ (08820) &amp; Kendall Park, NJ (08824)</span>
             </div>
             <p class="mt-2.5 text-[11px] text-gray-500 leading-relaxed m-0"><strong>Clinical Transparency:</strong> FDA-cleared rTMS indications include Major Depressive Disorder (MDD), Anxious Depression, and OCD; Spravato&reg; is FDA-approved for TRD/MDSI. Non-FDA-cleared or off-label neuromodulation protocols are offered only after individual physician evaluation and discussion of clinical evidence. Educational information only &mdash; not a substitute for personal medical advice.</p>

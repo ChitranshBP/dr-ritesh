@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'TMS Therapy and Brain Fog: What to Know | Dr. Ritesh Amin NJ';
 $page_desc = 'Brain fog often comes with depression. Learn when treating depression with TMS may improve focus, and when other causes need checking first. 732-379-1797.';
 $body_class = 'bg-beige font-sans';

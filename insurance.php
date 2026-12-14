@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Insurance & Financing for TMS and Psychiatry NJ | Dr. Amin';
-$page_desc = 'In-network with Aetna, Cigna, Horizon, UnitedHealthcare, Medicare and more. We handle TMS and Spravato prior authorizations. Free check: (732) 379-1797.';
+$page_title = 'Accepted Psychiatric Insurance NJ | Horizon, Aetna, Medicare';
+$page_desc = 'We accept Horizon BCBS NJ, Aetna, UnitedHealthcare/Optum, Cigna & Medicare for TMS and Spravato. Get a free 24-hour insurance benefit check today.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ══════════════════════════════════════════

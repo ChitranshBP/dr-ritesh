@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'TMS, Insomnia and Depression: NJ Guide | Dr. Ritesh Amin, MD';
 $page_desc = 'Poor sleep and depression often go together. See how treating depression, including with TMS, may affect sleep, from Dr. Amin in Edison, NJ. 732-379-1797.';
 $body_class = 'bg-beige font-sans';

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in Cost Insurance, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'TMS therapy for Cost Insurance, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
+$page_title = 'TMS Cost & Insurance NJ | Horizon BCBS, Aetna & Medicare';
+$page_desc = 'Check NJ TMS therapy costs, CPT codes (90867-90869) & Horizon BCBS, Aetna, Cigna & Medicare criteria. Free 24-hr benefit check in Edison. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -100,12 +100,12 @@ include __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-6xl">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">83%</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Clinical Response Rate</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">24 Hr</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Benefit Verification</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">0</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Systemic Drug Side Effects</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">Local</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Non-Systemic Profile</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">20 Min</div>
@@ -142,6 +142,57 @@ include __DIR__ . '/_ai-summary-partial.php';
                 <div class="prose max-w-none text-slate-700 text-base md:text-lg leading-relaxed space-y-5">
                     <p>Navigating medical expenses should never stand between you and life-changing mental health recovery. In New Jersey, Transcranial Magnetic Stimulation (TMS) therapy is widely recognized by Medicare and commercial health insurers as an established, evidence-based treatment for Major Depressive Disorder and OCD.</p>
                     <p>For most insured patients, the out-of-pocket cost for TMS therapy is limited to standard specialist copayments or coinsurance, depending on your annual deductible. Because TMS is an in-network covered medical procedure, patients do not pay the full retail cost of treatment out of pocket. Our dedicated insurance verification team conducts a complimentary, full-benefit review prior to your initial session so you know your exact out-of-pocket obligation with zero surprises.</p>
+                </div>
+
+                <!-- NJ Payer & CPT Coverage Matrix (Information Gain for Search & AI Overview) -->
+                <div class="mt-10 pt-8 border-t border-slate-200">
+                    <h3 class="text-2xl font-serif font-bold text-midnight mb-3">2026 New Jersey TMS Insurance &amp; CPT Coverage Overview</h3>
+                    <p class="text-sm text-slate-600 mb-5">Most New Jersey insurers cover TMS therapy for adults with Major Depressive Disorder under medical necessity policies billed using standard AMA CPT codes <strong>90867</strong> (initial motor threshold mapping), <strong>90868</strong> (daily treatment delivery), and <strong>90869</strong> (subsequent re-mapping).</p>
+                    <div class="overflow-x-auto rounded-xl border border-slate-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead class="bg-midnight text-white">
+                                <tr>
+                                    <th class="p-3.5 font-semibold">NJ Insurance Plan</th>
+                                    <th class="p-3.5 font-semibold">Primary Covered Diagnosis</th>
+                                    <th class="p-3.5 font-semibold">Typical Medical Necessity Review</th>
+                                    <th class="p-3.5 font-semibold">Patient Cost Structure</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 bg-white">
+                                <tr>
+                                    <td class="p-3.5 font-semibold text-midnight">Medicare Part B (NJ)</td>
+                                    <td class="p-3.5 text-slate-700">Major Depressive Disorder (MDD)</td>
+                                    <td class="p-3.5 text-slate-600">Prior antidepressant trial failure/intolerance documented per Novitas LCD criteria</td>
+                                    <td class="p-3.5 text-slate-600">Part B coinsurance (often \$0 with Medigap secondary)</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3.5 font-semibold text-midnight">Horizon BCBS NJ</td>
+                                    <td class="p-3.5 text-slate-700">MDD &amp; Deep TMS for OCD (plan dependent)</td>
+                                    <td class="p-3.5 text-slate-600">Typically 2–4 medication trials from distinct classes + psychotherapy trial</td>
+                                    <td class="p-3.5 text-slate-600">In-network copay / coinsurance after deductible</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3.5 font-semibold text-midnight">Aetna</td>
+                                    <td class="p-3.5 text-slate-700">Moderate-to-Severe MDD</td>
+                                    <td class="p-3.5 text-slate-600">Clinical Policy Bulletin: prior antidepressant history + PHQ-9 severity documentation</td>
+                                    <td class="p-3.5 text-slate-600">Specialist copay / coinsurance; prior auth required</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3.5 font-semibold text-midnight">UnitedHealthcare / Optum</td>
+                                    <td class="p-3.5 text-slate-700">Treatment-Resistant MDD</td>
+                                    <td class="p-3.5 text-slate-600">Optum medical necessity review confirming medication resistance/intolerance</td>
+                                    <td class="p-3.5 text-slate-600">In-network or out-of-network benefits verified upfront</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3.5 font-semibold text-midnight">Cigna &amp; Oxford</td>
+                                    <td class="p-3.5 text-slate-700">Major Depressive Disorder</td>
+                                    <td class="p-3.5 text-slate-600">Documented medication trials + baseline rating scale assessment</td>
+                                    <td class="p-3.5 text-slate-600">Per-plan deductible/copay; full prior auth support</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-3">Also exploring <a href="/spravato-cost-insurance-nj" class="text-gold font-semibold underline">Spravato&reg; cost &amp; insurance in NJ</a> or comparing <a href="/tms-vs-spravato" class="text-gold font-semibold underline">TMS vs. Spravato</a>? See our full <a href="/insurance" class="text-gold font-semibold underline">accepted insurance plans directory</a>.</p>
                 </div>
             </div>
         </div>

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy Side Effects & Safety | Dr. Ritesh Amin, NJ';
-$page_desc = 'TMS side effects are usually mild, like scalp discomfort or headache, and seizures are rare. Learn what to expect from Dr. Amin in Edison, NJ.';
+$page_title = 'TMS Therapy Side Effects & Safety Guide | Dr. Ritesh Amin';
+$page_desc = 'Learn what TMS actually feels like, common mild scalp discomfort vs. rare risks, and strict FDA safety screening by a board-certified NJ psychiatrist.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

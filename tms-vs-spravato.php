@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS vs Spravato for Depression in NJ | Dr. Ritesh Amin';
-$page_desc  = 'TMS or Spravato for treatment-resistant depression? Compare schedules, side effects and insurance with Dr. Ritesh Amin in Edison, NJ. Call (732) 379-1797.';
+$page_title = 'TMS vs. Spravato in NJ: Effectiveness, Cost & Side Effects';
+$page_desc = 'Compare FDA-cleared TMS therapy and Spravato (esketamine) side by side: remission rates, downtime, insurance coverage & how Dr. Amin helps you choose.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

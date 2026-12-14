@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy Success Rate: What Studies Show | Dr. Amin';
-$page_desc = 'What clinical trials and registries report about TMS response and remission for depression, and what affects results. Questions? Call (732) 379-1797.';
+$page_title = 'TMS Therapy Success Rates & Clinical Data | NJ Psychiatrist';
+$page_desc = 'Review peer-reviewed TMS remission and response rates, onset timelines, and durability data with NJ psychiatrist Dr. Ritesh Amin. Free benefit check.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

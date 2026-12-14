@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS vs Antidepressants: Pros and Cons | Dr. Ritesh Amin, NJ';
-$page_desc = 'Compare TMS and antidepressant medication: how each works, side effects, time commitment and insurance. Get personal advice in Edison, NJ: (732) 379-1797.';
+$page_title = 'TMS vs. Antidepressants: Efficacy & Side Effects Compared';
+$page_desc = 'Compare TMS therapy vs. SSRI/SNRI antidepressants: response rates after 2+ medication trials, zero systemic weight or sexual side effects & NJ coverage.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Spravato Cost & Insurance Coverage in NJ | Dr. Ritesh Amin';
-$page_desc  = 'Spravato insurance coverage in NJ explained: prior authorization, what you may owe and savings programs. Free benefits check. Call (732) 379-1797 today.';
+$page_title = 'Spravato Cost & Insurance Coverage NJ | Prior Auth Help';
+$page_desc = 'Understand Spravato cost with NJ insurance, Medicare & Janssen CarePath copay savings. Free 24-hour benefit verification in Edison & Kendall Park.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

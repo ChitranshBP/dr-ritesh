@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'Spravato Provider Near Me in Central NJ | Dr. Ritesh Amin';
 $page_desc = 'REMS-certified Spravato (esketamine) in Edison, NJ for adults with treatment-resistant depression. We handle prior authorization. Call 732-379-1797.';
 $body_class = 'bg-beige font-sans';

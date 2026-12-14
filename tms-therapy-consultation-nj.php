@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in Consultation, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'TMS therapy for Consultation, NJ residents at Dr. Ritesh Amin\'s Edison and Kendall Park clinics. FDA-cleared for depression and OCD. Call (732) 379-1797.';
+$page_title = 'Book TMS Consultation NJ | Free Insurance Check & Mapping';
+$page_desc = 'Schedule your TMS evaluation in Edison or Kendall Park, NJ with ABPN psychiatrist Dr. Ritesh Amin. Free insurance check & same-week visits. (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {
@@ -100,12 +100,12 @@ include __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-6xl">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">83%</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Clinical Response Rate</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">45–60m</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">MD Clinical Evaluation</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">0</div>
-                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">Systemic Drug Side Effects</div>
+                    <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">Same-Wk</div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500">NJ Appointments</div>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <div class="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">20 Min</div>

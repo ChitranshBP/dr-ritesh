@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy for Major Depression in NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'How FDA-cleared TMS treats major depression: what sessions involve, side effects and insurance. Ask Dr. Ritesh Amin, MD in Edison, NJ if it fits you.';
+$page_title = 'TMS for Major Depression (MDD) in NJ | Insurance Covered';
+$page_desc = 'FDA-cleared TMS therapy for Major Depressive Disorder in Edison & Kendall Park, NJ. Non-drug brain stimulation covered by Medicare & major NJ insurers.';
 $body_class = 'bg-beige font-sans';
 $extra_css  = '
     .bihero { position: relative; padding: 10rem 0 5rem; background: var(--color-midnight); overflow: hidden; }

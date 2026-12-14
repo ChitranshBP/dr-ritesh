@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Psychiatrist in Kendall Park, NJ | Dr. Ritesh Amin, MD';
-$page_desc = 'Board-certified psychiatrist on Route 27 in Kendall Park, NJ. Evaluations, medication management and TMS advice for adults. Call (732) 379-1797 today.';
+$page_desc = 'Board-certified psychiatrist in Kendall Park & South Brunswick, NJ. FDA-cleared TMS, Spravato & personalized psychiatric care. Call (732) 379-1797.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

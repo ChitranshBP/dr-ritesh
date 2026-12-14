@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Deep TMS Therapy in NJ for Depression & OCD | Dr. Amin';
-$page_desc = 'Deep TMS uses an H-coil and is FDA-cleared for depression and OCD. See if you qualify with Dr. Ritesh Amin in Edison, NJ. Insurance help: (732) 379-1797.';
+$page_title = 'Deep TMS Therapy NJ | BrainsWay H-Coil for Depression & OCD';
+$page_desc = 'Compare Deep TMS vs. standard TMS in Central NJ. FDA-cleared H-coil stimulation targets deeper mood networks for TRD & OCD. Free benefit check available.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

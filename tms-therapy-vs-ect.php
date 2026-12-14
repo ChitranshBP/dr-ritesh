@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS vs ECT for Depression: Key Differences | Dr. Ritesh Amin';
-$page_desc = 'TMS needs no anesthesia and does not cause memory loss; ECT is used for severe cases. Compare both and ask Dr. Ritesh Amin in Edison, NJ: (732) 379-1797.';
+$page_title = 'TMS vs. ECT Therapy: Safety, Anesthesia & Memory Compared';
+$page_desc = 'Understand TMS vs. ECT for severe depression: outpatient wakefulness with no anesthesia or memory loss vs. hospital ECT. Board-certified NJ guidance.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

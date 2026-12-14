@@ -159,6 +159,109 @@ $form_badge = $form_badge ?? 'Confidential Inquiry • 24/7 Online Request • 1
                         <p class="text-gray-500 text-xs m-0">Takes 60 seconds • Our clinical coordinator responds within
                             1 business day.</p>
                     </div>
+
+                    <!-- Interactive 60-Second TMS & Insurance Pre-Screener -->
+                    <div id="tmsPreScreener" class="mb-5 rounded-2xl border border-gold/25 bg-beige-dark p-4 sm:p-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-midnight">60-Second Eligibility &amp; Insurance Pre-Check</span>
+                            <span class="text-[11px] font-semibold text-gold bg-gold/10 px-2.5 py-0.5 rounded-full">Instant Guidance</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
+                            <div>
+                                <span class="block text-[11px] font-bold uppercase tracking-wide text-gray-600 mb-1.5">1. Primary Treatment Focus</span>
+                                <div class="flex flex-wrap gap-1.5" role="group" aria-label="Treatment focus">
+                                    <button type="button" data-screener-focus="tms" class="screener-focus-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-gold/30 bg-white text-midnight hover:border-gold transition-colors cursor-pointer">Depression / TRD</button>
+                                    <button type="button" data-screener-focus="ocd" class="screener-focus-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-gold/30 bg-white text-midnight hover:border-gold transition-colors cursor-pointer">OCD / Anxiety</button>
+                                    <button type="button" data-screener-focus="spravato" class="screener-focus-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-gold/30 bg-white text-midnight hover:border-gold transition-colors cursor-pointer">Spravato / Ketamine</button>
+                                    <button type="button" data-screener-focus="eval" class="screener-focus-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-gold/30 bg-white text-midnight hover:border-gold transition-colors cursor-pointer">General Eval</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="screenerInsurance" class="block text-[11px] font-bold uppercase tracking-wide text-gray-600 mb-1.5">2. Your NJ Health Insurance</label>
+                                <select id="screenerInsurance" class="w-full rounded-lg border border-gold/30 bg-white px-3 py-2 text-xs font-semibold text-midnight focus:border-gold focus:outline-none">
+                                    <option value="">Select insurance plan...</option>
+                                    <option value="Horizon BCBS NJ">Horizon Blue Cross Blue Shield NJ</option>
+                                    <option value="Medicare">Medicare Part B (Traditional / Railroad)</option>
+                                    <option value="Aetna">Aetna</option>
+                                    <option value="UnitedHealthcare">UnitedHealthcare / Optum</option>
+                                    <option value="Cigna">Cigna / Evernorth</option>
+                                    <option value="AmeriHealth">AmeriHealth NJ</option>
+                                    <option value="Self-Pay">Self-Pay / Out-of-Network / Uninsured</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div id="screenerResult" class="hidden rounded-xl bg-white border border-gold/25 p-3 text-xs text-midnight leading-relaxed"></div>
+                    </div>
+                    <script>
+                        (function () {
+                            var box = document.getElementById('tmsPreScreener');
+                            if (!box || box.dataset.bound) return;
+                            box.dataset.bound = '1';
+                            var selectedFocus = '';
+                            var selIns = document.getElementById('screenerInsurance');
+                            var out = document.getElementById('screenerResult');
+                            var btns = box.querySelectorAll('.screener-focus-btn');
+
+                            function renderResult() {
+                                if (!selectedFocus && !selIns.value) {
+                                    out.classList.add('hidden');
+                                    return;
+                                }
+                                var focusLabel = selectedFocus === 'tms' ? 'TMS Therapy for Depression'
+                                    : selectedFocus === 'ocd' ? 'Deep TMS / OCD & Anxiety Care'
+                                    : selectedFocus === 'spravato' ? 'Spravato (Esketamine) / Ketamine'
+                                    : selectedFocus === 'eval' ? 'Psychiatric Evaluation'
+                                    : 'TMS / Interventional Psychiatry';
+                                var ins = selIns.value || 'Major NJ Plans';
+                                var msg = '';
+                                if (ins === 'Self-Pay') {
+                                    msg = '<strong>' + focusLabel + ' (Self-Pay):</strong> Direct transparent pricing and accelerated schedules are available in Edison &amp; Kendall Park. Complete the form below for an individualized estimate.';
+                                } else if (selectedFocus === 'spravato') {
+                                    msg = '<strong>' + focusLabel + ' + ' + ins + ':</strong> FDA-approved Spravato typically requires 2+ prior antidepressant trials. Our Edison &amp; Kendall Park REMS team handles prior authorization &amp; commercial copay card enrollment within 24 hours.';
+                                } else if (selectedFocus === 'ocd') {
+                                    msg = '<strong>' + focusLabel + ' + ' + ins + ':</strong> FDA-cleared Deep TMS is evaluated case-by-case following medication/therapy trials. Submit below for a free benefit check.';
+                                } else {
+                                    msg = '<strong>' + focusLabel + ' + ' + ins + ':</strong> Likely eligible for in-network or medical-necessity TMS coverage when 2+ antidepressants did not provide full relief. Submit below for a free 24-hour verification.';
+                                }
+                                out.innerHTML = msg;
+                                out.classList.remove('hidden');
+
+                                if (selectedFocus && selIns.value) {
+                                    window.dataLayer = window.dataLayer || [];
+                                    window.dataLayer.push({
+                                        event: 'screener_completed',
+                                        treatment_focus: selectedFocus,
+                                        insurance_plan: selIns.value
+                                    });
+                                    if (typeof window.gtag === 'function') {
+                                        window.gtag('event', 'screener_completed', {
+                                            treatment_focus: selectedFocus,
+                                            insurance_plan: selIns.value
+                                        });
+                                    }
+                                }
+                            }
+
+                            btns.forEach(function (btn) {
+                                btn.addEventListener('click', function () {
+                                    selectedFocus = btn.getAttribute('data-screener-focus') || '';
+                                    btns.forEach(function (b) {
+                                        var active = b === btn;
+                                        b.classList.toggle('bg-midnight', active);
+                                        b.classList.toggle('text-white', active);
+                                        b.classList.toggle('border-midnight', active);
+                                        b.classList.toggle('bg-white', !active);
+                                        b.classList.toggle('text-midnight', !active);
+                                    });
+                                    renderResult();
+                                });
+                            });
+                            if (selIns) {
+                                selIns.addEventListener('change', renderResult);
+                            }
+                        })();
+                    </script>
+
                     <iframe id="consultationMakeFormsFrame" src="https://us.makeforms.co/wfidshz"
                         style="width: 100%; height: 530px; border: none; border-radius: 12px;" frameborder="0"
                         loading="lazy" title="Consultation Request Form - Dr. Ritesh Amin"></iframe>

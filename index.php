@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Psychiatrist & TMS Therapy in Edison, NJ | Dr. Ritesh Amin';
-$page_desc = 'Board-certified psychiatrist Dr. Amin offers TMS, Spravato and medication management in Edison and Kendall Park, NJ. Free insurance check: (732) 379-1797.';
+$page_desc = 'ABPN board-certified psychiatrist in Edison & Kendall Park, NJ. FDA-cleared TMS, Spravato & medication care. Free insurance check: (732) 379-1797.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Responsive override for section-title — kept here so it wins over the base rule above */
@@ -98,8 +98,10 @@ include 'header.php';
 <!-- Hero Section -->
 <header class="hero" id="hero">
     <div class="hero-bg">
-        <img src="assets/images/tms-room-magstim.jpg" alt="" aria-hidden="true" class="hero-bg-video" fetchpriority="high" decoding="async">
-        <video class="hero-bg-video" autoplay muted loop playsinline preload="none" poster="assets/images/tms-room-magstim.jpg" aria-hidden="true"></video>
+        <img src="assets/images/tms-room-magstim.jpg" alt="" aria-hidden="true" class="hero-bg-video"
+            fetchpriority="high" decoding="async">
+        <video class="hero-bg-video" autoplay muted loop playsinline preload="none"
+            poster="assets/images/tms-room-magstim.jpg" aria-hidden="true"></video>
         <script>
             (function () {
                 var v = document.querySelector('video.hero-bg-video');
@@ -114,7 +116,7 @@ include 'header.php';
                         v.appendChild(s);
                         v.load();
                         var p = v.play();
-                        if (p && p.catch) p.catch(function(){});
+                        if (p && p.catch) p.catch(function  ( )  { });
                     };
                     if ('requestIdleCallback' in window) requestIdleCallback(loadVid, { timeout: 1500 });
                     else setTimeout(loadVid, 400);
@@ -1158,7 +1160,7 @@ $homepage_faqs = [
     ],
     [
         'q' => 'How do I know whether TMS therapy, Spravato, or Ketamine therapy is right for me?',
-        'a' => 'Every patient begins with an in-person psychiatric evaluation with Dr. Amin. Non-invasive TMS therapy uses targeted magnetic pulses to stimulate underactive mood circuits without oral-medication systemic oral-medication side effects, while FDA-approved <a href="/what-is-spravato" class="text-gold underline hover:opacity-80">Spravato</a> (esketamine nasal spray) and <a href="/what-is-ketamine-therapy" class="text-gold underline hover:opacity-80">ketamine therapy</a> offer rapid-acting options for treatment-resistant depression. Depending on your medical history, past medications, and symptom urgency, Dr. Amin will discuss evidence-based options and any off-label considerations.'
+        'a' => 'Every patient begins with an in-person psychiatric evaluation with Dr. Amin. Non-invasive TMS therapy uses targeted magnetic pulses to stimulate underactive mood circuits without systemic oral-medication side effects, while FDA-approved <a href="/what-is-spravato" class="text-gold underline hover:opacity-80">Spravato</a> (esketamine nasal spray) and <a href="/what-is-ketamine-therapy" class="text-gold underline hover:opacity-80">ketamine therapy</a> offer rapid-acting options for treatment-resistant depression. Depending on your medical history, past medications, and symptom urgency, Dr. Amin will discuss evidence-based options and any off-label considerations.'
     ],
     [
         'q' => 'Who is a good candidate for TMS therapy, and do I have to stop my medications?',
@@ -1202,7 +1204,8 @@ $homepage_faqs = [
                     <button type="button"
                         class="bi-faq-header w-full flex items-center justify-between p-6 text-left cursor-pointer focus:outline-none">
                         <h3 class="text-lg font-bold text-midnight font-serif">
-                            <?php echo htmlspecialchars($faq_item['q'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                            <?php echo htmlspecialchars($faq_item['q'], ENT_QUOTES, 'UTF-8'); ?>
+                        </h3>
                         <span class="bi-faq-icon text-gold ml-4 shrink-0 transition-transform duration-300">
                             <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round">
@@ -1217,6 +1220,101 @@ $homepage_faqs = [
                     </div>
                 </div>
             <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
+<!-- Topic-Cluster Internal Linking Hub -->
+<section class="py-12 md:py-16 bg-beige-dark border-t border-gold/10" id="treatment-guides">
+    <div class="container mx-auto px-4 max-w-6xl">
+        <div class="section-header center reveal mb-10">
+            <span class="eyebrow">Patient Decision Guides</span>
+            <h2 class="section-title">NJ Cost, Insurance &amp; Treatment Comparison Guides</h2>
+            <p class="section-subtitle">Explore peer-reviewed evidence, New Jersey insurance criteria, and side-by-side
+                comparisons before your consultation.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal delay-1">
+            <a href="/tms-therapy-cost-insurance-nj"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Insurance &amp; Billing</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Cost &amp; Insurance Coverage in NJ</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">CPT codes, Horizon BCBS NJ, Aetna, Medicare Part B,
+                    and free 24-hour prior authorization verification.</p>
+            </a>
+            <a href="/tms-vs-spravato"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Treatment Comparison</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Therapy vs. Spravato (Esketamine)</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Side-by-side comparison of efficacy timelines,
+                    downtime, driving restrictions, and NJ payer rules.</p>
+            </a>
+            <a href="/spravato-cost-insurance-nj"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">REMS Coverage</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    Spravato Cost &amp; Prior Auth Guide NJ</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Understand out-of-pocket costs, commercial copay
+                    support, and Medicare Part B requirements.</p>
+            </a>
+            <a href="/tms-therapy-success-rate"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Clinical Evidence</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Success Rates &amp; Clinical Data</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Peer-reviewed response and remission benchmarks,
+                    session schedules, and long-term durability.</p>
+            </a>
+            <a href="/tms-therapy-side-effects-safety"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Patient Safety</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Side Effects &amp; FDA Safety Profile</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">What magnetic stimulation feels like, transient
+                    scalp discomfort vs. rare risks, and screening.</p>
+            </a>
+            <a href="/dr-ritesh-amin"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Meet Your Physician</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    About Dr. Ritesh Amin, MD</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">ABPN board-certified psychiatrist double-trained in
+                    neurology serving Central New Jersey.</p>
+            </a>
+            <a href="/psychiatrist-edison-nj"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Edison Clinic</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    Psychiatrist in Edison, NJ</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Comprehensive psychiatric evaluations and
+                    medication management at 35-37 Progress St, Suite AA5.</p>
+            </a>
+            <a href="/areas-we-serve/tms-therapy-edison-nj"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Edison TMS Hub</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Therapy in Edison, NJ</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Outpatient FDA-cleared TMS and Deep TMS serving
+                    Middlesex County with free parking.</p>
+            </a>
+            <a href="/areas-we-serve/tms-therapy-kendall-park-nj"
+                class="group block rounded-2xl bg-white p-6 border border-gold/15 hover:border-gold shadow-sm transition-all">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Kendall Park TMS Hub</span>
+                <h3
+                    class="text-lg font-serif font-bold text-midnight mt-1 mb-2 group-hover:text-gold transition-colors">
+                    TMS Therapy in Kendall Park, NJ</h3>
+                <p class="text-xs text-gray-600 leading-relaxed m-0">Route 27 interventional psychiatry office serving
+                    South Brunswick, Princeton, and Somerset County.</p>
+            </a>
         </div>
     </div>
 </section>

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Dr. Ritesh Amin, MD | Board-Certified Psychiatrist in NJ';
-$page_desc = 'Meet Dr. Ritesh Amin, MD, ABPN board-certified psychiatrist with 15+ years of experience in TMS, Spravato and depression care in Edison, NJ. 732-379-1797.';
+$page_title = 'Dr. Ritesh Amin, MD | Board-Certified NJ Psychiatrist';
+$page_desc = 'Meet Dr. Ritesh Amin, MD, double-trained in psychiatry & neurology serving Edison and Kendall Park, NJ. Specializing in TMS, Spravato & complex mood care.';
 $body_class = 'bg-beige';
 $extra_css = '
         /* Hero Banner Styles */

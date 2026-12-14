@@ -1,6 +1,6 @@
 <?php
-$page_title = 'TMS Therapy in New Jersey | FDA-Cleared Care | Dr. Amin';
-$page_desc = 'TMS therapy in New Jersey with board-certified psychiatrist Dr. Ritesh Amin. Standard, Deep and accelerated TMS for depression and OCD. Call 732-379-1797.';
+$page_title = 'TMS Therapy in New Jersey | FDA-Cleared & Insured Care';
+$page_desc = 'FDA-cleared TMS therapy in NJ by board-certified psychiatrist Dr. Amin. High remission rates for depression & OCD, insurance accepted. Edison & Kendall Park.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

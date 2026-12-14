@@ -33,13 +33,13 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($page_title)?></title>
-    <meta name="description" content="<?= htmlspecialchars($page_desc)?>">
-    <link rel="canonical" href="<?= htmlspecialchars($canonical_url)?>">
+    <title><?= htmlspecialchars($page_title) ?></title>
+    <meta name="description" content="<?= htmlspecialchars($page_desc) ?>">
+    <link rel="canonical" href="<?= htmlspecialchars($canonical_url) ?>">
     <?php if (!empty($noindex)): ?>
-    <meta name="robots" content="noindex, follow">
+        <meta name="robots" content="noindex, follow">
     <?php else: ?>
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+        <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <?php endif; ?>
     <meta name="google-site-verification" content="9HecL4ym_tUaWhSbVauZyiMzwAtQX-ZT_fxwIyscC6k">
 
@@ -51,52 +51,58 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
 
     <script src="/js/consent.js?v=20261214"></script>
     <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-57C58ZTR');</script>
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-57C58ZTR');</script>
     <!-- End Google Tag Manager -->
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQDM1NHFLF"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-PQDM1NHFLF');
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-PQDM1NHFLF');
     </script>
     <!-- End Google tag -->
 
     <!-- Meta Pixel Code -->
     <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('consent', window.ktConsent ? ktConsent.fbq() : 'revoke');
-    fbq('init', '991689130319662');
-    fbq('track', 'PageView');
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('consent', window.ktConsent ? ktConsent.fbq() : 'revoke');
+        fbq('init', '991689130319662');
+        fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
 
     <!-- Open Graph / Facebook -->
     <meta property="og:locale" content="en_US">
-    <meta property="og:type" content="<?= htmlspecialchars($page_type)?>">
-    <meta property="og:title" content="<?= htmlspecialchars($page_title)?>">
-    <meta property="og:description" content="<?= htmlspecialchars($page_desc)?>">
-    <meta property="og:url" content="<?= htmlspecialchars($canonical_url)?>">
+    <meta property="og:type" content="<?= htmlspecialchars($page_type) ?>">
+    <meta property="og:title" content="<?= htmlspecialchars($page_title) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($page_desc) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($canonical_url) ?>">
     <meta property="og:site_name" content="Dr. Ritesh Amin, MD | Advanced TMS Therapy &amp; Psychiatry NJ">
-    <meta property="og:image" content="<?= htmlspecialchars($og_image)?>">
+    <meta property="og:image" content="<?= htmlspecialchars($og_image) ?>">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="<?= htmlspecialchars($page_title)?>">
-    <meta name="twitter:description" content="<?= htmlspecialchars($page_desc)?>">
-    <meta name="twitter:image" content="<?= htmlspecialchars($og_image)?>">
+    <meta name="twitter:title" content="<?= htmlspecialchars($page_title) ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($page_desc) ?>">
+    <meta name="twitter:image" content="<?= htmlspecialchars($og_image) ?>">
 
     <!-- Local SEO Geo Meta Tags -->
     <meta name="geo.region" content="US-NJ">
@@ -127,6 +133,11 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             "credentialCategory": "Board Certification",
             "name": "Diplomate, American Board of Psychiatry and Neurology (ABPN)"
           },
+          "sameAs": [
+            "https://tmslist.com/clinic/dr-ritesh-amin-kendall-park-nj/",
+            "https://www.google.com/maps/search/?api=1&query=Dr.+Ritesh+Amin+Psychiatrist+35-37+Progress+St+Edison+NJ+08820",
+            "https://www.google.com/maps/search/?api=1&query=Dr.+Ritesh+Amin+3086+NJ-27+%2310+Kendall+Park+NJ+08824"
+          ],
           "worksFor": [
             { "@id": "https://drriteshamin.com/#clinic-edison" },
             { "@id": "https://drriteshamin.com/#clinic-kendall-park" }
@@ -262,18 +273,21 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
     }
     </script>
     <?php if (!empty($page_schema_json)): ?>
-    <script type="application/ld+json">
-    <?= $page_schema_json ?>
-    </script>
+        <script type="application/ld+json">
+        <?= $page_schema_json ?>
+        </script>
     <?php endif; ?>
 
     <!-- Google Fonts (Non-Render-Blocking) -->
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet" media="print" onload="this.media='all'">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet" media="print"
+        onload="this.media='all'">
     <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+            rel="stylesheet">
         <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet">
     </noscript>
 
@@ -318,41 +332,44 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             .section-title { font-size: 2.2rem; }
         }
 
-        <?= $extra_css?>
+        <?= $extra_css ?>
     </style>
-    <?php if (!empty($extra_head)) echo $extra_head; ?>
+    <?php if (!empty($extra_head))
+        echo $extra_head; ?>
 </head>
 
-<body class="<?= htmlspecialchars($body_class)?>">
+<body class="<?= htmlspecialchars($body_class) ?>">
     <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57C58ZTR"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57C58ZTR" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <script>
-        (function(){
-            var ticking = false;
-            function syncNav(){
-                ticking = false;
-                var nb = document.getElementById('navbar');
-                if (!nb) return;
-                var st = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
-                if (st > 15) nb.classList.add('scrolled');
-                else nb.classList.remove('scrolled');
-            }
-            window.addEventListener('scroll', function(){
-                if (!ticking) { ticking = true; window.requestAnimationFrame(syncNav); }
-            }, {passive:true});
-            document.addEventListener('DOMContentLoaded', syncNav);
-            syncNav();
-        })();
+                (function () {
+                    var ticking = false;
+                    function syncNav() {
+                        ticking = false;
+                        var nb = document.getElementById('navbar');
+                        if (!nb) return;
+                        var st = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+                        if (st > 15) nb.classList.add('scrolled');
+                        else nb.classList.remove('scrolled');
+                    }
+                    window.addEventListener('scroll', function () {
+                        if (!ticking) { ticking = true; window.requestAnimationFrame(syncNav); }
+                    }, { passive: true });
+                    document.addEventListener('DOMContentLoaded', syncNav);
+                    syncNav();
+                })();
         </script>
         <div class="container nav-container">
             <!-- Logo -->
             <a href="/" class="logo">
-                <img src="/assets/logo/Dr.-Ritesh-Amin-main.webp" alt="Dr. Ritesh Amin" class="logo-main" width="660" height="209">
-                <img src="/assets/logo/Dr-Ritesh-Amin-white.webp" alt="Dr. Ritesh Amin" class="logo-white" width="660" height="209">
+                <img src="/assets/logo/Dr.-Ritesh-Amin-main.webp" alt="Dr. Ritesh Amin" class="logo-main" width="660"
+                    height="209">
+                <img src="/assets/logo/Dr-Ritesh-Amin-white.webp" alt="Dr. Ritesh Amin" class="logo-white" width="660"
+                    height="209">
             </a>
 
             <!-- Desktop nav links -->
@@ -367,16 +384,31 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     </a>
                     <div class="dropdown-content">
                         <a href="/dr-ritesh-amin">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-                            <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Psychiatry &amp; TMS</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg></span>
+                            <span class="dd-label">Dr. Ritesh Amin<span class="dd-label-sub">MD &middot; Psychiatry
+                                    &amp; TMS</span></span>
                         </a>
                         <a href="/neurologist-kendall-park-nj/">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-                            <span class="dd-label">Kendall Park Psychiatry &amp; Neuro Care<span class="dd-label-sub">Dr. Ritesh Amin, MD · Mood &amp; brain care</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg></span>
+                            <span class="dd-label">Kendall Park Psychiatry &amp; Neuro Care<span
+                                    class="dd-label-sub">Dr. Ritesh Amin, MD · Mood &amp; brain care</span></span>
                         </a>
                         <a href="/dr-nalin-ranasinghe">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-                            <span class="dd-label">Dr. Nalin E. Ranasinghe<span class="dd-label-sub">MD &middot; Emergency &amp; General Medicine</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg></span>
+                            <span class="dd-label">Dr. Nalin E. Ranasinghe<span class="dd-label-sub">MD &middot;
+                                    Emergency &amp; General Medicine</span></span>
                         </a>
                     </div>
                 </div>
@@ -479,15 +511,18 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             </a>
                             <a href="/treatment-resistant-depression-nj" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Treatment-Resistant Depression</span>
-                                <span class="mega-treatment-desc">Next steps when antidepressants have not been enough.</span>
+                                <span class="mega-treatment-desc">Next steps when antidepressants have not been
+                                    enough.</span>
                             </a>
                             <a href="/psychiatric-evaluation-edison-nj" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Psychiatric Evaluation</span>
-                                <span class="mega-treatment-desc">A thorough first visit in Edison or Kendall Park.</span>
+                                <span class="mega-treatment-desc">A thorough first visit in Edison or Kendall
+                                    Park.</span>
                             </a>
                             <a href="/online-psychiatrist-nj" class="mega-treatment-card">
                                 <span class="mega-treatment-title">Online Psychiatry</span>
-                                <span class="mega-treatment-desc">Telehealth evaluations and follow-ups for NJ adults.</span>
+                                <span class="mega-treatment-desc">Telehealth evaluations and follow-ups for NJ
+                                    adults.</span>
                             </a>
                             <a href="/nad-plus" class="mega-treatment-card">
                                 <span class="mega-treatment-title">NAD+ Therapy</span>
@@ -507,22 +542,49 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                     </a>
                     <div class="dropdown-content">
                         <a href="/conditions">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span>
-                            <span class="dd-label">Conditions We Treat<span class="dd-label-sub">Every condition, one page each</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="8" y1="6" x2="21" y2="6" />
+                                    <line x1="8" y1="12" x2="21" y2="12" />
+                                    <line x1="8" y1="18" x2="21" y2="18" />
+                                    <circle cx="4" cy="6" r="1" />
+                                    <circle cx="4" cy="12" r="1" />
+                                    <circle cx="4" cy="18" r="1" />
+                                </svg></span>
+                            <span class="dd-label">Conditions We Treat<span class="dd-label-sub">Every condition, one
+                                    page each</span></span>
                         </a>
                         <a href="/treatments">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span>
-                            <span class="dd-label">Treatments We Offer<span class="dd-label-sub">TMS, Spravato, ketamine &amp; more</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="8" y1="6" x2="21" y2="6" />
+                                    <line x1="8" y1="12" x2="21" y2="12" />
+                                    <line x1="8" y1="18" x2="21" y2="18" />
+                                    <circle cx="4" cy="6" r="1" />
+                                    <circle cx="4" cy="12" r="1" />
+                                    <circle cx="4" cy="18" r="1" />
+                                </svg></span>
+                            <span class="dd-label">Treatments We Offer<span class="dd-label-sub">TMS, Spravato, ketamine
+                                    &amp; more</span></span>
                         </a>
                         <a href="/reviews">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-                            <span class="dd-label">Patient Testimonials<span class="dd-label-sub">Real stories from our patients</span></span>
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg></span>
+                            <span class="dd-label">Patient Testimonials<span class="dd-label-sub">Real stories from our
+                                    patients</span></span>
                         </a>
                         <a href="/faq">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
-                            <span class="dd-label">FAQs<span class="dd-label-sub">Common TMS questions answered</span></span>
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                                </svg></span>
+                            <span class="dd-label">FAQs<span class="dd-label-sub">Common TMS questions
+                                    answered</span></span>
                         </a>
                         <a href="/insurance">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -532,35 +594,65 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                                     <line x1="8" y1="2" x2="8" y2="6" />
                                     <line x1="3" y1="10" x2="21" y2="10" />
                                 </svg></span>
-                            <span class="dd-label">Insurance &amp; Financing<span class="dd-label-sub">Coverage &amp; payment options</span></span>
+                            <span class="dd-label">Insurance &amp; Financing<span class="dd-label-sub">Coverage &amp;
+                                    payment options</span></span>
                         </a>
                         <a href="/blog/">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
-                            <span class="dd-label">Wellness Blog<span class="dd-label-sub">Mental health &amp; TMS insights</span></span>
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                    <polyline points="14 2 14 8 20 8" />
+                                    <line x1="16" y1="13" x2="8" y2="13" />
+                                    <line x1="16" y1="17" x2="8" y2="17" />
+                                </svg></span>
+                            <span class="dd-label">Wellness Blog<span class="dd-label-sub">Mental health &amp; TMS
+                                    insights</span></span>
                         </a>
                         <a href="/spravato-cost-insurance-nj">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
-                            <span class="dd-label">Spravato Cost &amp; Insurance<span class="dd-label-sub">Coverage and prior authorization</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="5" width="20" height="14" rx="2" />
+                                    <line x1="2" y1="10" x2="22" y2="10" />
+                                </svg></span>
+                            <span class="dd-label">Spravato Cost &amp; Insurance<span class="dd-label-sub">Coverage and
+                                    prior authorization</span></span>
                         </a>
                         <a href="/tms-vs-spravato">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span>
-                            <span class="dd-label">TMS vs Spravato<span class="dd-label-sub">Compare the two options</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="12" y1="3" x2="12" y2="21" />
+                                    <path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z" />
+                                </svg></span>
+                            <span class="dd-label">TMS vs Spravato<span class="dd-label-sub">Compare the two
+                                    options</span></span>
                         </a>
                         <a href="/spravato-vs-ketamine">
-                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span>
-                            <span class="dd-label">Spravato vs Ketamine<span class="dd-label-sub">Nasal spray or infusion?</span></span>
+                            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="12" y1="3" x2="12" y2="21" />
+                                    <path d="M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z" />
+                                </svg></span>
+                            <span class="dd-label">Spravato vs Ketamine<span class="dd-label-sub">Nasal spray or
+                                    infusion?</span></span>
                         </a>
                         <a href="/locations">
                             <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-                            <span class="dd-label">Locations<span class="dd-label-sub">Edison, Kendall Park &amp; nearby towns</span></span>
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg></span>
+                            <span class="dd-label">Locations<span class="dd-label-sub">Edison, Kendall Park &amp; nearby
+                                    towns</span></span>
                         </a>
                     </div>
                 </div>
                 <div class="flex items-center gap-3">
                     <a href="tel:+17323791797" class="nav-call-btn" aria-label="Call Dr. Ritesh Amin Clinic">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
                         <span>(732) 379-1797</span>
                     </a>
                     <a href="/contact" class="btn btn-primary btn-sm nav-cta">Schedule a Consultation</a>
@@ -584,8 +676,8 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                 <div class="mobile-accordion">
                     <button class="mobile-link accordion-toggle">
                         About Us
-                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
                     </button>
@@ -600,8 +692,8 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                 <div class="mobile-accordion">
                     <button class="mobile-link accordion-toggle">
                         Treatments
-                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
                     </button>
@@ -610,8 +702,7 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                             <span class="sub-group-title">Psychiatry TMS</span>
                             <a href="/psychiatry-tms-therapy">Therapy Overview</a>
                             <a href="/psychiatry/tms-for-major-depression">Major Depression</a>
-                            <a
-                                href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a>
+                            <a href="/psychiatry/tms-for-treatment-resistant-depression">Treatment-Resistant</a>
                             <a href="/psychiatry/tms-for-generalized-anxiety">Generalized Anxiety</a>
                             <a href="/psychiatry/tms-for-ptsd">PTSD</a>
                             <a href="/psychiatry/tms-for-ocd">OCD</a>
@@ -650,8 +741,8 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
                 <div class="mobile-accordion">
                     <button class="mobile-link accordion-toggle">
                         Resources
-                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
                     </button>
@@ -675,7 +766,11 @@ $canonical_url = $canonical_url ?? ('https://drriteshamin.com' . (strpos($clean_
             <div class="mobile-nav-cta flex flex-col gap-3">
                 <a href="/contact" class="btn btn-primary w-full">Verify Insurance &amp; Book Consultation</a>
                 <a href="tel:+17323791797" class="btn-call-solid w-full py-3.5 px-6">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
                     <span>Call (732) 379-1797</span>
                 </a>
             </div>

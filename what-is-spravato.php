@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'What Is Spravato (Esketamine)? Guide | Dr. Ritesh Amin, NJ';
-$page_desc = 'Spravato is an FDA-approved esketamine nasal spray for treatment-resistant depression, given in certified clinics. Learn how it works. Call (732) 379-1797.';
+$page_title = 'Spravato (Esketamine) Clinic NJ | REMS Certified Dr. Amin';
+$page_desc = 'FDA-approved Spravato nasal spray for treatment-resistant depression in Edison & Kendall Park, NJ. Monitored REMS clinic with insurance prior auth support.';
 
 // Hero Banner Data
 $eyebrow = 'FDA-Approved Esketamine Nasal Spray · REMS-Certified Clinic';

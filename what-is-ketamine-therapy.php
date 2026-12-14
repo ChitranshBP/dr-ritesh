@@ -1,7 +1,7 @@
 <?php
 // Meta Information
-$page_title = 'What Is Ketamine Therapy for Depression? | Dr. Ritesh Amin';
-$page_desc = 'How IV ketamine works for depression, who may be a candidate, side effects and costs, explained by Dr. Ritesh Amin in Edison, NJ. Questions? 732-379-1797.';
+$page_title = 'Ketamine Therapy in Edison & Kendall Park, NJ | Dr. Amin';
+$page_desc = 'Physician-supervised ketamine and esketamine care in Central NJ for severe, treatment-resistant depression. Safe clinical monitoring. Call (732) 379-1797.';
 
 // Hero Banner Data
 $eyebrow = 'Advanced Biological Psychiatry';

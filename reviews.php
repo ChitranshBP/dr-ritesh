@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Patient Reviews | Dr. Amin, Psychiatrist in Edison, NJ';
-$page_desc = 'Read what patients say about care with Dr. Ritesh Amin at our Edison and Kendall Park, NJ psychiatry and TMS clinics, then book your visit at 732-379-1797.';
+$page_title = 'Patient Reviews | Dr. Ritesh Amin TMS & Psychiatry NJ';
+$page_desc = 'Read verified patient experiences with Dr. Ritesh Amin for TMS therapy, Spravato & psychiatric care in Edison and Kendall Park, NJ. Book a consultation.';
 $body_class = 'bg-beige font-sans';
 $extra_css = '
     /* ══════════════════════════════════════════

@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'TMS and Tinnitus: What Research Shows | Dr. Ritesh Amin NJ';
 $page_desc = 'TMS is being studied for tinnitus but is not FDA-cleared for it. Learn the evidence and get help with tinnitus-related anxiety or depression in Edison, NJ.';
 $body_class = 'bg-beige font-sans';

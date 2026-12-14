@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 $page_title = 'TMS and Addiction Recovery in NJ | Dr. Ritesh Amin, MD';
 $page_desc = 'Deep TMS is FDA-cleared to help adults quit smoking. Learn what is known about TMS for other addictions and depression in recovery. 732-379-1797.';
 $body_class = 'bg-beige font-sans';

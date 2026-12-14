@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Treatment-Resistant Depression Treatment NJ | Dr. Amin';
-$page_desc  = 'Depression not lifting after two or more antidepressants? Dr. Ritesh Amin offers TMS, Spravato and medication review in Edison, NJ. Call (732) 379-1797.';
+$page_title = 'Treatment-Resistant Depression NJ | TMS & Spravato Care';
+$page_desc = 'Tried 2+ antidepressants without lasting relief? Discover FDA-cleared TMS, Spravato & targeted care in Edison & Kendall Park, NJ. Free insurance check.';
 $body_class = 'bg-beige font-sans';
 $page_schema_json = <<<'SCHEMA'
 {

@@ -1,4 +1,5 @@
 <?php
+$noindex = true;
 // Meta Information
 $page_title = 'TMS Therapy for Depression in Edison, NJ | Dr. Ritesh Amin';
 $page_desc = 'FDA-cleared TMS therapy for depression that hasn\'t improved with medication. Daily outpatient sessions in Edison, NJ, no anesthesia. Call (732) 379-1797.';
