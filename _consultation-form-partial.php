@@ -262,9 +262,7 @@ $form_badge = $form_badge ?? 'Confidential Inquiry • 24/7 Online Request • 1
                         })();
                     </script>
 
-                    <iframe id="consultationMakeFormsFrame" src="https://us.makeforms.co/wfidshz"
-                        style="width: 100%; height: 530px; border: none; border-radius: 12px;" frameborder="0"
-                        loading="lazy" title="Consultation Request Form - Dr. Ritesh Amin"></iframe>
+                    <?php include __DIR__ . '/_formester-form.php'; ?>
                     <p class="mt-2.5 text-[11px] text-gray-500 leading-relaxed m-0"><strong>Privacy Notice:</strong>
                         Please submit basic scheduling details only — do not include sensitive clinical records,
                         diagnoses, or SSNs in web inquiries. Call <a href="tel:+17323791797"

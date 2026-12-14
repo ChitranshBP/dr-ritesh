@@ -129,36 +129,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // MakeForms embed submission listener & iframe interaction check
-    let makeformsEngaged = false;
-    let makeformsSubmitted = false;
-    window.addEventListener('message', (event) => {
-        if (!event.origin || event.origin.indexOf('makeforms.co') === -1) return;
-        let payload = event.data;
-        if (typeof payload === 'string') {
-            try { payload = JSON.parse(payload); } catch (err) {}
-        }
-        const serialized = typeof payload === 'string' ? payload : JSON.stringify(payload || {});
-        if (/submit|thank|completed|lead|success/i.test(serialized) && !makeformsSubmitted) {
-            makeformsSubmitted = true;
-            pushTrackEvent('generate_lead', {
-                lead_source: 'makeforms_embed',
-                page_path: window.location.pathname
-            });
-        }
-    });
-
-    window.addEventListener('blur', () => {
-        const active = document.activeElement;
-        if (active && active.tagName === 'IFRAME' && (active.src || '').indexOf('makeforms.co') !== -1 && !makeformsEngaged) {
-            makeformsEngaged = true;
-            pushTrackEvent('form_start', {
-                form_provider: 'makeforms',
-                page_path: window.location.pathname
-            });
-        }
-    });
-
     // 4. Services Horizontal Scroll
     const servicesTrack = document.getElementById('servicesTrack');
     const prevBtn = document.querySelector('.prev-btn');

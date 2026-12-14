@@ -91,6 +91,47 @@ $extra_css = '
             .hero-title { font-size: 1.5rem !important; }
             .hero-subtitle { font-size: 0.88rem !important; }
         }
+
+        /* ──────────────────────────────────────────────
+           HERO FORM — consultation form in the right column
+           ────────────────────────────────────────────── */
+        .hero { height: auto !important; }
+        .hero-right {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            overflow: visible;
+            padding: 0.5rem clamp(1.5rem, 4vw, 4rem) 3rem 0;
+        }
+        .hero-form-card {
+            width: 100%;
+            max-width: 540px;
+            background: #fff;
+            border-radius: 1.5rem;
+            padding: 1.5rem 1.75rem;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+        }
+        .hero-form-card h2 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            line-height: 1.2;
+            color: var(--color-midnight);
+            margin: 0 0 0.25rem;
+        }
+        .hero-form-intro { font-size: 0.82rem; color: #64748b; margin: 0 0 1rem; }
+        /* The form is already on screen beside this button on desktop */
+        @media (min-width: 992px) {
+            .hero-actions a[href="#consultation-form"] { display: none; }
+        }
+        @media (max-width: 991px) {
+            .hero-split { flex-direction: column; }
+            .hero-left { flex: none !important; width: 100%; }
+            .hero-right { display: flex !important; flex: none; width: 100%; height: auto; min-height: 0; max-height: none; padding: 0 clamp(1rem, 4vw, 3rem) 2.5rem; }
+            .hero-form-card { max-width: 640px; }
+        }
+        @media (max-width: 480px) {
+            .hero-form-card { padding: 1.25rem 1rem; }
+        }
 ';
 include 'header.php';
 ?>
@@ -217,12 +258,13 @@ include 'header.php';
             </div>
         </div>
 
-        <!-- ── Right: TMS Chair portrait ── -->
+        <!-- ── Right: Consultation form (Formester) ── -->
         <div class="hero-right reveal delay-1">
-
-            <!-- Vertical name — editorial detail -->
-            <p class="hero-name-vert"><a href="/dr-ritesh-amin">Dr. Ritesh Amin</a> &middot; MD &middot; Psychiatrist
-            </p>
+            <div class="hero-form-card" id="consultation-form">
+                <h2>Request a Consultation</h2>
+                <p class="hero-form-intro">Free insurance check. We reply within 1 business day.</p>
+                <?php include __DIR__ . '/_formester-form.php'; ?>
+            </div>
         </div>
 
     </div>
@@ -1318,13 +1360,6 @@ $homepage_faqs = [
         </div>
     </div>
 </section>
-
-<?php
-$form_eyebrow = 'Free Insurance Verification & Scheduling';
-$form_heading = 'Book Your TMS & Psychiatry Consultation in NJ';
-$form_subtext = 'Verify your insurance coverage within 24 hours and schedule an in-person evaluation in Edison or Kendall Park, NJ.';
-include __DIR__ . '/_consultation-form-partial.php';
-?>
 
 <!-- Closing CTA -->
 <section class="closing-cta">

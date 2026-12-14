@@ -987,11 +987,11 @@ ${stepsHtml}
             <div class="lg:col-span-7 reveal delay-1">
                 <div class="form-embed-card">
                     <div class="text-center mb-6">
-                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-gold bg-gold/10 mb-2">Confidential &amp; HIPAA Compliant</span>
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-gold bg-gold/10 mb-2">Confidential Inquiry &bull; 24/7 Request</span>
                         <h3 class="text-2xl font-serif font-bold text-midnight">Request an Appointment</h3>
                         <p class="text-gray-500 text-xs">Our clinical coordinator responds within 24 hours.</p>
                     </div>
-                    <iframe src="https://us.makeforms.co/wfidshz" style="width: 100%; height: 530px; border: none; border-radius: 12px;" frameborder="0" loading="lazy" title="Consultation Form"></iframe>
+                    <?php include __DIR__ . '/_formester-form.php'; ?>
                 </div>
             </div>
 
