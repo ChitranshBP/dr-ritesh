@@ -11,6 +11,17 @@
 
 $posts = [
     // <!-- BLOG-SCHEDULER:CARDS -->
+/* data-post-slug="use-mental-health-insurance-benefits-before-year-end" */
+    [
+        'title' => 'Use Your Mental Health Insurance Benefits Before Year End',
+        'date' => '2026-12-17',
+        'category' => 'Insurance & Costs',
+        'excerpt' => 'Deductibles often reset on January 1. See what to check on your plan, what to ask, and how to schedule mental health care before the benefit year ends.',
+        'image' => '/assets/images/blog-tms-cost.png',
+        'slug' => 'use-mental-health-insurance-benefits-before-year-end',
+        'read_time' => 6,
+        'featured' => true,
+    ],
 /* data-post-slug="holiday-blues-vs-depression" */
     [
         'title' => 'Holiday Blues or Depression? How to Tell the Difference',
